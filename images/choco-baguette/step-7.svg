@@ -1,0 +1,39 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 260">
+  <rect width="640" height="260" rx="18" fill="#FAF6F0"/>
+  <!-- 왼쪽: 천 주름 고정 30분 발효 -->
+  <rect x="20" y="20" width="286" height="220" rx="14" fill="#FFFFFF" stroke="#E6DDD0" stroke-width="1.5"/>
+  <text x="163" y="48" text-anchor="middle" font-family="Pretendard, -apple-system, sans-serif" font-size="14.5" font-weight="700" fill="#3B2618">1. 천 주름 고정 · 실온 30분 발효</text>
+  <!-- 캔버스천 주름과 반죽 2개 -->
+  <path d="M52 166h46l12-38 12 38h82l12-38 12 38h46" fill="none" stroke="#C5B39B" stroke-width="4" stroke-linejoin="round"/>
+  <path d="M56 164c4-28 18-40 38-40s34 12 38 40z" fill="#5A3928"/>
+  <path d="M126 164c4-28 18-40 38-40s34 12 38 40z" fill="#5A3928"/>
+  <path d="M196 164c4-28 18-40 38-40s34 12 38 40z" fill="#5A3928"/>
+  <text x="163" y="198" text-anchor="middle" font-family="Pretendard, -apple-system, sans-serif" font-size="12.5" font-weight="700" fill="#5C3A21">주름면이 바닥인 채로 30분 발효</text>
+  <text x="163" y="218" text-anchor="middle" font-family="Pretendard, -apple-system, sans-serif" font-size="12" fill="#B85D19">(동시에 오븐 230℃ 예열 시작!)</text>
+
+  <!-- 화살표 -->
+  <path d="M314 130h20" fill="none" stroke="#B85D19" stroke-width="3" stroke-linecap="round"/>
+  <path d="M328 123l8 7-8 7" fill="none" stroke="#B85D19" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
+
+  <!-- 오른쪽: 뒤집어 팬닝 + 빈 팬 물 분사 -->
+  <rect x="342" y="20" width="278" height="220" rx="14" fill="#FFFFFF" stroke="#E6DDD0" stroke-width="1.5"/>
+  <text x="481" y="48" text-anchor="middle" font-family="Pretendard, -apple-system, sans-serif" font-size="14.5" font-weight="700" fill="#3B2618">2. 뒤집어 팬닝 &amp; 빈 팬에 물 분사</text>
+  <!-- 오븐 팬 -->
+  <rect x="368" y="158" width="226" height="12" rx="4" fill="#555A60"/>
+  <!-- 뒤집힌 반죽 (주름이 위로!) -->
+  <path d="M388 158c6-34 24-48 50-48s44 14 50 48z" fill="#5A3928"/>
+  <path d="M414 114l8 12 10-14 9 13 9-11" fill="none" stroke="#FFEAD2" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"/>
+  <text x="438" y="96" text-anchor="middle" font-family="Pretendard, -apple-system, sans-serif" font-size="12" font-weight="800" fill="#B85D19">뒤집기! 주름면이 위 ↑</text>
+
+  <!-- 오른쪽 빈 공간 물방울 분사 -->
+  <circle cx="524" cy="148" r="3.5" fill="#3186FF"/>
+  <circle cx="542" cy="151" r="4" fill="#3186FF"/>
+  <circle cx="560" cy="147" r="3.5" fill="#3186FF"/>
+  <circle cx="534" cy="136" r="3" fill="#3186FF"/>
+  <circle cx="552" cy="134" r="3" fill="#3186FF"/>
+  <path d="M568 106l-24 22" fill="none" stroke="#3186FF" stroke-width="2.2" stroke-dasharray="3 3"/>
+  <text x="546" y="96" text-anchor="middle" font-family="Pretendard, -apple-system, sans-serif" font-size="11.5" font-weight="700" fill="#1E5A8A">빈 팬 바닥에 물 분사</text>
+
+  <text x="481" y="200" text-anchor="middle" font-family="Pretendard, -apple-system, sans-serif" font-size="12" font-weight="600" fill="#5C3A21">주름이 하늘을 봐야 쿠프 없이 자연 터짐</text>
+  <text x="481" y="218" text-anchor="middle" font-family="Pretendard, -apple-system, sans-serif" font-size="11.5" fill="#1E5A8A">반죽 옆 빈 팬에 송골송골 맺히게 분무</text>
+</svg>

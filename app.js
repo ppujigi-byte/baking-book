@@ -5,11 +5,12 @@
     searchQuery: '',
     activeRecipeId: null,
     scaleFactor: 1,
+    showStepVisuals: true,
     wakeLockSentinel: null,
     wakeLockWanted: false
   };
 
-  const SPEC_LABELS = [
+  const LEGACY_SPEC_LABELS = [
     { key: 'doughTemp', label: '반죽 완성 온도', highlight: false },
     { key: 'firstFerment', label: '1차 발효', highlight: false },
     { key: 'benchTime', label: '벤치타임', highlight: false },
@@ -37,7 +38,6 @@
     toastTimer = setTimeout(() => els.toast.classList.remove('show'), 2400);
   }
 
-  // 테마 관리 (시스템 다크모드 연동 + 수동 전환)
   function initTheme() {
     const saved = localStorage.getItem('baking_theme');
     const prefersDark = window.matchMedia && window.matchMedia('(prefers-color-scheme: dark)').matches;
@@ -77,7 +77,7 @@
           updateWakeLockUI(false);
         }
       });
-    } catch (err) {
+    } catch (_) {
       state.wakeLockWanted = false;
       updateWakeLockUI(false);
       if (!silent) showToast('화면 켜짐 유지를 활성화할 수 없습니다 (HTTPS 접속 필요).');
@@ -115,7 +115,6 @@
     }
   });
 
-  // 숫자 포맷팅 (소량 재료는 소수점 첫째 자리까지 정밀 표시)
   function formatAmount(val) {
     const scaled = Number(val);
     if (!Number.isFinite(scaled)) return '';
@@ -149,6 +148,18 @@
     return Math.round(sum);
   }
 
+  function getRecipeSpecs(recipe) {
+    if (Array.isArray(recipe.specItems) && recipe.specItems.length > 0) {
+      return recipe.specItems;
+    }
+    if (recipe.specs) {
+      return LEGACY_SPEC_LABELS
+        .filter((s) => recipe.specs[s.key])
+        .map((s) => ({ label: s.label, value: recipe.specs[s.key], highlight: s.highlight }));
+    }
+    return [];
+  }
+
   function escapeHtml(str) {
     return String(str ?? '')
       .replace(/&/g, '&amp;')
@@ -157,7 +168,21 @@
       .replace(/"/g, '&quot;');
   }
 
-  // URL 해시 기반 라우팅 (안드로이드 뒤로가기 및 아이패드 스와이프 완벽 대응)
+  // 제조 공정 문장 내 {{재료명|수치|단위}} 표기를 '재료명(환산수치g)' 형태로 변환
+  function formatStepDetail(rawText, factor, isScaled) {
+    const safe = escapeHtml(rawText);
+    return safe.replace(/\{\{([^|}]*)\|([0-9.]+)\|([^}]*)\}\}/g, (_, rawName, rawNum, rawUnit) => {
+      const base = parseFloat(rawNum);
+      if (!Number.isFinite(base)) return _;
+      const formattedVal = `${formatAmount(base * factor)}${rawUnit}`;
+      const cls = isScaled ? 'step-ing scaled' : 'step-ing';
+      if (rawName && rawName.trim().length > 0) {
+        return `<strong class="${cls}">${rawName.trim()}(${formattedVal})</strong>`;
+      }
+      return `<strong class="${cls}">${formattedVal}</strong>`;
+    });
+  }
+
   function syncRouteFromHash() {
     const hash = window.location.hash || '';
     const match = hash.match(/^#recipe=([^&]+)/);
@@ -188,7 +213,6 @@
 
   window.addEventListener('hashchange', syncRouteFromHash);
 
-  // 목록 화면 렌더링
   function renderList() {
     els.recipeCountBadge.textContent = `${state.recipes.length}개`;
 
@@ -218,43 +242,54 @@
             type="search"
             id="searchInput"
             class="search-input"
-            placeholder="빵 이름이나 재료(예: 식빵, 소금빵, 우유)로 검색..."
+            placeholder="빵 이름이나 재료(예: 바게트, 코코아, 중력분)로 검색..."
             value="${escapeHtml(state.searchQuery)}"
           />
           ${state.searchQuery ? '<button type="button" id="clearSearchBtn" class="search-clear" aria-label="검색어 지우기">×</button>' : ''}
         </div>
-        <div class="category-chips">
-          ${categories.map((cat) => `
-            <button
-              type="button"
-              class="cat-chip ${state.selectedCategory === cat ? 'active' : ''}"
-              data-cat="${escapeHtml(cat)}"
-            >${escapeHtml(cat)}</button>
-          `).join('')}
-        </div>
+        ${categories.length > 2 ? `
+          <div class="category-chips">
+            ${categories.map((cat) => `
+              <button
+                type="button"
+                class="cat-chip ${state.selectedCategory === cat ? 'active' : ''}"
+                data-cat="${escapeHtml(cat)}"
+              >${escapeHtml(cat)}</button>
+            `).join('')}
+          </div>
+        ` : ''}
       </section>
 
       ${filtered.length === 0 ? `
         <div class="empty-state">
-          <p>조건에 맞는 레시피가 없습니다.</p>
+          <p>등록된 레시피가 없거나 검색 조건에 맞는 항목이 없습니다.</p>
         </div>
       ` : `
         <section class="recipe-grid">
           ${filtered.map((r) => {
             const baseFlour = getBaseFlourWeight(r);
+            const specs = getRecipeSpecs(r);
+            const bakeSpec = specs.find((s) => s.label.includes('굽기'));
             return `
               <article class="recipe-card" data-recipe-id="${escapeHtml(r.id)}">
-                <div>
-                  <div class="card-top-meta">
-                    <span class="badge-cat">${escapeHtml(r.category || '제빵')}</span>
-                    ${r.isSample ? '<span class="badge-sample">샘플</span>' : ''}
+                ${r.coverImage ? `
+                  <div class="card-cover-wrap">
+                    <img src="${escapeHtml(r.coverImage)}" alt="${escapeHtml(r.title)}" class="card-cover-img" loading="lazy" />
                   </div>
-                  <h2 class="card-title">${escapeHtml(r.title)}</h2>
-                  <p class="card-subtitle">${escapeHtml(r.subtitle || '')}</p>
-                </div>
-                <div class="card-spec-strip">
-                  ${baseFlour > 0 ? `<span class="spec-pill">총 가루 ${baseFlour}g</span>` : ''}
-                  ${r.specs && r.specs.bakeOven ? `<span class="spec-pill">굽기 ${escapeHtml(r.specs.bakeOven)}</span>` : ''}
+                ` : ''}
+                <div class="card-body">
+                  <div>
+                    <div class="card-top-meta">
+                      <span class="badge-cat">${escapeHtml(r.category || '제빵')}</span>
+                      ${r.addedAt ? `<span class="detail-yield">${escapeHtml(r.addedAt)}</span>` : ''}
+                    </div>
+                    <h2 class="card-title">${escapeHtml(r.title)}</h2>
+                    <p class="card-subtitle">${escapeHtml(r.subtitle || '')}</p>
+                  </div>
+                  <div class="card-spec-strip">
+                    ${baseFlour > 0 ? `<span class="spec-pill">기준 가루 ${baseFlour}g</span>` : ''}
+                    ${bakeSpec ? `<span class="spec-pill">${escapeHtml(bakeSpec.value)}</span>` : ''}
+                  </div>
                 </div>
               </article>
             `;
@@ -300,15 +335,12 @@
     });
   }
 
-  // 상세 화면 렌더링
   function renderDetail(recipe) {
     els.recipeCountBadge.textContent = `${state.recipes.length}개`;
     const baseFlour = getBaseFlourWeight(recipe);
     const presets = [0.5, 1, 1.5, 2, 3];
-
-    const specItems = SPEC_LABELS.filter(
-      (s) => recipe.specs && recipe.specs[s.key]
-    );
+    const specItems = getRecipeSpecs(recipe);
+    const hasAnyStepImage = (recipe.steps || []).some((s) => Boolean(s.image));
 
     els.appMain.innerHTML = `
       <div class="detail-back-row">
@@ -321,20 +353,29 @@
       </div>
 
       <header class="detail-header">
-        <div class="card-top-meta">
-          <span class="badge-cat">${escapeHtml(recipe.category || '제빵')}</span>
-          ${recipe.addedAt ? `<span class="detail-yield">등록일 ${escapeHtml(recipe.addedAt)}</span>` : ''}
+        <div class="detail-hero-grid ${recipe.coverImage ? 'has-cover' : ''}">
+          <div>
+            <div class="card-top-meta">
+              <span class="badge-cat">${escapeHtml(recipe.category || '제빵')}</span>
+              ${recipe.addedAt ? `<span class="detail-yield">등록일 ${escapeHtml(recipe.addedAt)}</span>` : ''}
+            </div>
+            <h1 class="detail-title">${escapeHtml(recipe.title)}</h1>
+            ${recipe.subtitle ? `<p class="detail-subtitle">${escapeHtml(recipe.subtitle)}</p>` : ''}
+            ${recipe.yieldText ? `<div class="detail-yield">기준 분량: ${escapeHtml(recipe.yieldText)}</div>` : ''}
+          </div>
+          ${recipe.coverImage ? `
+            <div class="detail-cover-wrap">
+              <img src="${escapeHtml(recipe.coverImage)}" alt="${escapeHtml(recipe.title)}" class="detail-cover-img" />
+            </div>
+          ` : ''}
         </div>
-        <h1 class="detail-title">${escapeHtml(recipe.title)}</h1>
-        ${recipe.subtitle ? `<p class="detail-subtitle">${escapeHtml(recipe.subtitle)}</p>` : ''}
-        ${recipe.yieldText ? `<div class="detail-yield">기준 분량: ${escapeHtml(recipe.yieldText)}</div>` : ''}
 
         ${specItems.length > 0 ? `
           <div class="specs-grid">
             ${specItems.map((s) => `
               <div class="spec-card ${s.highlight ? 'oven-highlight' : ''}">
                 <div class="spec-label">${escapeHtml(s.label)}</div>
-                <div class="spec-value">${escapeHtml(recipe.specs[s.key])}</div>
+                <div class="spec-value">${escapeHtml(s.value)}</div>
               </div>
             `).join('')}
           </div>
@@ -384,19 +425,54 @@
         </aside>
 
         <div class="process-column">
-          <section class="panel-card">
+          <section id="processSection" class="panel-card ${state.showStepVisuals ? '' : 'hide-step-visuals'}">
             <div class="panel-title-row">
-              <h2 class="panel-title">제조 공정</h2>
-              <span class="total-weight-badge">총 ${(recipe.steps || []).length}단계</span>
+              <div>
+                <h2 class="panel-title">단계별 제조 공정</h2>
+                <span class="total-weight-badge">본문 괄호 안 그램수도 배합 환산에 맞춰 자동 변경됩니다</span>
+              </div>
+              ${hasAnyStepImage ? `
+                <button type="button" id="toggleVisualsBtn" class="visual-toggle-btn">
+                  ${state.showStepVisuals ? '단계별 그림 접기' : '단계별 그림 펼치기'}
+                </button>
+              ` : ''}
             </div>
+
             <ol class="steps-list">
               ${(recipe.steps || []).map((step, idx) => `
                 <li class="step-card">
-                  <div class="step-num">${idx + 1}</div>
-                  <div>
+                  <div class="step-head">
+                    <div class="step-num">${idx + 1}</div>
                     <h3 class="step-stage">${escapeHtml(step.stage)}</h3>
-                    <p class="step-detail">${escapeHtml(step.detail)}</p>
                   </div>
+
+                  <p class="step-detail" data-step-index="${idx}"></p>
+
+                  ${step.image ? `
+                    <div class="step-visual-box">
+                      <img src="${escapeHtml(step.image)}" alt="${escapeHtml(step.stage)} 안내 그림" class="step-visual-img" loading="lazy" />
+                      ${step.imageCaption ? `<div class="step-visual-caption" data-base-caption="${escapeHtml(step.imageCaption)}">${escapeHtml(step.imageCaption)}</div>` : ''}
+                    </div>
+                  ` : ''}
+
+                  ${step.videoClip && step.videoClip.videoId ? `
+                    <div class="step-video-bar">
+                      <button
+                        type="button"
+                        class="video-clip-btn"
+                        data-vid="${escapeHtml(step.videoClip.videoId)}"
+                        data-start="${Number(step.videoClip.startSec || 0)}"
+                        data-target-box="vidBox_${idx}"
+                      >▶ ${escapeHtml(step.videoClip.label || '이 단계 영상 보기')}</button>
+                      <a
+                        class="video-ext-link"
+                        href="https://youtu.be/${escapeHtml(step.videoClip.videoId)}?t=${Number(step.videoClip.startSec || 0)}"
+                        target="_blank"
+                        rel="noopener noreferrer"
+                      >유튜브 앱으로 열기 ↗</a>
+                    </div>
+                    <div id="vidBox_${idx}" class="step-iframe-wrap" style="display: none;"></div>
+                  ` : ''}
                 </li>
               `).join('')}
             </ol>
@@ -416,6 +492,38 @@
 
     document.getElementById('backToListBtn').addEventListener('click', () => {
       window.location.hash = '';
+    });
+
+    const toggleVisualsBtn = document.getElementById('toggleVisualsBtn');
+    if (toggleVisualsBtn) {
+      toggleVisualsBtn.addEventListener('click', () => {
+        state.showStepVisuals = !state.showStepVisuals;
+        const sec = document.getElementById('processSection');
+        if (sec) sec.classList.toggle('hide-step-visuals', !state.showStepVisuals);
+        toggleVisualsBtn.textContent = state.showStepVisuals ? '단계별 그림 접기' : '단계별 그림 펼치기';
+      });
+    }
+
+    // 단계별 영상 토글 바인딩
+    els.appMain.querySelectorAll('.video-clip-btn').forEach((btn) => {
+      btn.addEventListener('click', () => {
+        const boxId = btn.getAttribute('data-target-box');
+        const vid = btn.getAttribute('data-vid');
+        const start = Number(btn.getAttribute('data-start') || 0);
+        const box = document.getElementById(boxId);
+        if (!box) return;
+
+        const isOpen = box.style.display !== 'none';
+        if (isOpen) {
+          box.style.display = 'none';
+          box.innerHTML = '';
+          btn.classList.remove('open');
+        } else {
+          box.style.display = 'block';
+          box.innerHTML = `<iframe src="https://www.youtube.com/embed/${encodeURIComponent(vid)}?start=${start}&rel=0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture" allowfullscreen title="단계별 참고 영상"></iframe>`;
+          btn.classList.add('open');
+        }
+      });
     });
 
     const flourInput = document.getElementById('flourGramInput');
@@ -473,7 +581,7 @@
 
     if (statusLabel) {
       statusLabel.textContent = isScaled
-        ? `현재 ${ Number(factor.toFixed(2)) }배 환산 적용 중`
+        ? `현재 ${Number(factor.toFixed(2))}배 환산 적용 중`
         : '배합량 자동 환산 (기본 1배)';
     }
 
@@ -526,9 +634,25 @@
         </div>
       `).join('');
     }
+
+    // 제조 공정 본문 내 재료(그램수) 실시간 연동 업데이트
+    els.appMain.querySelectorAll('.step-detail[data-step-index]').forEach((pEl) => {
+      const idx = Number(pEl.getAttribute('data-step-index'));
+      const stepObj = recipe.steps && recipe.steps[idx];
+      if (stepObj) {
+        pEl.innerHTML = formatStepDetail(stepObj.detail, factor, isScaled);
+      }
+    });
+
+    // 배합 변경 시 도해 캡션 보조 안내
+    els.appMain.querySelectorAll('.step-visual-caption[data-base-caption]').forEach((capEl) => {
+      const baseCap = capEl.getAttribute('data-base-caption') || '';
+      capEl.textContent = isScaled
+        ? `${baseCap} (그림 안 숫자는 기본 1배 기준 · 본문 괄호 수치가 현재 환산량입니다)`
+        : baseCap;
+    });
   }
 
-  // 웹 서버(GitHub Pages 등) 접속 시 최신 recipes.js 강제 동기화
   function refreshLatestRecipesIfOnline() {
     if (window.location.protocol !== 'http:' && window.location.protocol !== 'https:') {
       return;
@@ -548,7 +672,6 @@
     document.head.appendChild(script);
   }
 
-  // 초기화 실행
   initTheme();
   syncRouteFromHash();
   refreshLatestRecipesIfOnline();

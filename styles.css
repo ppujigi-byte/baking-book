@@ -247,21 +247,20 @@ button, input {
 /* 레시피 카드 그리드 */
 .recipe-grid {
   display: grid;
-  grid-template-columns: repeat(auto-fill, minmax(310px, 1fr));
-  gap: 18px;
+  grid-template-columns: repeat(auto-fill, minmax(320px, 1fr));
+  gap: 20px;
 }
 
 .recipe-card {
   background: var(--bg-elevated);
   border: 1px solid var(--border);
   border-radius: var(--radius-lg);
-  padding: 22px;
+  overflow: hidden;
   box-shadow: var(--shadow-sm);
   cursor: pointer;
   display: flex;
   flex-direction: column;
   justify-content: space-between;
-  gap: 16px;
   transition: transform 0.15s ease, box-shadow 0.15s ease, border-color 0.15s ease;
 }
 
@@ -269,6 +268,29 @@ button, input {
   transform: translateY(-2px);
   box-shadow: var(--shadow-md);
   border-color: var(--border-strong);
+}
+
+.card-cover-wrap {
+  width: 100%;
+  aspect-ratio: 16 / 9;
+  background: var(--bg-subtle);
+  overflow: hidden;
+}
+
+.card-cover-img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  display: block;
+}
+
+.card-body {
+  padding: 20px 22px 22px;
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+  gap: 16px;
+  flex: 1;
 }
 
 .card-top-meta {
@@ -288,24 +310,16 @@ button, input {
   border-radius: 999px;
 }
 
-.badge-sample {
-  font-size: 0.76rem;
-  color: var(--text-muted);
-  border: 1px solid var(--border);
-  padding: 2px 8px;
-  border-radius: 999px;
-}
-
 .card-title {
   margin: 0 0 6px;
-  font-size: 1.28rem;
+  font-size: 1.25rem;
   font-weight: 700;
   letter-spacing: -0.02em;
 }
 
 .card-subtitle {
   margin: 0;
-  font-size: 0.94rem;
+  font-size: 0.93rem;
   color: var(--text-sub);
 }
 
@@ -340,7 +354,8 @@ button, input {
   display: flex;
   align-items: center;
   justify-content: space-between;
-  gap: 12px;
+  flex-wrap: wrap;
+  gap: 10px;
   margin-bottom: 16px;
 }
 
@@ -367,7 +382,7 @@ button, input {
   font-weight: 600;
   color: var(--primary);
   text-decoration: none;
-  padding: 7px 14px;
+  padding: 8px 15px;
   border-radius: 999px;
   background: var(--primary-soft);
 }
@@ -381,9 +396,38 @@ button, input {
   box-shadow: var(--shadow-sm);
 }
 
+.detail-hero-grid {
+  display: grid;
+  grid-template-columns: 1fr;
+  gap: 20px;
+  align-items: center;
+}
+
+@media (min-width: 760px) {
+  .detail-hero-grid.has-cover {
+    grid-template-columns: 1fr 290px;
+  }
+}
+
+.detail-cover-wrap {
+  width: 100%;
+  aspect-ratio: 16 / 9;
+  border-radius: var(--radius-md);
+  overflow: hidden;
+  border: 1px solid var(--border);
+  background: var(--bg-subtle);
+}
+
+.detail-cover-img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  display: block;
+}
+
 .detail-title {
   margin: 8px 0 6px;
-  font-size: clamp(1.45rem, 3vw, 1.9rem);
+  font-size: clamp(1.42rem, 3vw, 1.88rem);
   font-weight: 800;
   letter-spacing: -0.02em;
 }
@@ -391,7 +435,7 @@ button, input {
 .detail-subtitle {
   margin: 0 0 10px;
   color: var(--text-sub);
-  font-size: 1rem;
+  font-size: 0.98rem;
 }
 
 .detail-yield {
@@ -403,7 +447,7 @@ button, input {
 /* 발효·오븐 핵심 요약 카드 그리드 */
 .specs-grid {
   display: grid;
-  grid-template-columns: repeat(auto-fit, minmax(155px, 1fr));
+  grid-template-columns: repeat(auto-fit, minmax(165px, 1fr));
   gap: 10px;
   margin-top: 18px;
 }
@@ -427,7 +471,7 @@ button, input {
 }
 
 .spec-value {
-  font-size: 0.95rem;
+  font-size: 0.94rem;
   font-weight: 700;
   color: var(--text-main);
   font-variant-numeric: tabular-nums;
@@ -441,9 +485,9 @@ button, input {
   align-items: start;
 }
 
-@media (min-width: 880px) {
+@media (min-width: 900px) {
   .workbench-layout {
-    grid-template-columns: 400px 1fr;
+    grid-template-columns: 390px 1fr;
     gap: 24px;
   }
 
@@ -465,8 +509,9 @@ button, input {
 
 .panel-title-row {
   display: flex;
-  align-items: baseline;
+  align-items: center;
   justify-content: space-between;
+  flex-wrap: wrap;
   gap: 8px;
   margin-bottom: 14px;
 }
@@ -482,6 +527,18 @@ button, input {
   font-weight: 600;
   color: var(--text-sub);
   font-variant-numeric: tabular-nums;
+}
+
+.visual-toggle-btn {
+  min-height: 34px;
+  padding: 0 12px;
+  border-radius: 999px;
+  border: 1px solid var(--border);
+  background: var(--bg-subtle);
+  color: var(--text-sub);
+  font-size: 0.82rem;
+  font-weight: 600;
+  cursor: pointer;
 }
 
 /* 배합 환산 컨트롤 박스 */
@@ -666,7 +723,7 @@ button, input {
   color: var(--text-muted);
 }
 
-/* 제조 공정 및 팁 */
+/* 제조 공정 및 단계별 시각 가이드 */
 .process-column {
   display: flex;
   flex-direction: column;
@@ -679,16 +736,23 @@ button, input {
   padding: 0;
   display: flex;
   flex-direction: column;
-  gap: 14px;
+  gap: 16px;
 }
 
 .step-card {
-  display: grid;
-  grid-template-columns: 34px 1fr;
-  gap: 14px;
-  padding: 16px;
+  padding: 18px;
   border-radius: var(--radius-md);
   background: var(--bg-subtle);
+  border: 1px solid var(--border);
+  display: flex;
+  flex-direction: column;
+  gap: 14px;
+}
+
+.step-head {
+  display: flex;
+  align-items: center;
+  gap: 12px;
 }
 
 .step-num {
@@ -702,6 +766,7 @@ button, input {
   display: flex;
   align-items: center;
   justify-content: center;
+  flex-shrink: 0;
   font-variant-numeric: tabular-nums;
 }
 
@@ -710,16 +775,120 @@ button, input {
 }
 
 .step-stage {
-  margin: 0 0 4px;
-  font-size: 1.02rem;
+  margin: 0;
+  font-size: 1.06rem;
   font-weight: 700;
 }
 
 .step-detail {
   margin: 0;
-  font-size: 0.97rem;
+  font-size: 0.98rem;
   color: var(--text-main);
-  line-height: 1.68;
+  line-height: 1.72;
+}
+
+/* 공정 본문 내 재료(그램수) 강조 뱃지 */
+.step-ing {
+  font-weight: 700;
+  color: var(--primary);
+  background: var(--primary-soft);
+  padding: 1px 6px;
+  border-radius: 6px;
+  font-variant-numeric: tabular-nums;
+}
+
+.step-ing.scaled {
+  outline: 1px solid var(--primary);
+}
+
+/* 단계별 도해 이미지 박스 */
+.step-visual-box {
+  background: var(--bg-elevated);
+  border: 1px solid var(--border);
+  border-radius: var(--radius-md);
+  padding: 10px;
+  overflow: hidden;
+}
+
+.hide-step-visuals .step-visual-box {
+  display: none;
+}
+
+.step-visual-img {
+  width: 100%;
+  height: auto;
+  display: block;
+  border-radius: var(--radius-sm);
+}
+
+.step-visual-caption {
+  margin-top: 8px;
+  font-size: 0.83rem;
+  color: var(--text-sub);
+  text-align: center;
+  font-weight: 600;
+}
+
+/* 단계별 실제 유튜브 장면 바로보기 */
+.step-video-bar {
+  display: flex;
+  align-items: center;
+  flex-wrap: wrap;
+  gap: 8px;
+}
+
+.video-clip-btn {
+  min-height: 36px;
+  padding: 0 13px;
+  border-radius: 999px;
+  border: 1px solid var(--border-strong);
+  background: var(--bg-elevated);
+  color: var(--text-main);
+  font-size: 0.84rem;
+  font-weight: 700;
+  cursor: pointer;
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+}
+
+.video-clip-btn.open {
+  background: var(--primary);
+  border-color: var(--primary);
+  color: #FFFFFF;
+}
+
+[data-theme="dark"] .video-clip-btn.open {
+  color: #151413;
+}
+
+.video-ext-link {
+  font-size: 0.82rem;
+  font-weight: 600;
+  color: var(--text-sub);
+  text-decoration: none;
+  padding: 5px 10px;
+}
+
+.video-ext-link:hover {
+  color: var(--primary);
+  text-decoration: underline;
+}
+
+.step-iframe-wrap {
+  width: 100%;
+  aspect-ratio: 16 / 9;
+  border-radius: var(--radius-md);
+  overflow: hidden;
+  border: 1px solid var(--border);
+  background: #000000;
+}
+
+.step-iframe-wrap iframe {
+  width: 100%;
+  height: 100%;
+  border: 0;
+  display: block;
 }
 
 .tips-card {
@@ -778,8 +947,8 @@ button, input {
     padding: 16px 14px calc(40px + env(safe-area-inset-bottom, 0px));
   }
 
-  .detail-header, .panel-card {
-    padding: 18px 16px;
+  .detail-header, .panel-card, .step-card {
+    padding: 16px 14px;
   }
 
   .specs-grid {

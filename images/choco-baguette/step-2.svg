@@ -1,0 +1,32 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 260">
+  <rect width="640" height="260" rx="18" fill="#FAF6F0"/>
+  <!-- 왼쪽: 투입 순서 -->
+  <rect x="20" y="20" width="200" height="220" rx="14" fill="#FFFFFF" stroke="#E6DDD0" stroke-width="1.5"/>
+  <text x="120" y="48" text-anchor="middle" font-family="Pretendard, -apple-system, sans-serif" font-size="15" font-weight="700" fill="#3B2618">재료 투입 순서</text>
+  <rect x="38" y="66" width="164" height="40" rx="10" fill="#EDF5FC"/>
+  <text x="120" y="91" text-anchor="middle" font-family="Pretendard, -apple-system, sans-serif" font-size="13" font-weight="700" fill="#1E5A8A">① 물 130g + 이스트 1g</text>
+  <rect x="38" y="116" width="164" height="40" rx="10" fill="#F4EAE4"/>
+  <text x="120" y="141" text-anchor="middle" font-family="Pretendard, -apple-system, sans-serif" font-size="13" font-weight="700" fill="#5C3A21">② 식힌 코코아 페이스트</text>
+  <rect x="38" y="166" width="164" height="40" rx="10" fill="#FDF3E7"/>
+  <text x="120" y="191" text-anchor="middle" font-family="Pretendard, -apple-system, sans-serif" font-size="13" font-weight="700" fill="#9C4C11">③ 중력분 200g + 소금 2g</text>
+
+  <!-- 중앙: 포크로 안에서 밖으로 혼합 -->
+  <rect x="236" y="20" width="196" height="220" rx="14" fill="#FFFFFF" stroke="#E6DDD0" stroke-width="1.5"/>
+  <text x="334" y="48" text-anchor="middle" font-family="Pretendard, -apple-system, sans-serif" font-size="15" font-weight="700" fill="#3B2618">포크로 날가루 없애기</text>
+  <circle cx="334" cy="128" r="54" fill="#EFE6DC" stroke="#BBA995" stroke-width="2"/>
+  <circle cx="334" cy="128" r="42" fill="#5E3C2C"/>
+  <!-- 나선 화살표 -->
+  <path d="M334 128c8 0 12 8 6 14-8 8-22 4-24-8-3-16 14-28 30-24 18 4 26 24 18 40" fill="none" stroke="#FFEAD2" stroke-width="2.5" stroke-linecap="round"/>
+  <path d="M359 148l5 4 4-6" fill="none" stroke="#FFEAD2" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"/>
+  <text x="334" y="206" text-anchor="middle" font-family="Pretendard, -apple-system, sans-serif" font-size="12.5" font-weight="600" fill="#655B50">가운데 → 바깥으로 2~3분</text>
+  <text x="334" y="224" text-anchor="middle" font-family="Pretendard, -apple-system, sans-serif" font-size="12" fill="#8E8377">(치대지 않고 가루만 섞기)</text>
+
+  <!-- 오른쪽: 뚜껑 덮고 30분 휴지 -->
+  <rect x="448" y="20" width="172" height="220" rx="14" fill="#FFFFFF" stroke="#E6DDD0" stroke-width="1.5"/>
+  <text x="534" y="48" text-anchor="middle" font-family="Pretendard, -apple-system, sans-serif" font-size="15" font-weight="700" fill="#3B2618">1차 실온 휴지</text>
+  <rect x="478" y="96" width="112" height="10" rx="5" fill="#B85D19"/>
+  <rect x="484" y="106" width="100" height="68" rx="10" fill="#F5EFE8" stroke="#BBA995" stroke-width="2"/>
+  <path d="M488 142q46-8 92 0v26a6 6 0 0 1-6 6h-80a6 6 0 0 1-6-6z" fill="#5A3928"/>
+  <rect x="486" y="190" width="96" height="30" rx="15" fill="#FCECD9"/>
+  <text x="534" y="210" text-anchor="middle" font-family="Pretendard, -apple-system, sans-serif" font-size="13.5" font-weight="800" fill="#B85D19">실온 30분</text>
+</svg>

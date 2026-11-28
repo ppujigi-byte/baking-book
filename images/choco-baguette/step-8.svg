@@ -1,0 +1,39 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 260">
+  <rect width="640" height="260" rx="18" fill="#FAF6F0"/>
+  <!-- 왼쪽: 아랫단 10분 -->
+  <rect x="20" y="20" width="286" height="220" rx="14" fill="#FFFFFF" stroke="#E6DDD0" stroke-width="1.5"/>
+  <text x="163" y="48" text-anchor="middle" font-family="Pretendard, -apple-system, sans-serif" font-size="15" font-weight="700" fill="#B85D19">1단계: 가장 아랫단 10분 (230℃)</text>
+  <!-- 오븐 내부 프레임 -->
+  <rect x="68" y="68" width="190" height="112" rx="10" fill="#2A2624" stroke="#655B50" stroke-width="2"/>
+  <!-- 윗단 빈 가이드 -->
+  <line x1="78" y1="100" x2="248" y2="100" stroke="#554E49" stroke-width="2" stroke-dasharray="5 5"/>
+  <!-- 아랫단 팬 + 부푸는 빵 -->
+  <rect x="78" y="152" width="170" height="7" rx="3" fill="#B0B5BA"/>
+  <path d="M102 152c4-22 16-30 32-30s28 8 32 30z" fill="#6D442B"/>
+  <path d="M166 152c4-22 16-30 32-30s28 8 32 30z" fill="#6D442B"/>
+  <!-- 아래 열선 -->
+  <line x1="84" y1="170" x2="242" y2="170" stroke="#FF6B2B" stroke-width="4" stroke-linecap="round"/>
+  <text x="163" y="202" text-anchor="middle" font-family="Pretendard, -apple-system, sans-serif" font-size="12.5" font-weight="700" fill="#3B2618">아래 열선 가까이에서 오븐 스프링 유도</text>
+  <text x="163" y="220" text-anchor="middle" font-family="Pretendard, -apple-system, sans-serif" font-size="12" fill="#8E8377">윗면 주름이 자연스럽게 터져 올라옴</text>
+
+  <!-- 화살표 -->
+  <path d="M314 130h20" fill="none" stroke="#B85D19" stroke-width="3" stroke-linecap="round"/>
+  <path d="M328 123l8 7-8 7" fill="none" stroke="#B85D19" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
+
+  <!-- 오른쪽: 윗단 5분 마무리 -->
+  <rect x="342" y="20" width="278" height="220" rx="14" fill="#FFFFFF" stroke="#E6DDD0" stroke-width="1.5"/>
+  <text x="481" y="48" text-anchor="middle" font-family="Pretendard, -apple-system, sans-serif" font-size="15" font-weight="700" fill="#3B2618">2단계: 윗단으로 옮겨 5분 마무리</text>
+  <!-- 오븐 내부 프레임 -->
+  <rect x="386" y="68" width="190" height="112" rx="10" fill="#2A2624" stroke="#655B50" stroke-width="2"/>
+  <line x1="402" y1="78" x2="560" y2="78" stroke="#FF8533" stroke-width="3.5" stroke-linecap="round"/>
+  <!-- 윗단 팬 + 완성 빵 -->
+  <rect x="396" y="114" width="170" height="7" rx="3" fill="#B0B5BA"/>
+  <path d="M420 114c4-24 16-32 32-32s28 8 32 32z" fill="#4A2A18"/>
+  <path d="M442 84l10 8 10-8" fill="none" stroke="#E59A54" stroke-width="2.5" stroke-linecap="round"/>
+  <path d="M484 114c4-24 16-32 32-32s28 8 32 32z" fill="#4A2A18"/>
+  <path d="M506 84l10 8 10-8" fill="none" stroke="#E59A54" stroke-width="2.5" stroke-linecap="round"/>
+  <!-- 아랫단 빈 가이드 -->
+  <line x1="396" y1="154" x2="566" y2="154" stroke="#554E49" stroke-width="2" stroke-dasharray="5 5"/>
+  <text x="481" y="202" text-anchor="middle" font-family="Pretendard, -apple-system, sans-serif" font-size="12.5" font-weight="700" fill="#1E7A46">바삭한 크러스트 &amp; 사르르 녹은 초코 완성</text>
+  <text x="481" y="220" text-anchor="middle" font-family="Pretendard, -apple-system, sans-serif" font-size="12" fill="#8E8377">더 바삭한 식감을 원하면 1~2분 추가</text>
+</svg>

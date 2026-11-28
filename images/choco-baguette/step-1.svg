@@ -1,0 +1,30 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 260">
+  <rect width="640" height="260" rx="18" fill="#FAF6F0"/>
+  <!-- 왼쪽: 코코아 + 끓는 물 섞기 -->
+  <rect x="20" y="20" width="276" height="220" rx="14" fill="#FFFFFF" stroke="#E6DDD0" stroke-width="1.5"/>
+  <text x="158" y="48" text-anchor="middle" font-family="Pretendard, -apple-system, sans-serif" font-size="15" font-weight="700" fill="#3B2618">1. 끓는 물로 코코아 불리기</text>
+  <!-- 김(스팀) -->
+  <path d="M132 76c-5-10 5-14 0-24M158 74c-5-10 5-14 0-24M184 76c-5-10 5-14 0-24" fill="none" stroke="#D96B27" stroke-width="2.5" stroke-linecap="round"/>
+  <!-- 볼 -->
+  <path d="M86 116h144c0 46-28 76-72 76s-72-30-72-76z" fill="#F3EDE3" stroke="#BBA995" stroke-width="2"/>
+  <path d="M98 134h120c-6 30-26 48-60 48s-54-18-60-48z" fill="#4A2C1D"/>
+  <!-- 거품기/스푼 -->
+  <line x1="196" y1="78" x2="164" y2="148" stroke="#8C7A6B" stroke-width="4" stroke-linecap="round"/>
+  <ellipse cx="159" cy="154" rx="12" ry="7" fill="none" stroke="#FFF3E4" stroke-width="2"/>
+  <text x="158" y="214" text-anchor="middle" font-family="Pretendard, -apple-system, sans-serif" font-size="13" font-weight="600" fill="#5C3A21">코코아 10g + 끓는 물 30g → 걸쭉한 농도</text>
+
+  <!-- 중앙 화살표 -->
+  <path d="M306 130h26" fill="none" stroke="#B85D19" stroke-width="3" stroke-linecap="round"/>
+  <path d="M326 123l9 7-9 7" fill="none" stroke="#B85D19" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
+
+  <!-- 오른쪽: 완전히 식히기 -->
+  <rect x="344" y="20" width="276" height="220" rx="14" fill="#FFFFFF" stroke="#E6DDD0" stroke-width="1.5"/>
+  <text x="482" y="48" text-anchor="middle" font-family="Pretendard, -apple-system, sans-serif" font-size="15" font-weight="700" fill="#1E5A8A">2. 미온기 없이 완전히 식히기</text>
+  <!-- 식힌 볼 -->
+  <path d="M410 122h144c0 44-28 72-72 72s-72-28-72-72z" fill="#EDF5FC" stroke="#8FB8DE" stroke-width="2"/>
+  <path d="M422 140h120c-6 28-26 44-60 44s-54-16-60-44z" fill="#3D2216"/>
+  <!-- 쿨링 표시 -->
+  <rect x="430" y="76" width="104" height="28" rx="14" fill="#E3F1FD"/>
+  <text x="482" y="95" text-anchor="middle" font-family="Pretendard, -apple-system, sans-serif" font-size="13" font-weight="700" fill="#1E5A8A">따뜻함 0% 냉각</text>
+  <text x="482" y="214" text-anchor="middle" font-family="Pretendard, -apple-system, sans-serif" font-size="13" font-weight="600" fill="#B85D19">뜨거운 채 넣으면 과발효 주의!</text>
+</svg>
