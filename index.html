@@ -1,0 +1,42 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover" />
+  <meta name="theme-color" content="#FAF7F2" />
+  <meta name="apple-mobile-web-app-capable" content="yes" />
+  <meta name="apple-mobile-web-app-status-bar-style" content="default" />
+  <meta name="apple-mobile-web-app-title" content="제빵노트" />
+  <title>제빵 레시피 북</title>
+  <link rel="icon" type="image/svg+xml" href="./icon.svg" />
+  <link rel="apple-touch-icon" href="./icon.svg" />
+  <link rel="manifest" href="./manifest.json" />
+  <link rel="stylesheet" href="./styles.css" />
+</head>
+<body>
+  <header class="topbar">
+    <div class="topbar-inner">
+      <button type="button" id="homeBrandBtn" class="brand-btn" aria-label="홈으로 이동">
+        <img src="./icon.svg" alt="" class="brand-icon" />
+        <span class="brand-title">제빵 레시피 북</span>
+        <span id="recipeCountBadge" class="brand-count">0개</span>
+      </button>
+
+      <div class="topbar-actions">
+        <button type="button" id="wakeLockBtn" class="pill-action-btn wakelock-btn">
+          <span class="status-dot" aria-hidden="true"></span>
+          <span id="wakeLockText">화면 켜짐 유지</span>
+        </button>
+        <button type="button" id="themeToggleBtn" class="icon-btn" aria-label="테마 전환">다크</button>
+      </div>
+    </div>
+  </header>
+
+  <main id="appMain" class="container"></main>
+
+  <div id="toast" class="toast" role="status" aria-live="polite"></div>
+
+  <script src="./recipes.js"></script>
+  <script src="./app.js"></script>
+</body>
+</html>
