@@ -60,7 +60,6 @@
     }
   }
 
-  // 화면 꺼짐 방지 (Screen Wake Lock API)
   async function requestWakeLock(silent) {
     if (!('wakeLock' in navigator)) {
       if (!silent) showToast('현재 브라우저 환경에서는 화면 켜짐 유지를 지원하지 않습니다.');
@@ -140,12 +139,24 @@
     let sum = 0;
     (recipe.ingredientGroups || []).forEach((group) => {
       (group.items || []).forEach((item) => {
-        if (item.unit === 'g' && typeof item.amount === 'number') {
+        if (!item.excludeFromTotal && item.unit === 'g' && typeof item.amount === 'number') {
           sum += item.amount * factor;
         }
       });
     });
     return Math.round(sum);
+  }
+
+  function getRecipeCover(recipe) {
+    if (recipe.coverImage) return recipe.coverImage;
+    if (recipe.youtubeId) return `https://i.ytimg.com/vi/${encodeURIComponent(recipe.youtubeId)}/maxresdefault.jpg`;
+    return '';
+  }
+
+  function getRecipeSourceUrl(recipe) {
+    if (recipe.source && recipe.source.url) return recipe.source.url;
+    if (recipe.youtubeId) return `https://youtu.be/${encodeURIComponent(recipe.youtubeId)}`;
+    return '';
   }
 
   function getRecipeSpecs(recipe) {
@@ -168,7 +179,10 @@
       .replace(/"/g, '&quot;');
   }
 
-  // 제조 공정 문장 내 {{재료명|수치|단위}} 표기를 '재료명(환산수치g)' 형태로 변환
+  function formatTipHtml(tipStr) {
+    return escapeHtml(tipStr).replace(/\*\*([^*]+)\*\*/g, '<strong>$1</strong>');
+  }
+
   function formatStepDetail(rawText, factor, isScaled) {
     const safe = escapeHtml(rawText);
     return safe.replace(/\{\{([^|}]*)\|([0-9.]+)\|([^}]*)\}\}/g, (_, rawName, rawNum, rawUnit) => {
@@ -180,6 +194,17 @@
         return `<strong class="${cls}">${rawName.trim()}(${formattedVal})</strong>`;
       }
       return `<strong class="${cls}">${formattedVal}</strong>`;
+    });
+  }
+
+  function bindCoverFallbacks(rootEl) {
+    rootEl.querySelectorAll('img[data-yt-fallback]').forEach((img) => {
+      img.addEventListener('error', function onErr() {
+        img.removeEventListener('error', onErr);
+        if (img.src.includes('maxresdefault.jpg')) {
+          img.src = img.src.replace('maxresdefault.jpg', 'hqdefault.jpg');
+        }
+      });
     });
   }
 
@@ -242,7 +267,7 @@
             type="search"
             id="searchInput"
             class="search-input"
-            placeholder="빵 이름이나 재료(예: 바게트, 코코아, 중력분)로 검색..."
+            placeholder="빵 이름이나 재료(예: 오트밀, 바게트, 코코아)로 검색..."
             value="${escapeHtml(state.searchQuery)}"
           />
           ${state.searchQuery ? '<button type="button" id="clearSearchBtn" class="search-clear" aria-label="검색어 지우기">×</button>' : ''}
@@ -269,12 +294,13 @@
           ${filtered.map((r) => {
             const baseFlour = getBaseFlourWeight(r);
             const specs = getRecipeSpecs(r);
-            const bakeSpec = specs.find((s) => s.label.includes('굽기'));
+            const bakeSpec = specs.find((s) => s.highlight) || specs[specs.length - 1];
+            const cover = getRecipeCover(r);
             return `
               <article class="recipe-card" data-recipe-id="${escapeHtml(r.id)}">
-                ${r.coverImage ? `
+                ${cover ? `
                   <div class="card-cover-wrap">
-                    <img src="${escapeHtml(r.coverImage)}" alt="${escapeHtml(r.title)}" class="card-cover-img" loading="lazy" />
+                    <img src="${escapeHtml(cover)}" data-yt-fallback="1" alt="${escapeHtml(r.title)}" class="card-cover-img" loading="lazy" />
                   </div>
                 ` : ''}
                 <div class="card-body">
@@ -287,7 +313,7 @@
                     <p class="card-subtitle">${escapeHtml(r.subtitle || '')}</p>
                   </div>
                   <div class="card-spec-strip">
-                    ${baseFlour > 0 ? `<span class="spec-pill">기준 가루 ${baseFlour}g</span>` : ''}
+                    ${baseFlour > 0 ? `<span class="spec-pill">기준 ${baseFlour}g</span>` : ''}
                     ${bakeSpec ? `<span class="spec-pill">${escapeHtml(bakeSpec.value)}</span>` : ''}
                   </div>
                 </div>
@@ -297,6 +323,8 @@
         </section>
       `}
     `;
+
+    bindCoverFallbacks(els.appMain);
 
     const searchInput = document.getElementById('searchInput');
     if (searchInput) {
@@ -341,19 +369,22 @@
     const presets = [0.5, 1, 1.5, 2, 3];
     const specItems = getRecipeSpecs(recipe);
     const hasAnyStepImage = (recipe.steps || []).some((s) => Boolean(s.image));
+    const flourLabel = recipe.flourInputLabel || '총 가루량 기준 환산';
+    const cover = getRecipeCover(recipe);
+    const sourceUrl = getRecipeSourceUrl(recipe);
 
     els.appMain.innerHTML = `
       <div class="detail-back-row">
         <button type="button" id="backToListBtn" class="back-btn">← 전체 레시피 목록</button>
-        ${recipe.source && recipe.source.url ? `
-          <a class="source-link" href="${escapeHtml(recipe.source.url)}" target="_blank" rel="noopener noreferrer">
-            ${escapeHtml(recipe.source.label || '원본 출처 열기')} ↗
+        ${sourceUrl ? `
+          <a class="source-link" href="${escapeHtml(sourceUrl)}" target="_blank" rel="noopener noreferrer">
+            ${escapeHtml((recipe.source && recipe.source.label) || '원본 출처 열기')} ↗
           </a>
         ` : ''}
       </div>
 
       <header class="detail-header">
-        <div class="detail-hero-grid ${recipe.coverImage ? 'has-cover' : ''}">
+        <div class="detail-hero-grid ${cover ? 'has-cover' : ''}">
           <div>
             <div class="card-top-meta">
               <span class="badge-cat">${escapeHtml(recipe.category || '제빵')}</span>
@@ -363,9 +394,9 @@
             ${recipe.subtitle ? `<p class="detail-subtitle">${escapeHtml(recipe.subtitle)}</p>` : ''}
             ${recipe.yieldText ? `<div class="detail-yield">기준 분량: ${escapeHtml(recipe.yieldText)}</div>` : ''}
           </div>
-          ${recipe.coverImage ? `
+          ${cover ? `
             <div class="detail-cover-wrap">
-              <img src="${escapeHtml(recipe.coverImage)}" alt="${escapeHtml(recipe.title)}" class="detail-cover-img" />
+              <img src="${escapeHtml(cover)}" data-yt-fallback="1" alt="${escapeHtml(recipe.title)}" class="detail-cover-img" />
             </div>
           ` : ''}
         </div>
@@ -404,7 +435,7 @@
             <div class="custom-inputs-row">
               ${baseFlour > 0 ? `
                 <div class="input-group">
-                  <label for="flourGramInput">총 가루량 기준 환산</label>
+                  <label for="flourGramInput">${escapeHtml(flourLabel)}</label>
                   <div class="input-with-unit">
                     <input type="number" id="flourGramInput" min="10" step="10" inputmode="decimal" />
                     <span class="unit-tag">g</span>
@@ -429,7 +460,7 @@
             <div class="panel-title-row">
               <div>
                 <h2 class="panel-title">단계별 제조 공정</h2>
-                <span class="total-weight-badge">본문 괄호 안 그램수도 배합 환산에 맞춰 자동 변경됩니다</span>
+                <span class="total-weight-badge">본문 괄호 안 수치도 배합 환산에 맞춰 자동 변경됩니다</span>
               </div>
               ${hasAnyStepImage ? `
                 <button type="button" id="toggleVisualsBtn" class="visual-toggle-btn">
@@ -480,15 +511,17 @@
 
           ${recipe.tips && recipe.tips.length > 0 ? `
             <section class="tips-card">
-              <h2 class="tips-title">베이킹 핵심 팁 & 메모</h2>
+              <h2 class="tips-title">${escapeHtml(recipe.tipsTitle || '베이킹 핵심 팁 & 메모')}</h2>
               <ul class="tips-list">
-                ${recipe.tips.map((tip) => `<li>${escapeHtml(tip)}</li>`).join('')}
+                ${recipe.tips.map((tip) => `<li>${formatTipHtml(tip)}</li>`).join('')}
               </ul>
             </section>
           ` : ''}
         </div>
       </div>
     `;
+
+    bindCoverFallbacks(els.appMain);
 
     document.getElementById('backToListBtn').addEventListener('click', () => {
       window.location.hash = '';
@@ -504,7 +537,6 @@
       });
     }
 
-    // 단계별 영상 토글 바인딩
     els.appMain.querySelectorAll('.video-clip-btn').forEach((btn) => {
       btn.addEventListener('click', () => {
         const boxId = btn.getAttribute('data-target-box');
@@ -591,7 +623,7 @@
 
     if (totalBadge) {
       const totalG = getTotalWeight(recipe, factor);
-      totalBadge.textContent = totalG > 0 ? `총 배합량 약 ${totalG}g` : '';
+      totalBadge.textContent = totalG > 0 ? `반죽 총량 약 ${totalG}g` : '';
     }
 
     els.appMain.querySelectorAll('.mult-btn').forEach((btn) => {
@@ -635,7 +667,6 @@
       `).join('');
     }
 
-    // 제조 공정 본문 내 재료(그램수) 실시간 연동 업데이트
     els.appMain.querySelectorAll('.step-detail[data-step-index]').forEach((pEl) => {
       const idx = Number(pEl.getAttribute('data-step-index'));
       const stepObj = recipe.steps && recipe.steps[idx];
@@ -644,7 +675,6 @@
       }
     });
 
-    // 배합 변경 시 도해 캡션 보조 안내
     els.appMain.querySelectorAll('.step-visual-caption[data-base-caption]').forEach((capEl) => {
       const baseCap = capEl.getAttribute('data-base-caption') || '';
       capEl.textContent = isScaled

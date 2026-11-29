@@ -1,0 +1,27 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 260">
+  <rect width="640" height="260" rx="18" fill="#FAF6F0"/>
+  <!-- 왼쪽: 한김 식혀 주머니 오픈 -->
+  <rect x="20" y="20" width="292" height="220" rx="14" fill="#FFFFFF" stroke="#E6DDD0" stroke-width="1.5"/>
+  <text x="166" y="48" text-anchor="middle" font-family="Pretendard, -apple-system, sans-serif" font-size="14.5" font-weight="700" fill="#3B2618">1. 한김 식혀 반으로 잘라 주머니 열기</text>
+  <!-- 반원 주머니 피타 모양 -->
+  <path d="M96 112a70 58 0 0 0 140 0z" fill="#D5B280" stroke="#9C7340" stroke-width="2"/>
+  <ellipse cx="166" cy="112" rx="70" ry="14" fill="#FBF3E4" stroke="#9C7340" stroke-width="2"/>
+  <ellipse cx="166" cy="112" rx="54" ry="8" fill="#8A653C"/>
+  <text x="166" y="196" text-anchor="middle" font-family="Pretendard, -apple-system, sans-serif" font-size="12.5" font-weight="700" fill="#B85D19">오래 방치 후 자르면 내부 습기로 질척해짐!</text>
+  <text x="166" y="216" text-anchor="middle" font-family="Pretendard, -apple-system, sans-serif" font-size="12" fill="#8E8377">(안 부풀었으면 또띠아처럼 반 접어 활용)</text>
+
+  <!-- 오른쪽: 속재료 & 스리라차 마요 -->
+  <rect x="328" y="20" width="292" height="220" rx="14" fill="#FFFFFF" stroke="#E6DDD0" stroke-width="1.5"/>
+  <text x="474" y="48" text-anchor="middle" font-family="Pretendard, -apple-system, sans-serif" font-size="14.5" font-weight="700" fill="#3B2618">2. 속재료 채우기 &amp; 추천 소스 배합</text>
+  <!-- 샌드위치 포켓 + 채소 -->
+  <circle cx="402" cy="112" r="14" fill="#5BB85D"/>
+  <circle cx="426" cy="108" r="14" fill="#E6674E"/>
+  <circle cx="448" cy="112" r="14" fill="#F2C94C"/>
+  <path d="M372 118a54 46 0 0 0 108 0z" fill="#D5B280" stroke="#9C7340" stroke-width="2"/>
+  <!-- 스리라차 마요 볼 -->
+  <rect x="498" y="88" width="102" height="68" rx="12" fill="#FDF3E7" stroke="#E2B98F" stroke-width="1.5"/>
+  <text x="549" y="113" text-anchor="middle" font-family="Pretendard, -apple-system, sans-serif" font-size="12.5" font-weight="800" fill="#B85D19">스리라차 마요</text>
+  <text x="549" y="133" text-anchor="middle" font-family="Pretendard, -apple-system, sans-serif" font-size="12" font-weight="700" fill="#5C3A21">마요 2 : 스리라차 1</text>
+  <text x="474" y="198" text-anchor="middle" font-family="Pretendard, -apple-system, sans-serif" font-size="12.5" font-weight="600" fill="#5C3A21">양배추·사과·계란·그릭요거트 등 다양하게 활용</text>
+  <text x="474" y="218" text-anchor="middle" font-family="Pretendard, -apple-system, sans-serif" font-size="12" fill="#8E8377">제작자 답변 소스 비율 그대로 수록</text>
+</svg>
