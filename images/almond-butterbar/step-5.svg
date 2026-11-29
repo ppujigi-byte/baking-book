@@ -1,0 +1,28 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 260">
+  <rect width="640" height="260" rx="18" fill="#FAF6F0"/>
+  <!-- 왼쪽: 밀봉 냉장 숙성 -->
+  <rect x="20" y="20" width="286" height="220" rx="14" fill="#FFFFFF" stroke="#E6DDD0" stroke-width="1.5"/>
+  <text x="163" y="48" text-anchor="middle" font-family="Pretendard, -apple-system, sans-serif" font-size="14.5" font-weight="700" fill="#1E5A8A">1. 완전 냉각 후 밀봉 냉장 숙성</text>
+  <rect x="88" y="86" width="150" height="84" rx="12" fill="#EDF5FC" stroke="#6AA4D9" stroke-width="2"/>
+  <rect x="108" y="114" width="110" height="36" rx="6" fill="#E3B464"/>
+  <text x="163" y="106" text-anchor="middle" font-family="Pretendard, -apple-system, sans-serif" font-size="12" font-weight="800" fill="#1E5A8A">냉장 최소 4시간 ~ 하루</text>
+  <text x="163" y="200" text-anchor="middle" font-family="Pretendard, -apple-system, sans-serif" font-size="12" font-weight="600" fill="#5C3A21">충분히 굳혀야 치아 자국 남는 쫀득함 완성</text>
+  <text x="163" y="219" text-anchor="middle" font-family="Pretendard, -apple-system, sans-serif" font-size="11.5" fill="#8E8377">냉장 5일 이내 · 장기 보관은 소분 냉동</text>
+
+  <!-- 화살표 -->
+  <path d="M314 130h20" fill="none" stroke="#B85D19" stroke-width="3" stroke-linecap="round"/>
+  <path d="M328 123l8 7-8 7" fill="none" stroke="#B85D19" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
+
+  <!-- 오른쪽: 시트 면 위로 뒤집어 커팅 -->
+  <rect x="342" y="20" width="278" height="220" rx="14" fill="#FFFFFF" stroke="#E6DDD0" stroke-width="1.5"/>
+  <text x="481" y="48" text-anchor="middle" font-family="Pretendard, -apple-system, sans-serif" font-size="14.5" font-weight="700" fill="#B85D19">2. 쿠키 시트가 위로 오게 뒤집어 컷팅</text>
+  <!-- 뒤집힌 버터바 (시트가 위, 필링이 아래!) -->
+  <rect x="404" y="112" width="154" height="16" rx="3" fill="#C89B62"/>
+  <rect x="404" y="128" width="154" height="34" rx="3" fill="#F2D488"/>
+  <!-- 6등분 절취선 -->
+  <line x1="455" y1="90" x2="455" y2="168" stroke="#3B2618" stroke-width="2" stroke-dasharray="4 3"/>
+  <line x1="507" y1="90" x2="507" y2="168" stroke="#3B2618" stroke-width="2" stroke-dasharray="4 3"/>
+  <text x="481" y="84" text-anchor="middle" font-family="Pretendard, -apple-system, sans-serif" font-size="12" font-weight="800" fill="#1E7A46">시트 면 위 ↑ 상태에서 수직 커팅</text>
+  <text x="481" y="200" text-anchor="middle" font-family="Pretendard, -apple-system, sans-serif" font-size="12" font-weight="600" fill="#5C3A21">바닥 쿠키 시트가 깨지지 않고 단면 깔끔</text>
+  <text x="481" y="219" text-anchor="middle" font-family="Pretendard, -apple-system, sans-serif" font-size="11.5" fill="#8E8377">14cm 정사각팬 기준 6등분 스틱 컷 추천</text>
+</svg>

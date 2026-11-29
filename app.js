@@ -117,6 +117,9 @@
   function formatAmount(val) {
     const scaled = Number(val);
     if (!Number.isFinite(scaled)) return '';
+    if (scaled > 0 && scaled < 1) {
+      return String(Number(scaled.toFixed(2)));
+    }
     if (Math.abs(scaled - Math.round(scaled)) < 0.05) {
       return String(Math.round(scaled));
     }
