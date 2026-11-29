@@ -1,0 +1,27 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 260">
+  <rect width="640" height="260" rx="18" fill="#FAF6F0"/>
+  <!-- 왼쪽: 극소량 이스트 & 재료 계량 -->
+  <rect x="20" y="20" width="310" height="220" rx="14" fill="#FFFFFF" stroke="#E6DDD0" stroke-width="1.5"/>
+  <text x="175" y="48" text-anchor="middle" font-family="Pretendard, -apple-system, sans-serif" font-size="14.5" font-weight="700" fill="#3B2618">1. 초간단 5가지 재료 혼합</text>
+  <rect x="38" y="66" width="274" height="34" rx="8" fill="#FDF3E7"/>
+  <text x="175" y="88" text-anchor="middle" font-family="Pretendard, -apple-system, sans-serif" font-size="12.5" font-weight="700" fill="#9C4C11">강력분 450g + 통밀 50g + 소금 10g</text>
+  <rect x="38" y="108" width="274" height="34" rx="8" fill="#EDF5FC"/>
+  <text x="175" y="130" text-anchor="middle" font-family="Pretendard, -apple-system, sans-serif" font-size="12.5" font-weight="700" fill="#1E5A8A">미지근한 물 320g (강력분만 500g땐 310g)</text>
+  <rect x="38" y="150" width="274" height="34" rx="8" fill="#E8F5EC"/>
+  <text x="175" y="172" text-anchor="middle" font-family="Pretendard, -apple-system, sans-serif" font-size="12.5" font-weight="800" fill="#1E7A46">드라이이스트 0.8g (1/4작은술 · 큰 꼬집 3~4회)</text>
+  <text x="175" y="214" text-anchor="middle" font-family="Pretendard, -apple-system, sans-serif" font-size="12" fill="#655B50">날가루 없이 한 덩어리로만 뭉치기</text>
+
+  <!-- 화살표 -->
+  <path d="M338 130h20" fill="none" stroke="#B85D19" stroke-width="3" stroke-linecap="round"/>
+  <path d="M352 123l8 7-8 7" fill="none" stroke="#B85D19" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
+
+  <!-- 오른쪽: 1시간 실온 휴지 -->
+  <rect x="366" y="20" width="254" height="220" rx="14" fill="#FFFFFF" stroke="#E6DDD0" stroke-width="1.5"/>
+  <text x="493" y="48" text-anchor="middle" font-family="Pretendard, -apple-system, sans-serif" font-size="14.5" font-weight="700" fill="#B85D19">2. 덮어서 1시간 실온 휴지</text>
+  <rect x="424" y="88" width="138" height="10" rx="5" fill="#B85D19"/>
+  <rect x="430" y="98" width="126" height="72" rx="12" fill="#F5EFE8" stroke="#BBA995" stroke-width="2"/>
+  <path d="M438 136q55-12 110 0v26a8 8 0 0 1-8 8h-94a8 8 0 0 1-8-8z" fill="#DFC7A7"/>
+  <rect x="438" y="184" width="110" height="30" rx="15" fill="#FCECD9"/>
+  <text x="493" y="204" text-anchor="middle" font-family="Pretendard, -apple-system, sans-serif" font-size="13.5" font-weight="800" fill="#B85D19">실온 1시간</text>
+  <text x="493" y="229" text-anchor="middle" font-family="Pretendard, -apple-system, sans-serif" font-size="11.5" fill="#8E8377">자연 수화(글루텐 형성) 대기</text>
+</svg>

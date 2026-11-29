@@ -1,0 +1,32 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 260">
+  <rect width="640" height="260" rx="18" fill="#FAF6F0"/>
+  <!-- 왼쪽: 1차 복합 스팀 굽기 -->
+  <rect x="20" y="20" width="286" height="220" rx="14" fill="#FFFFFF" stroke="#E6DDD0" stroke-width="1.5"/>
+  <text x="163" y="48" text-anchor="middle" font-family="Pretendard, -apple-system, sans-serif" font-size="14" font-weight="700" fill="#1E5A8A">1차: 복합(스팀+열풍) 210~220℃ · 15분</text>
+  <rect x="74" y="70" width="178" height="106" rx="10" fill="#2A2624" stroke="#655B50" stroke-width="2"/>
+  <!-- 스팀 방울 -->
+  <circle cx="112" cy="96" r="3.5" fill="#63B3ED"/>
+  <circle cx="163" cy="92" r="4" fill="#63B3ED"/>
+  <circle cx="214" cy="96" r="3.5" fill="#63B3ED"/>
+  <!-- 부풀어 오르는 깜빠뉴 -->
+  <rect x="90" y="154" width="146" height="6" rx="3" fill="#B0B5BA"/>
+  <path d="M112 154c6-34 24-46 51-46s45 12 51 46z" fill="#D49B5E"/>
+  <path d="M142 112l16-8 14 10" fill="none" stroke="#FFF3E4" stroke-width="2.5" stroke-linecap="round"/>
+  <text x="163" y="200" text-anchor="middle" font-family="Pretendard, -apple-system, sans-serif" font-size="12" font-weight="700" fill="#1E5A8A">직분사 스팀이 껍질 굳음을 막아 볼륨 극대화</text>
+  <text x="163" y="219" text-anchor="middle" font-family="Pretendard, -apple-system, sans-serif" font-size="11.5" fill="#8E8377">제일 아랫단 배치 · 쿠프가 시원하게 터짐</text>
+
+  <!-- 화살표 -->
+  <path d="M314 130h20" fill="none" stroke="#B85D19" stroke-width="3" stroke-linecap="round"/>
+  <path d="M328 123l8 7-8 7" fill="none" stroke="#B85D19" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
+
+  <!-- 오른쪽: 2차 건열 마무리 & 완전 냉각 -->
+  <rect x="342" y="20" width="278" height="220" rx="14" fill="#FFFFFF" stroke="#E6DDD0" stroke-width="1.5"/>
+  <text x="481" y="48" text-anchor="middle" font-family="Pretendard, -apple-system, sans-serif" font-size="14" font-weight="700" fill="#B85D19">2차: 건열 195~200℃ · 10~15분</text>
+  <rect x="392" y="70" width="178" height="106" rx="10" fill="#2A2624" stroke="#655B50" stroke-width="2"/>
+  <line x1="408" y1="82" x2="554" y2="82" stroke="#FF7A2F" stroke-width="3.5" stroke-linecap="round"/>
+  <rect x="408" y="154" width="146" height="6" rx="3" fill="#B0B5BA"/>
+  <path d="M430 154c6-36 24-48 51-48s45 12 51 48z" fill="#B56727"/>
+  <path d="M460 110l16-9 14 10" fill="none" stroke="#FFEAD2" stroke-width="2.5" stroke-linecap="round"/>
+  <text x="481" y="200" text-anchor="middle" font-family="Pretendard, -apple-system, sans-serif" font-size="12" font-weight="700" fill="#1E7A46">스팀 OFF → 바삭한 크러스트 구움색 완성</text>
+  <text x="481" y="219" text-anchor="middle" font-family="Pretendard, -apple-system, sans-serif" font-size="11.5" fill="#B85D19">윗면 진해지면 호일 고정 · 완전히 식힌 뒤 커팅</text>
+</svg>

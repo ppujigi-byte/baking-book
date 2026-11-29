@@ -1,0 +1,20 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 260">
+  <rect width="640" height="260" rx="18" fill="#FAF6F0"/>
+  <!-- 왼쪽: 기포 살려 성형 & 이음매 봉합 -->
+  <rect x="20" y="20" width="292" height="220" rx="14" fill="#FFFFFF" stroke="#E6DDD0" stroke-width="1.5"/>
+  <text x="166" y="48" text-anchor="middle" font-family="Pretendard, -apple-system, sans-serif" font-size="14.5" font-weight="700" fill="#3B2618">1. 2등분 권장 · 기포 살려 성형 봉합</text>
+  <rect x="86" y="84" width="160" height="86" rx="16" fill="#E6CFAF" stroke="#B89668" stroke-width="2"/>
+  <path d="M110 127h112M166 98v58" fill="none" stroke="#9C4C11" stroke-width="2" stroke-dasharray="4 4"/>
+  <text x="166" y="198" text-anchor="middle" font-family="Pretendard, -apple-system, sans-serif" font-size="12" font-weight="700" fill="#B85D19">15L 조리실 맞춤: 반죽 2등분(또는 0.5배 1덩이)</text>
+  <text x="166" y="218" text-anchor="middle" font-family="Pretendard, -apple-system, sans-serif" font-size="11.5" fill="#655B50">직사각형으로 살살 늘려 말아 열린 이음매 꼭꼭 봉합</text>
+
+  <!-- 오른쪽: 쌀가루 반느통 2차 발효 -->
+  <rect x="328" y="20" width="292" height="220" rx="14" fill="#FFFFFF" stroke="#E6DDD0" stroke-width="1.5"/>
+  <text x="474" y="48" text-anchor="middle" font-family="Pretendard, -apple-system, sans-serif" font-size="14.5" font-weight="700" fill="#3B2618">2. 쌀가루 반느통 · 2차 발효 40~50분</text>
+  <!-- 반느통 바구니 -->
+  <path d="M388 106h172c-8 46-36 68-86 68s-78-22-86-68z" fill="#EBD8BE" stroke="#B59874" stroke-width="2.5"/>
+  <path d="M402 124h144M412 142h124" fill="none" stroke="#C5AA87" stroke-width="2"/>
+  <path d="M402 106q72-24 144 0z" fill="#DEC4A1"/>
+  <text x="474" y="198" text-anchor="middle" font-family="Pretendard, -apple-system, sans-serif" font-size="12" font-weight="700" fill="#1E7A46">살짝 눌렀을 때 천천히 올라오며 자국 유지 시 완료</text>
+  <text x="474" y="218" text-anchor="middle" font-family="Pretendard, -apple-system, sans-serif" font-size="11.5" fill="#8E8377">쌀가루 덧가루를 쓰면 들러붙지 않고 하얗게 구워짐</text>
+</svg>

@@ -1,0 +1,24 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 260">
+  <rect width="640" height="260" rx="18" fill="#FAF6F0"/>
+  <!-- 왼쪽: 스트레치 앤 폴드 손동작 -->
+  <rect x="20" y="20" width="292" height="220" rx="14" fill="#FFFFFF" stroke="#E6DDD0" stroke-width="1.5"/>
+  <text x="166" y="48" text-anchor="middle" font-family="Pretendard, -apple-system, sans-serif" font-size="14.5" font-weight="700" fill="#3B2618">1. 물 묻힌 손으로 늘려 접기</text>
+  <circle cx="166" cy="128" r="52" fill="#F5EFE8" stroke="#BBA995" stroke-width="2"/>
+  <ellipse cx="166" cy="134" rx="38" ry="30" fill="#DFC7A7"/>
+  <!-- 끝을 잡고 위로 늘려 반대로 접는 곡선 화살표 -->
+  <path d="M132 134c-8-38 28-56 58-24" fill="none" stroke="#B85D19" stroke-width="3" stroke-linecap="round"/>
+  <path d="M182 108l9 3-4 9" fill="none" stroke="#B85D19" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
+  <text x="166" y="202" text-anchor="middle" font-family="Pretendard, -apple-system, sans-serif" font-size="12.5" font-weight="600" fill="#5C3A21">끝을 잡아 늘어난 만큼 당겨 반대로 접기</text>
+  <text x="166" y="220" text-anchor="middle" font-family="Pretendard, -apple-system, sans-serif" font-size="11.5" fill="#8E8377">볼을 돌려가며 둥글게 한 바퀴 진행</text>
+
+  <!-- 오른쪽: 30분 간격 3세트 -->
+  <rect x="328" y="20" width="292" height="220" rx="14" fill="#FFFFFF" stroke="#E6DDD0" stroke-width="1.5"/>
+  <text x="474" y="48" text-anchor="middle" font-family="Pretendard, -apple-system, sans-serif" font-size="14.5" font-weight="700" fill="#B85D19">2. 30분 간격 × 총 3회 반복</text>
+  <rect x="352" y="72" width="244" height="34" rx="8" fill="#FDF3E7"/>
+  <text x="474" y="94" text-anchor="middle" font-family="Pretendard, -apple-system, sans-serif" font-size="12.5" font-weight="700" fill="#9C4C11">1차 폴딩 → 덮어서 실온 30분</text>
+  <rect x="352" y="114" width="244" height="34" rx="8" fill="#FDF3E7"/>
+  <text x="474" y="136" text-anchor="middle" font-family="Pretendard, -apple-system, sans-serif" font-size="12.5" font-weight="700" fill="#9C4C11">2차 폴딩 → 덮어서 실온 30분</text>
+  <rect x="352" y="156" width="244" height="34" rx="8" fill="#E8F5EC"/>
+  <text x="474" y="178" text-anchor="middle" font-family="Pretendard, -apple-system, sans-serif" font-size="12.5" font-weight="800" fill="#1E7A46">3차 폴딩 완료 → 표면 매끈·탄탄!</text>
+  <text x="474" y="218" text-anchor="middle" font-family="Pretendard, -apple-system, sans-serif" font-size="12" fill="#655B50">반죽기 없이도 튼튼한 글루텐 막 완성</text>
+</svg>

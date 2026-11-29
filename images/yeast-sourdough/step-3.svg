@@ -1,0 +1,28 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 260">
+  <rect width="640" height="260" rx="18" fill="#FAF6F0"/>
+  <!-- 왼쪽: 냉장 저온 발효 14~24시간 -->
+  <rect x="20" y="20" width="320" height="220" rx="14" fill="#FFFFFF" stroke="#E6DDD0" stroke-width="1.5"/>
+  <text x="180" y="48" text-anchor="middle" font-family="Pretendard, -apple-system, sans-serif" font-size="14.5" font-weight="700" fill="#1E5A8A">1. 밀폐 후 냉장 저온 발효 (14~24시간)</text>
+  <rect x="96" y="76" width="168" height="10" rx="5" fill="#5B9BD5"/>
+  <rect x="102" y="86" width="156" height="92" rx="12" fill="#EDF5FC" stroke="#6AA4D9" stroke-width="2"/>
+  <path d="M108 118q72-20 144 0v50a8 8 0 0 1-8 8H116a8 8 0 0 1-8-8z" fill="#DEC4A1"/>
+  <circle cx="142" cy="144" r="5" fill="#FBF6EE"/>
+  <circle cx="180" cy="136" r="6" fill="#FBF6EE"/>
+  <circle cx="214" cy="148" r="5.5" fill="#FBF6EE"/>
+  <circle cx="164" cy="158" r="4.5" fill="#FBF6EE"/>
+  <text x="180" y="202" text-anchor="middle" font-family="Pretendard, -apple-system, sans-serif" font-size="12.5" font-weight="700" fill="#1E5A8A">14~20시간 권장 (최대 24시간 가능)</text>
+  <text x="180" y="220" text-anchor="middle" font-family="Pretendard, -apple-system, sans-serif" font-size="11.5" fill="#8E8377">극소량 이스트가 천천히 발효하며 깊은 풍미 형성</text>
+
+  <!-- 화살표 -->
+  <path d="M348 130h20" fill="none" stroke="#B85D19" stroke-width="3" stroke-linecap="round"/>
+  <path d="M362 123l8 7-8 7" fill="none" stroke="#B85D19" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
+
+  <!-- 오른쪽: 실온 30분 찬기 빼기 -->
+  <rect x="376" y="20" width="244" height="220" rx="14" fill="#FFFFFF" stroke="#E6DDD0" stroke-width="1.5"/>
+  <text x="498" y="48" text-anchor="middle" font-family="Pretendard, -apple-system, sans-serif" font-size="14.5" font-weight="700" fill="#3B2618">2. 성형 전 실온 30분 대기</text>
+  <rect x="430" y="92" width="136" height="80" rx="12" fill="#F5EFE8" stroke="#BBA995" stroke-width="2"/>
+  <path d="M436 122q62-18 124 0v42a6 6 0 0 1-6 6H442a6 6 0 0 1-6-6z" fill="#DEC4A1"/>
+  <rect x="444" y="186" width="108" height="30" rx="15" fill="#FCECD9"/>
+  <text x="498" y="206" text-anchor="middle" font-family="Pretendard, -apple-system, sans-serif" font-size="13" font-weight="800" fill="#B85D19">따뜻한 곳 30분</text>
+  <text x="498" y="229" text-anchor="middle" font-family="Pretendard, -apple-system, sans-serif" font-size="11.5" fill="#8E8377">반죽 긴장 완화 · 성형 준비</text>
+</svg>
