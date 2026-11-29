@@ -34,6 +34,11 @@
 
   <main id="appMain" class="container"></main>
 
+  <div id="photoLightbox" class="lightbox-backdrop" style="display: none;" role="dialog" aria-modal="true" aria-label="사진 크게 보기">
+    <button type="button" id="lightboxCloseBtn" class="lightbox-close" aria-label="닫기">✕ 닫기</button>
+    <img id="lightboxImg" class="lightbox-img" src="" alt="베이킹 실습 사진 확대" />
+  </div>
+
   <div id="toast" class="toast" role="status" aria-live="polite"></div>
 
   <script src="./recipes.js"></script>

@@ -336,8 +336,15 @@ button, input {
 .spec-pill {
   background: var(--bg-subtle);
   padding: 4px 10px;
+  border-radius: 999px;
   border-radius: var(--radius-sm);
   font-variant-numeric: tabular-nums;
+}
+
+.spec-pill.log-pill {
+  background: var(--success-soft);
+  color: var(--success);
+  font-weight: 700;
 }
 
 .empty-state {
@@ -918,6 +925,202 @@ button, input {
   color: var(--text-main);
 }
 
+/* 레시피 하단 베이킹 실습 노트 (사진 + 회차별 후기 카드) */
+.logs-section {
+  margin-top: 24px;
+}
+
+.log-empty-box {
+  background: var(--bg-subtle);
+  border: 1px dashed var(--border-strong);
+  border-radius: var(--radius-md);
+  padding: 22px 18px;
+  text-align: center;
+  color: var(--text-sub);
+  font-size: 0.92rem;
+}
+
+.log-empty-box p {
+  margin: 0;
+}
+
+.logs-timeline {
+  display: flex;
+  flex-direction: column;
+  gap: 16px;
+}
+
+.log-card {
+  background: var(--bg-subtle);
+  border: 1px solid var(--border);
+  border-radius: var(--radius-md);
+  padding: 18px;
+  display: flex;
+  flex-direction: column;
+  gap: 14px;
+}
+
+.log-meta-row {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  flex-wrap: wrap;
+  gap: 8px;
+}
+
+.log-meta-left {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+}
+
+.log-round-badge {
+  font-size: 0.8rem;
+  font-weight: 800;
+  color: #FFFFFF;
+  background: var(--primary);
+  padding: 3px 10px;
+  border-radius: 999px;
+  font-variant-numeric: tabular-nums;
+}
+
+[data-theme="dark"] .log-round-badge {
+  color: #151413;
+}
+
+.log-date {
+  font-size: 0.9rem;
+  font-weight: 700;
+  color: var(--text-main);
+  font-variant-numeric: tabular-nums;
+}
+
+.log-status-badge {
+  font-size: 0.8rem;
+  font-weight: 700;
+  padding: 3px 10px;
+  border-radius: 999px;
+  background: var(--success-soft);
+  color: var(--success);
+}
+
+.log-photos-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(180px, 1fr));
+  gap: 10px;
+}
+
+.log-photos-grid.single-photo {
+  grid-template-columns: minmax(0, 420px);
+}
+
+.log-photo-btn {
+  padding: 0;
+  border: 1px solid var(--border);
+  border-radius: var(--radius-sm);
+  overflow: hidden;
+  background: var(--bg-elevated);
+  cursor: zoom-in;
+  aspect-ratio: 4 / 3;
+  display: block;
+  width: 100%;
+}
+
+.log-photo-img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  display: block;
+  transition: transform 0.2s ease;
+}
+
+.log-photo-btn:hover .log-photo-img {
+  transform: scale(1.02);
+}
+
+.log-points-grid {
+  display: grid;
+  grid-template-columns: 1fr;
+  gap: 10px;
+}
+
+@media (min-width: 720px) {
+  .log-points-grid.two-cols {
+    grid-template-columns: 1fr 1fr;
+  }
+}
+
+.log-point-box {
+  background: var(--bg-elevated);
+  border: 1px solid var(--border);
+  border-radius: var(--radius-sm);
+  padding: 12px 14px;
+}
+
+.log-point-label {
+  font-size: 0.8rem;
+  font-weight: 800;
+  margin-bottom: 4px;
+}
+
+.log-point-box.good .log-point-label {
+  color: var(--success);
+}
+
+.log-point-box.improve .log-point-label {
+  color: var(--primary);
+}
+
+.log-point-text {
+  margin: 0;
+  font-size: 0.94rem;
+  color: var(--text-main);
+  line-height: 1.6;
+}
+
+.log-note-text {
+  margin: 0;
+  font-size: 0.95rem;
+  color: var(--text-main);
+  line-height: 1.65;
+  white-space: pre-line;
+}
+
+/* 사진 확대 라이트박스 모달 */
+.lightbox-backdrop {
+  position: fixed;
+  inset: 0;
+  z-index: 200;
+  background: rgba(12, 10, 9, 0.88);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  padding: 24px;
+}
+
+.lightbox-img {
+  max-width: min(94vw, 1020px);
+  max-height: 86vh;
+  border-radius: var(--radius-md);
+  object-fit: contain;
+  box-shadow: 0 12px 40px rgba(0, 0, 0, 0.5);
+}
+
+.lightbox-close {
+  position: fixed;
+  top: calc(16px + env(safe-area-inset-top, 0px));
+  right: 20px;
+  min-height: 40px;
+  padding: 0 16px;
+  border-radius: 999px;
+  border: 1px solid rgba(255, 255, 255, 0.28);
+  background: rgba(32, 30, 28, 0.85);
+  color: #FFFFFF;
+  font-size: 0.9rem;
+  font-weight: 700;
+  cursor: pointer;
+}
+
 /* 토스트 알림 */
 .toast {
   position: fixed;
@@ -947,7 +1150,7 @@ button, input {
     padding: 16px 14px calc(40px + env(safe-area-inset-bottom, 0px));
   }
 
-  .detail-header, .panel-card, .step-card {
+  .detail-header, .panel-card, .step-card, .log-card {
     padding: 16px 14px;
   }
 

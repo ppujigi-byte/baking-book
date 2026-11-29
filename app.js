@@ -26,6 +26,9 @@
     wakeLockBtn: document.getElementById('wakeLockBtn'),
     wakeLockText: document.getElementById('wakeLockText'),
     themeToggleBtn: document.getElementById('themeToggleBtn'),
+    photoLightbox: document.getElementById('photoLightbox'),
+    lightboxImg: document.getElementById('lightboxImg'),
+    lightboxCloseBtn: document.getElementById('lightboxCloseBtn'),
     toast: document.getElementById('toast')
   };
 
@@ -37,6 +40,31 @@
     clearTimeout(toastTimer);
     toastTimer = setTimeout(() => els.toast.classList.remove('show'), 2400);
   }
+
+  function openLightbox(src, altText) {
+    if (!els.photoLightbox || !els.lightboxImg) return;
+    els.lightboxImg.src = src;
+    els.lightboxImg.alt = altText || '베이킹 실습 사진 확대';
+    els.photoLightbox.style.display = 'flex';
+  }
+
+  function closeLightbox() {
+    if (!els.photoLightbox || !els.lightboxImg) return;
+    els.photoLightbox.style.display = 'none';
+    els.lightboxImg.src = '';
+  }
+
+  if (els.photoLightbox) {
+    els.photoLightbox.addEventListener('click', (e) => {
+      if (e.target === els.photoLightbox) closeLightbox();
+    });
+  }
+  if (els.lightboxCloseBtn) {
+    els.lightboxCloseBtn.addEventListener('click', closeLightbox);
+  }
+  document.addEventListener('keydown', (e) => {
+    if (e.key === 'Escape') closeLightbox();
+  });
 
   function initTheme() {
     const saved = localStorage.getItem('baking_theme');
@@ -211,7 +239,89 @@
     });
   }
 
+  function renderBakingLogsHtml(recipe) {
+    const logs = Array.isArray(recipe.bakingLogs) ? recipe.bakingLogs : [];
+    const totalCount = logs.length;
+
+    if (totalCount === 0) {
+      return `
+        <section class="panel-card logs-section">
+          <div class="panel-title-row">
+            <h2 class="panel-title">베이킹 실습 노트</h2>
+            <span class="total-weight-badge">아직 기록 없음</span>
+          </div>
+          <div class="log-empty-box">
+            <p>직접 구운 뒤 구글 드라이브 <strong>제빵사진</strong> 폴더에 사진을 올리고 제미나이에게 후기를 남기면 회차별 사진과 개선 노트가 이곳에 쌓입니다.</p>
+          </div>
+        </section>
+      `;
+    }
+
+    return `
+      <section class="panel-card logs-section">
+        <div class="panel-title-row">
+          <h2 class="panel-title">베이킹 실습 노트</h2>
+          <span class="total-weight-badge">총 ${totalCount}회 기록</span>
+        </div>
+
+        <div class="logs-timeline">
+          ${logs.map((log, idx) => {
+            const roundLabel = log.round || `${totalCount - idx}회차`;
+            const photos = Array.isArray(log.photos) ? log.photos.filter(Boolean) : [];
+            const hasBothPoints = Boolean(log.goodPoints && log.improvements);
+            return `
+              <article class="log-card">
+                <div class="log-meta-row">
+                  <div class="log-meta-left">
+                    <span class="log-round-badge">${escapeHtml(roundLabel)}</span>
+                    ${log.date ? `<span class="log-date">${escapeHtml(log.date)}</span>` : ''}
+                  </div>
+                  ${log.rating ? `<span class="log-status-badge">${escapeHtml(log.rating)}</span>` : ''}
+                </div>
+
+                ${photos.length > 0 ? `
+                  <div class="log-photos-grid ${photos.length === 1 ? 'single-photo' : ''}">
+                    ${photos.map((photoSrc, pIdx) => `
+                      <button
+                        type="button"
+                        class="log-photo-btn"
+                        data-zoom-src="${escapeHtml(photoSrc)}"
+                        data-zoom-alt="${escapeHtml(recipe.title)} ${escapeHtml(roundLabel)} 사진 ${pIdx + 1}"
+                      >
+                        <img src="${escapeHtml(photoSrc)}" alt="${escapeHtml(recipe.title)} ${escapeHtml(roundLabel)} 사진 ${pIdx + 1}" class="log-photo-img" loading="lazy" />
+                      </button>
+                    `).join('')}
+                  </div>
+                ` : ''}
+
+                ${(log.goodPoints || log.improvements) ? `
+                  <div class="log-points-grid ${hasBothPoints ? 'two-cols' : ''}">
+                    ${log.goodPoints ? `
+                      <div class="log-point-box good">
+                        <div class="log-point-label">잘된 점</div>
+                        <p class="log-point-text">${formatTipHtml(log.goodPoints)}</p>
+                      </div>
+                    ` : ''}
+                    ${log.improvements ? `
+                      <div class="log-point-box improve">
+                        <div class="log-point-label">다음번 개선할 점</div>
+                        <p class="log-point-text">${formatTipHtml(log.improvements)}</p>
+                      </div>
+                    ` : ''}
+                  </div>
+                ` : ''}
+
+                ${log.note ? `<p class="log-note-text">${formatTipHtml(log.note)}</p>` : ''}
+              </article>
+            `;
+          }).join('')}
+        </div>
+      </section>
+    `;
+  }
+
   function syncRouteFromHash() {
+    closeLightbox();
     const hash = window.location.hash || '';
     const match = hash.match(/^#recipe=([^&]+)/);
     if (match) {
@@ -270,7 +380,7 @@
             type="search"
             id="searchInput"
             class="search-input"
-            placeholder="빵 이름이나 재료(예: 오트밀, 바게트, 코코아)로 검색..."
+            placeholder="빵 이름이나 재료(예: 깜빠뉴, 버터바, 오트밀)로 검색..."
             value="${escapeHtml(state.searchQuery)}"
           />
           ${state.searchQuery ? '<button type="button" id="clearSearchBtn" class="search-clear" aria-label="검색어 지우기">×</button>' : ''}
@@ -299,6 +409,7 @@
             const specs = getRecipeSpecs(r);
             const bakeSpec = specs.find((s) => s.highlight) || specs[specs.length - 1];
             const cover = getRecipeCover(r);
+            const logCount = Array.isArray(r.bakingLogs) ? r.bakingLogs.length : 0;
             return `
               <article class="recipe-card" data-recipe-id="${escapeHtml(r.id)}">
                 ${cover ? `
@@ -318,6 +429,7 @@
                   <div class="card-spec-strip">
                     ${baseFlour > 0 ? `<span class="spec-pill">기준 ${baseFlour}g</span>` : ''}
                     ${bakeSpec ? `<span class="spec-pill">${escapeHtml(bakeSpec.value)}</span>` : ''}
+                    ${logCount > 0 ? `<span class="spec-pill log-pill">실습 ${logCount}회</span>` : ''}
                   </div>
                 </div>
               </article>
@@ -522,6 +634,8 @@
           ` : ''}
         </div>
       </div>
+
+      ${renderBakingLogsHtml(recipe)}
     `;
 
     bindCoverFallbacks(els.appMain);
@@ -539,6 +653,12 @@
         toggleVisualsBtn.textContent = state.showStepVisuals ? '단계별 그림 접기' : '단계별 그림 펼치기';
       });
     }
+
+    els.appMain.querySelectorAll('.log-photo-btn').forEach((btn) => {
+      btn.addEventListener('click', () => {
+        openLightbox(btn.getAttribute('data-zoom-src'), btn.getAttribute('data-zoom-alt'));
+      });
+    });
 
     els.appMain.querySelectorAll('.video-clip-btn').forEach((btn) => {
       btn.addEventListener('click', () => {
