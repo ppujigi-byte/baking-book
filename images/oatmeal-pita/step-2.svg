@@ -1,33 +1,28 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 260">
   <rect width="640" height="260" rx="18" fill="#FAF6F0"/>
-  <!-- 왼쪽: 코팅팬 & 작은 사이즈 -->
-  <rect x="20" y="20" width="272" height="220" rx="14" fill="#FFFFFF" stroke="#E6DDD0" stroke-width="1.5"/>
-  <text x="156" y="48" text-anchor="middle" font-family="Pretendard, -apple-system, sans-serif" font-size="14.5" font-weight="700" fill="#3B2618">코팅팬 약불 · 지름 12~13cm로 작게</text>
-  <circle cx="156" cy="126" r="56" fill="#3A3D40" stroke="#555A60" stroke-width="3"/>
-  <circle cx="156" cy="126" r="34" fill="#EFE8DD"/>
-  <!-- 지름 치수선 -->
-  <line x1="122" y1="126" x2="190" y2="126" stroke="#B85D19" stroke-width="2" stroke-dasharray="3 3"/>
-  <text x="156" y="121" text-anchor="middle" font-family="Pretendard, -apple-system, sans-serif" font-size="11.5" font-weight="800" fill="#B85D19">12~13cm</text>
-  <text x="156" y="202" text-anchor="middle" font-family="Pretendard, -apple-system, sans-serif" font-size="12.5" font-weight="600" fill="#5C3A21">약불(인덕션 4~5단) · 총 6장 분량</text>
-  <text x="156" y="220" text-anchor="middle" font-family="Pretendard, -apple-system, sans-serif" font-size="11.5" fill="#8E8377">코팅 약한 팬만 오일 살짝 닦아 코팅</text>
+  <!-- 왼쪽: 2/3 국자 약불 굽기 -->
+  <rect x="20" y="20" width="286" height="220" rx="14" fill="#FFFFFF" stroke="#E6DDD0" stroke-width="1.5"/>
+  <text x="163" y="48" text-anchor="middle" font-family="Pretendard, -apple-system, sans-serif" font-size="14.5" font-weight="700" fill="#3B2618">1. 코팅팬 약불 · 2/3 국자씩 펴기</text>
+  <circle cx="163" cy="126" r="56" fill="#3A3D40" stroke="#555A60" stroke-width="3"/>
+  <circle cx="163" cy="126" r="36" fill="#EFE6D8"/>
+  <text x="163" y="124" text-anchor="middle" font-family="Pretendard, -apple-system, sans-serif" font-size="12.5" font-weight="800" fill="#9C4C11">2/3 국자</text>
+  <text x="163" y="140" text-anchor="middle" font-family="Pretendard, -apple-system, sans-serif" font-size="11" fill="#655B50">(총 3~4장)</text>
+  <text x="163" y="202" text-anchor="middle" font-family="Pretendard, -apple-system, sans-serif" font-size="12.5" font-weight="600" fill="#5C3A21">논스틱 코팅팬 · 시작은 반드시 약불</text>
+  <text x="163" y="220" text-anchor="middle" font-family="Pretendard, -apple-system, sans-serif" font-size="11.5" fill="#8E8377">코팅 약한 팬만 오일을 키친타월로 살짝 도포</text>
 
-  <!-- 오른쪽: 첫 뒤집기 타이밍 비교 (가장 중요한 주의점) -->
-  <rect x="308" y="20" width="312" height="220" rx="14" fill="#FFFFFF" stroke="#E6DDD0" stroke-width="1.5"/>
-  <text x="464" y="48" text-anchor="middle" font-family="Pretendard, -apple-system, sans-serif" font-size="14.5" font-weight="700" fill="#B85D19">첫 뒤집기 타이밍 (최대 실패 원인!)</text>
+  <!-- 화살표 -->
+  <path d="M314 130h20" fill="none" stroke="#B85D19" stroke-width="3" stroke-linecap="round"/>
+  <path d="M328 123l8 7-8 7" fill="none" stroke="#B85D19" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
 
-  <!-- 성급한 뒤집기 X -->
-  <circle cx="386" cy="124" r="38" fill="#F7F5F0" stroke="#D9534F" stroke-width="2.5"/>
-  <text x="386" y="128" text-anchor="middle" font-family="Pretendard, -apple-system, sans-serif" font-size="12" font-weight="700" fill="#A94442">윗면 흰색</text>
-  <text x="386" y="182" text-anchor="middle" font-family="Pretendard, -apple-system, sans-serif" font-size="12" font-weight="800" fill="#C9302C">뒤집기 금지 ✕</text>
-  <text x="386" y="199" text-anchor="middle" font-family="Pretendard, -apple-system, sans-serif" font-size="11" fill="#8E8377">팬에 붙고 찢어짐</text>
-
-  <!-- 적정 뒤집기 O -->
-  <circle cx="540" cy="124" r="38" fill="#D8C29D" stroke="#1E7A46" stroke-width="2.5"/>
-  <text x="540" y="128" text-anchor="middle" font-family="Pretendard, -apple-system, sans-serif" font-size="12" font-weight="700" fill="#4A3520">전체 베이지빛</text>
-  <text x="540" y="182" text-anchor="middle" font-family="Pretendard, -apple-system, sans-serif" font-size="12" font-weight="800" fill="#1E7A46">첫 뒤집기 ○</text>
-  <text x="540" y="199" text-anchor="middle" font-family="Pretendard, -apple-system, sans-serif" font-size="11" fill="#8E8377">1분 30초~최대 5분 대기</text>
-
-  <path d="M442 124h38" fill="none" stroke="#655B50" stroke-width="2.2" stroke-linecap="round"/>
-  <path d="M474 119l7 5-7 5" fill="none" stroke="#655B50" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/>
-  <text x="464" y="224" text-anchor="middle" font-family="Pretendard, -apple-system, sans-serif" font-size="11.5" font-weight="600" fill="#5C3A21">가장자리부터 중앙까지 베이지색으로 마른 뒤 뒤집기</text>
+  <!-- 오른쪽: 윗면 익으면 뒤집기 -->
+  <rect x="342" y="20" width="278" height="220" rx="14" fill="#FFFFFF" stroke="#E6DDD0" stroke-width="1.5"/>
+  <text x="481" y="48" text-anchor="middle" font-family="Pretendard, -apple-system, sans-serif" font-size="14.5" font-weight="700" fill="#B85D19">2. 윗면이 마르듯 익으면 첫 뒤집기</text>
+  <circle cx="422" cy="124" r="34" fill="#F7F5F0" stroke="#D9534F" stroke-width="2"/>
+  <text x="422" y="128" text-anchor="middle" font-family="Pretendard, -apple-system, sans-serif" font-size="11.5" font-weight="700" fill="#A94442">젖은 흰색 ✕</text>
+  <path d="M466 124h26" fill="none" stroke="#655B50" stroke-width="2" stroke-linecap="round"/>
+  <path d="M486 119l6 5-6 5" fill="none" stroke="#655B50" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+  <circle cx="538" cy="124" r="34" fill="#D8C29D" stroke="#1E7A46" stroke-width="2.5"/>
+  <text x="538" y="128" text-anchor="middle" font-family="Pretendard, -apple-system, sans-serif" font-size="11.5" font-weight="700" fill="#3B2618">윗면 익음 ○</text>
+  <text x="481" y="198" text-anchor="middle" font-family="Pretendard, -apple-system, sans-serif" font-size="12" font-weight="700" fill="#1E7A46">표면 물기가 사라지고 베이지빛일 때 뒤집기</text>
+  <text x="481" y="218" text-anchor="middle" font-family="Pretendard, -apple-system, sans-serif" font-size="11.5" fill="#8E8377">덜 익었을 때 뒤집으면 찢어져 부풀지 않음</text>
 </svg>

@@ -1,28 +1,27 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 260">
   <rect width="640" height="260" rx="18" fill="#FAF6F0"/>
-  <!-- 왼쪽: 믹서기 분쇄 -->
+  <!-- 왼쪽: 재료 계량 -->
   <rect x="20" y="20" width="286" height="220" rx="14" fill="#FFFFFF" stroke="#E6DDD0" stroke-width="1.5"/>
-  <text x="163" y="48" text-anchor="middle" font-family="Pretendard, -apple-system, sans-serif" font-size="15" font-weight="700" fill="#3B2618">1. 오트밀 2컵 + 물 3컵 곱게 갈기</text>
-  <!-- 블렌더 용기 -->
-  <path d="M118 72h90l-10 88h-70z" fill="#EDF5FC" stroke="#8FB8DE" stroke-width="2"/>
-  <path d="M122 104h82l-6 54h-70z" fill="#E6D8C5"/>
-  <!-- 회전 날 표시 -->
-  <path d="M148 134c10-10 20 10 30 0" fill="none" stroke="#8C6D4F" stroke-width="2.5" stroke-linecap="round"/>
-  <rect x="124" y="160" width="78" height="24" rx="6" fill="#555A60"/>
-  <text x="163" y="204" text-anchor="middle" font-family="Pretendard, -apple-system, sans-serif" font-size="12.5" font-weight="700" fill="#5C3A21">퀵오트밀 185g(2컵) + 물 600g(3컵)</text>
-  <text x="163" y="222" text-anchor="middle" font-family="Pretendard, -apple-system, sans-serif" font-size="12" fill="#8E8377">소금 무첨가 · 롤드오트 사용도 가능</text>
+  <text x="163" y="48" text-anchor="middle" font-family="Pretendard, -apple-system, sans-serif" font-size="14.5" font-weight="700" fill="#3B2618">1. 황금 비율 재료 한 번에 투입</text>
+  <rect x="44" y="68" width="238" height="36" rx="8" fill="#FDF3E7"/>
+  <text x="163" y="91" text-anchor="middle" font-family="Pretendard, -apple-system, sans-serif" font-size="13" font-weight="800" fill="#9C4C11">오트밀 100g (롤드·퀵 모두 가능)</text>
+  <rect x="44" y="112" width="238" height="36" rx="8" fill="#EDF5FC"/>
+  <text x="163" y="135" text-anchor="middle" font-family="Pretendard, -apple-system, sans-serif" font-size="13" font-weight="800" fill="#1E5A8A">물 250ml (250g · 1:2.5 안정 비율)</text>
+  <rect x="44" y="156" width="238" height="34" rx="8" fill="#F3EDE3"/>
+  <text x="163" y="178" text-anchor="middle" font-family="Pretendard, -apple-system, sans-serif" font-size="12.5" font-weight="700" fill="#5C3A21">소금 0.5작은술 (약 2.5g · 생략 가능)</text>
+  <text x="163" y="218" text-anchor="middle" font-family="Pretendard, -apple-system, sans-serif" font-size="11.5" fill="#8E8377">그램 계량이라 농도 편차 없이 일정함</text>
 
   <!-- 화살표 -->
   <path d="M314 130h20" fill="none" stroke="#B85D19" stroke-width="3" stroke-linecap="round"/>
   <path d="M328 123l8 7-8 7" fill="none" stroke="#B85D19" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
 
-  <!-- 오른쪽: 10분 불리기 -->
+  <!-- 오른쪽: 믹서기 곱게 분쇄 -->
   <rect x="342" y="20" width="278" height="220" rx="14" fill="#FFFFFF" stroke="#E6DDD0" stroke-width="1.5"/>
-  <text x="481" y="48" text-anchor="middle" font-family="Pretendard, -apple-system, sans-serif" font-size="15" font-weight="700" fill="#B85D19">2. 실온에서 약 10분 불리기 (댓글 팁)</text>
-  <path d="M412 114h138c0 42-26 68-69 68s-69-26-69-68z" fill="#F5EFE8" stroke="#BBA995" stroke-width="2"/>
-  <path d="M422 130h118c-6 26-24 42-59 42s-53-16-59-42z" fill="#DDD0BC"/>
-  <rect x="431" y="74" width="100" height="28" rx="14" fill="#FCECD9"/>
-  <text x="481" y="93" text-anchor="middle" font-family="Pretendard, -apple-system, sans-serif" font-size="13" font-weight="800" fill="#B85D19">약 10분 대기</text>
-  <text x="481" y="204" text-anchor="middle" font-family="Pretendard, -apple-system, sans-serif" font-size="12.5" font-weight="600" fill="#5C3A21">간 직후엔 죽처럼 묽은 것이 정상!</text>
-  <text x="481" y="222" text-anchor="middle" font-family="Pretendard, -apple-system, sans-serif" font-size="12" fill="#8E8377">잠시 불리면 수분을 머금어 굽기 편해짐</text>
+  <text x="481" y="48" text-anchor="middle" font-family="Pretendard, -apple-system, sans-serif" font-size="14.5" font-weight="700" fill="#B85D19">2. 믹서기에 곱게 갈아 반죽 완성</text>
+  <path d="M436 74h90l-10 86h-70z" fill="#EDF5FC" stroke="#8FB8DE" stroke-width="2"/>
+  <path d="M440 102h82l-6 56h-70z" fill="#E3D4BE"/>
+  <path d="M466 132c10-10 20 10 30 0" fill="none" stroke="#8C6D4F" stroke-width="2.5" stroke-linecap="round"/>
+  <rect x="442" y="160" width="78" height="22" rx="6" fill="#555A60"/>
+  <text x="481" y="204" text-anchor="middle" font-family="Pretendard, -apple-system, sans-serif" font-size="12.5" font-weight="600" fill="#5C3A21">입자가 보이지 않게 매끈하게 분쇄</text>
+  <text x="481" y="222" text-anchor="middle" font-family="Pretendard, -apple-system, sans-serif" font-size="11.5" fill="#8E8377">약 3~5분 두면 수분을 머금어 더 찰져짐</text>
 </svg>

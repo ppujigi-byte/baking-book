@@ -1,31 +1,29 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 260">
   <rect width="640" height="260" rx="18" fill="#FAF6F0"/>
-  <!-- 왼쪽: 반복 뒤집기 & 누르기 -->
+  <!-- 왼쪽: 중불로 올리고 윗면 누르기 -->
   <rect x="20" y="20" width="292" height="220" rx="14" fill="#FFFFFF" stroke="#E6DDD0" stroke-width="1.5"/>
-  <text x="166" y="48" text-anchor="middle" font-family="Pretendard, -apple-system, sans-serif" font-size="14.5" font-weight="700" fill="#3B2618">1. 약불~중약불에서 누르며 반복 뒤집기</text>
-  <!-- 프라이팬 단면 -->
+  <text x="166" y="48" text-anchor="middle" font-family="Pretendard, -apple-system, sans-serif" font-size="14.5" font-weight="700" fill="#B85D19">1. 중불로 올리고 뒤집개로 누르기</text>
   <rect x="64" y="160" width="204" height="10" rx="5" fill="#45494E"/>
-  <!-- 살짝 부푸는 반죽 -->
+  <line x1="94" y1="176" x2="238" y2="176" stroke="#FF7A2F" stroke-width="3.5" stroke-linecap="round"/>
   <path d="M92 160c14-26 134-26 148 0z" fill="#D5B88C" stroke="#A68458" stroke-width="2"/>
   <!-- 뒤집개 누르기 -->
   <rect x="136" y="116" width="60" height="8" rx="4" fill="#7A6E65"/>
   <line x1="166" y1="76" x2="166" y2="116" stroke="#7A6E65" stroke-width="6" stroke-linecap="round"/>
   <path d="M142 92v14M190 92v14" fill="none" stroke="#B85D19" stroke-width="2.5" stroke-linecap="round"/>
-  <text x="166" y="202" text-anchor="middle" font-family="Pretendard, -apple-system, sans-serif" font-size="12.5" font-weight="600" fill="#5C3A21">반대면 1분 30초 익힌 뒤 중약불로 변경</text>
-  <text x="166" y="220" text-anchor="middle" font-family="Pretendard, -apple-system, sans-serif" font-size="12" fill="#B85D19">자주 뒤집고 꾹꾹 눌러야 수증기 포켓 형성</text>
+  <text x="166" y="202" text-anchor="middle" font-family="Pretendard, -apple-system, sans-serif" font-size="12.5" font-weight="700" fill="#5C3A21">불을 중불로 올려 내부 수증기 급팽창</text>
+  <text x="166" y="220" text-anchor="middle" font-family="Pretendard, -apple-system, sans-serif" font-size="11.5" fill="#8E8377">윗면과 가장자리를 지그시 눌러 공기길 확보</text>
 
   <!-- 화살표 -->
   <path d="M320 130h20" fill="none" stroke="#B85D19" stroke-width="3" stroke-linecap="round"/>
   <path d="M334 123l8 7-8 7" fill="none" stroke="#B85D19" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
 
-  <!-- 오른쪽: 공처럼 부풀어 오름 -->
+  <!-- 오른쪽: 공처럼 빵빵한 포켓 완성 -->
   <rect x="348" y="20" width="272" height="220" rx="14" fill="#FFFFFF" stroke="#E6DDD0" stroke-width="1.5"/>
-  <text x="484" y="48" text-anchor="middle" font-family="Pretendard, -apple-system, sans-serif" font-size="14.5" font-weight="700" fill="#1E7A46">2. 빵빵하게 부풀어 오르면 완성</text>
+  <text x="484" y="48" text-anchor="middle" font-family="Pretendard, -apple-system, sans-serif" font-size="14.5" font-weight="700" fill="#1E7A46">2. 봉긋하게 부풀어 주머니 완성</text>
   <rect x="386" y="160" width="196" height="10" rx="5" fill="#45494E"/>
-  <!-- 크게 부푼 피타 단면 -->
   <ellipse cx="484" cy="134" rx="70" ry="30" fill="#CFA974" stroke="#9C7340" stroke-width="2"/>
   <ellipse cx="484" cy="134" rx="54" ry="17" fill="#FFF9F0"/>
-  <text x="484" y="138" text-anchor="middle" font-family="Pretendard, -apple-system, sans-serif" font-size="12" font-weight="700" fill="#9C4C11">내부 빈 주머니 생성!</text>
-  <text x="484" y="202" text-anchor="middle" font-family="Pretendard, -apple-system, sans-serif" font-size="12.5" font-weight="600" fill="#5C3A21">부푸는 데 시간이 걸리므로 충분히 굽기</text>
-  <text x="484" y="220" text-anchor="middle" font-family="Pretendard, -apple-system, sans-serif" font-size="12" fill="#8E8377">누룽지처럼 고소한 향이 올라오면 완료</text>
+  <text x="484" y="138" text-anchor="middle" font-family="Pretendard, -apple-system, sans-serif" font-size="12" font-weight="700" fill="#9C4C11">속 주머니(포켓) 팽창!</text>
+  <text x="484" y="202" text-anchor="middle" font-family="Pretendard, -apple-system, sans-serif" font-size="12.5" font-weight="600" fill="#5C3A21">1:2.5 농도라 훨씬 빠르고 도톰하게 부풂</text>
+  <text x="484" y="220" text-anchor="middle" font-family="Pretendard, -apple-system, sans-serif" font-size="11.5" fill="#8E8377">앞뒤 노릇하게 구워 꺼내기</text>
 </svg>

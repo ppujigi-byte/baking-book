@@ -1,27 +1,28 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 260">
   <rect width="640" height="260" rx="18" fill="#FAF6F0"/>
-  <!-- 왼쪽: 한김 식혀 주머니 오픈 -->
+  <!-- 왼쪽: 초간단 당근 라페 버무리기 -->
   <rect x="20" y="20" width="292" height="220" rx="14" fill="#FFFFFF" stroke="#E6DDD0" stroke-width="1.5"/>
-  <text x="166" y="48" text-anchor="middle" font-family="Pretendard, -apple-system, sans-serif" font-size="14.5" font-weight="700" fill="#3B2618">1. 한김 식혀 반으로 잘라 주머니 열기</text>
-  <!-- 반원 주머니 피타 모양 -->
-  <path d="M96 112a70 58 0 0 0 140 0z" fill="#D5B280" stroke="#9C7340" stroke-width="2"/>
-  <ellipse cx="166" cy="112" rx="70" ry="14" fill="#FBF3E4" stroke="#9C7340" stroke-width="2"/>
-  <ellipse cx="166" cy="112" rx="54" ry="8" fill="#8A653C"/>
-  <text x="166" y="196" text-anchor="middle" font-family="Pretendard, -apple-system, sans-serif" font-size="12.5" font-weight="700" fill="#B85D19">오래 방치 후 자르면 내부 습기로 질척해짐!</text>
-  <text x="166" y="216" text-anchor="middle" font-family="Pretendard, -apple-system, sans-serif" font-size="12" fill="#8E8377">(안 부풀었으면 또띠아처럼 반 접어 활용)</text>
+  <text x="166" y="48" text-anchor="middle" font-family="Pretendard, -apple-system, sans-serif" font-size="14.5" font-weight="700" fill="#3B2618">1. 초간단 당근 라페 만들기</text>
+  <path d="M98 110h136c0 44-28 70-68 70s-68-26-68-70z" fill="#F5EFE8" stroke="#BBA995" stroke-width="2"/>
+  <!-- 채썬 당근 표현 -->
+  <path d="M122 126l32 10M140 120l38 14M156 138l36-8M128 144l40 6" fill="none" stroke="#EE7838" stroke-width="4" stroke-linecap="round"/>
+  <circle cx="150" cy="134" r="2.5" fill="#6B4C2A"/>
+  <circle cx="176" cy="128" r="2.5" fill="#6B4C2A"/>
+  <circle cx="164" cy="146" r="2.5" fill="#6B4C2A"/>
+  <text x="166" y="200" text-anchor="middle" font-family="Pretendard, -apple-system, sans-serif" font-size="12" font-weight="700" fill="#B85D19">채썬 당근 한 주먹 + 홀그레인 머스타드 1스푼</text>
+  <text x="166" y="219" text-anchor="middle" font-family="Pretendard, -apple-system, sans-serif" font-size="11.5" fill="#8E8377">+ 알룰로스 2스푼 · 소금 1꼬집 (생략 가능)</text>
 
-  <!-- 오른쪽: 속재료 & 스리라차 마요 -->
-  <rect x="328" y="20" width="292" height="220" rx="14" fill="#FFFFFF" stroke="#E6DDD0" stroke-width="1.5"/>
-  <text x="474" y="48" text-anchor="middle" font-family="Pretendard, -apple-system, sans-serif" font-size="14.5" font-weight="700" fill="#3B2618">2. 속재료 채우기 &amp; 추천 소스 배합</text>
-  <!-- 샌드위치 포켓 + 채소 -->
-  <circle cx="402" cy="112" r="14" fill="#5BB85D"/>
-  <circle cx="426" cy="108" r="14" fill="#E6674E"/>
-  <circle cx="448" cy="112" r="14" fill="#F2C94C"/>
-  <path d="M372 118a54 46 0 0 0 108 0z" fill="#D5B280" stroke="#9C7340" stroke-width="2"/>
-  <!-- 스리라차 마요 볼 -->
-  <rect x="498" y="88" width="102" height="68" rx="12" fill="#FDF3E7" stroke="#E2B98F" stroke-width="1.5"/>
-  <text x="549" y="113" text-anchor="middle" font-family="Pretendard, -apple-system, sans-serif" font-size="12.5" font-weight="800" fill="#B85D19">스리라차 마요</text>
-  <text x="549" y="133" text-anchor="middle" font-family="Pretendard, -apple-system, sans-serif" font-size="12" font-weight="700" fill="#5C3A21">마요 2 : 스리라차 1</text>
-  <text x="474" y="198" text-anchor="middle" font-family="Pretendard, -apple-system, sans-serif" font-size="12.5" font-weight="600" fill="#5C3A21">양배추·사과·계란·그릭요거트 등 다양하게 활용</text>
-  <text x="474" y="218" text-anchor="middle" font-family="Pretendard, -apple-system, sans-serif" font-size="12" fill="#8E8377">제작자 답변 소스 비율 그대로 수록</text>
+  <!-- 화살표 -->
+  <path d="M320 130h20" fill="none" stroke="#B85D19" stroke-width="3" stroke-linecap="round"/>
+  <path d="M334 123l8 7-8 7" fill="none" stroke="#B85D19" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
+
+  <!-- 오른쪽: 가위로 반 잘라 당근라페 채우기 -->
+  <rect x="348" y="20" width="272" height="220" rx="14" fill="#FFFFFF" stroke="#E6DDD0" stroke-width="1.5"/>
+  <text x="484" y="48" text-anchor="middle" font-family="Pretendard, -apple-system, sans-serif" font-size="14.5" font-weight="700" fill="#1E7A46">2. 가위로 반 잘라 주머니 채우기</text>
+  <!-- 당근 라페 채운 피타 포켓 -->
+  <path d="M446 98l14-14M464 96l10-16M484 96l8-15M502 98l14-12" fill="none" stroke="#EE7838" stroke-width="4.5" stroke-linecap="round"/>
+  <path d="M414 108a70 58 0 0 0 140 0z" fill="#D5B280" stroke="#9C7340" stroke-width="2"/>
+  <ellipse cx="484" cy="108" rx="70" ry="12" fill="#FBF3E4" stroke="#9C7340" stroke-width="2"/>
+  <text x="484" y="198" text-anchor="middle" font-family="Pretendard, -apple-system, sans-serif" font-size="12.5" font-weight="700" fill="#5C3A21">가위로 반 자르면 속 주머니가 깔끔히 열림</text>
+  <text x="484" y="218" text-anchor="middle" font-family="Pretendard, -apple-system, sans-serif" font-size="11.5" fill="#8E8377">닭가슴살·계란·양상추 등을 함께 넣어도 잘 어울림</text>
 </svg>
