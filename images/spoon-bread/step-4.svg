@@ -1,0 +1,39 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 260">
+  <rect width="640" height="260" rx="18" fill="#FAF6F0"/>
+  <!-- 1칸: 숟가락 팬닝 & 덧가루 -->
+  <rect x="18" y="20" width="192" height="220" rx="14" fill="#FFFFFF" stroke="#E6DDD0" stroke-width="1.5"/>
+  <text x="114" y="46" text-anchor="middle" font-family="Pretendard, -apple-system, sans-serif" font-size="13.5" font-weight="700" fill="#3B2618">1. 숟가락 팬닝 + 덧가루</text>
+  <rect x="40" y="76" width="148" height="88" rx="8" fill="#F2ECE1" stroke="#B8AA96" stroke-width="1.8"/>
+  <ellipse cx="78" cy="104" rx="20" ry="14" fill="#EBD3A7" stroke="#C9A66B" stroke-width="1.4"/>
+  <ellipse cx="148" cy="104" rx="20" ry="14" fill="#EBD3A7" stroke="#C9A66B" stroke-width="1.4"/>
+  <ellipse cx="78" cy="138" rx="20" ry="14" fill="#EBD3A7" stroke="#C9A66B" stroke-width="1.4"/>
+  <ellipse cx="148" cy="138" rx="20" ry="14" fill="#EBD3A7" stroke="#C9A66B" stroke-width="1.4"/>
+  <circle cx="74" cy="100" r="1.5" fill="#FFFFFF"/>
+  <circle cx="84" cy="105" r="1.5" fill="#FFFFFF"/>
+  <circle cx="146" cy="101" r="1.5" fill="#FFFFFF"/>
+  <text x="114" y="192" text-anchor="middle" font-family="Pretendard, -apple-system, sans-serif" font-size="11.5" font-weight="700" fill="#5C3A21">물·오일 묻힌 숟가락으로 3~4개씩</text>
+  <text x="114" y="212" text-anchor="middle" font-family="Pretendard, -apple-system, sans-serif" font-size="11" fill="#8E8377">종이호일 재단 · 밀가루 솔솔 뿌리기</text>
+
+  <!-- 2칸: 스팀쿡 1차 복합 굽기 -->
+  <rect x="224" y="20" width="192" height="220" rx="14" fill="#FFFFFF" stroke="#E6DDD0" stroke-width="1.5"/>
+  <text x="320" y="46" text-anchor="middle" font-family="Pretendard, -apple-system, sans-serif" font-size="13.5" font-weight="700" fill="#1E5A8A">2. 복합(스팀) 190℃ · 8분</text>
+  <rect x="250" y="74" width="140" height="92" rx="8" fill="#2A2624" stroke="#655B50" stroke-width="2"/>
+  <rect x="262" y="148" width="116" height="5" rx="2.5" fill="#B0B5BA"/>
+  <path d="M274 148c3-22 14-30 26-30s23 8 26 30z" fill="#E8C589"/>
+  <path d="M326 148c3-22 14-30 26-30s23 8 26 30z" fill="#E8C589"/>
+  <path d="M286 96c0-6 6-8 6-14M320 96c0-6 6-8 6-14M354 96c0-6 6-8 6-14" fill="none" stroke="#76C4FF" stroke-width="2" stroke-linecap="round"/>
+  <text x="320" y="192" text-anchor="middle" font-family="Pretendard, -apple-system, sans-serif" font-size="11.5" font-weight="700" fill="#1E5A8A">제일 아랫단 · 수증기로 폭신 팽창</text>
+  <text x="320" y="212" text-anchor="middle" font-family="Pretendard, -apple-system, sans-serif" font-size="11" fill="#8E8377">(단독 굽기 시 에프 185~190℃ 직행)</text>
+
+  <!-- 3칸: 2차 건열 마무리 -->
+  <rect x="430" y="20" width="192" height="220" rx="14" fill="#FFFFFF" stroke="#E6DDD0" stroke-width="1.5"/>
+  <text x="526" y="46" text-anchor="middle" font-family="Pretendard, -apple-system, sans-serif" font-size="13.5" font-weight="700" fill="#B85D19">3. 에프 185~190℃ · 8~10분</text>
+  <rect x="456" y="74" width="140" height="92" rx="8" fill="#2A2624" stroke="#655B50" stroke-width="2"/>
+  <rect x="468" y="148" width="116" height="5" rx="2.5" fill="#B0B5BA"/>
+  <path d="M478 148c3-26 15-34 28-34s25 8 28 34z" fill="#C9883B"/>
+  <path d="M532 148c3-26 15-34 28-34s25 8 28 34z" fill="#C9883B"/>
+  <circle cx="502" cy="122" r="1.6" fill="#FAF0DF"/>
+  <circle cx="556" cy="122" r="1.6" fill="#FAF0DF"/>
+  <text x="526" y="192" text-anchor="middle" font-family="Pretendard, -apple-system, sans-serif" font-size="11.5" font-weight="700" fill="#B85D19">스팀 OFF 건열로 겉바속쫄 완성</text>
+  <text x="526" y="212" text-anchor="middle" font-family="Pretendard, -apple-system, sans-serif" font-size="11" fill="#8E8377">(에프 단독 코스는 총 16~18분)</text>
+</svg>

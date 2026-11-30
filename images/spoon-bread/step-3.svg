@@ -1,0 +1,30 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 260">
+  <rect width="640" height="260" rx="18" fill="#FAF6F0"/>
+  <!-- 왼쪽: 발효 시작 -->
+  <rect x="20" y="20" width="286" height="220" rx="14" fill="#FFFFFF" stroke="#E6DDD0" stroke-width="1.5"/>
+  <text x="163" y="48" text-anchor="middle" font-family="Pretendard, -apple-system, sans-serif" font-size="14.5" font-weight="700" fill="#3B2618">1. 밀봉 후 따뜻한 실온 발효</text>
+  <line x1="82" y1="96" x2="244" y2="96" stroke="#7FB3D5" stroke-width="3" stroke-dasharray="5 3"/>
+  <path d="M90 98h146l-14 74c-2 8-9 14-18 14h-82c-9 0-16-6-18-14z" fill="#FAF4EB" stroke="#C9B393" stroke-width="2"/>
+  <path d="M106 152c18-8 38-8 57-6s38 2 57 6l-6 20c-2 6-7 10-14 10h-74c-7 0-12-4-14-10z" fill="#E9D0A3"/>
+  <text x="163" y="170" text-anchor="middle" font-family="Pretendard, -apple-system, sans-serif" font-size="11.5" font-weight="700" fill="#5C3A21">처음 높이 (1배)</text>
+  <text x="163" y="204" text-anchor="middle" font-family="Pretendard, -apple-system, sans-serif" font-size="12" font-weight="700" fill="#9C4C11">랩·뚜껑 덮어 마르지 않게 밀봉</text>
+  <text x="163" y="222" text-anchor="middle" font-family="Pretendard, -apple-system, sans-serif" font-size="11.5" fill="#8E8377">따뜻한 실온에서 2시간 30분 ~ 3시간</text>
+
+  <!-- 화살표 -->
+  <path d="M314 130h24" fill="none" stroke="#B85D19" stroke-width="3" stroke-linecap="round"/>
+  <path d="M331 123l8 7-8 7" fill="none" stroke="#B85D19" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
+
+  <!-- 오른쪽: 부피 2배 완료 -->
+  <rect x="346" y="20" width="274" height="220" rx="14" fill="#FFFFFF" stroke="#E6DDD0" stroke-width="1.5"/>
+  <text x="483" y="48" text-anchor="middle" font-family="Pretendard, -apple-system, sans-serif" font-size="14.5" font-weight="700" fill="#1E7A46">2. 부피 2배 &amp; 거미줄 기포 확인</text>
+  <line x1="402" y1="96" x2="564" y2="96" stroke="#7FB3D5" stroke-width="3" stroke-dasharray="5 3"/>
+  <path d="M410 98h146l-14 74c-2 8-9 14-18 14h-82c-9 0-16-6-18-14z" fill="#FAF4EB" stroke="#C9B393" stroke-width="2"/>
+  <path d="M416 122c22-18 46-22 67-22s45 4 67 22l-10 50c-2 6-7 10-14 10h-86c-7 0-12-4-14-10z" fill="#EED7AC"/>
+  <circle cx="456" cy="142" r="5" fill="#FFFDF9" opacity="0.85"/>
+  <circle cx="484" cy="134" r="6.5" fill="#FFFDF9" opacity="0.85"/>
+  <circle cx="512" cy="146" r="5" fill="#FFFDF9" opacity="0.85"/>
+  <circle cx="472" cy="158" r="4.5" fill="#FFFDF9" opacity="0.85"/>
+  <circle cx="498" cy="160" r="4" fill="#FFFDF9" opacity="0.85"/>
+  <text x="483" y="204" text-anchor="middle" font-family="Pretendard, -apple-system, sans-serif" font-size="12" font-weight="700" fill="#1E7A46">2배로 봉긋하게 부풀면 발효 완료!</text>
+  <text x="483" y="222" text-anchor="middle" font-family="Pretendard, -apple-system, sans-serif" font-size="11.5" fill="#8E8377">가스 빼지 말고 그대로 숟가락 팬닝 진행</text>
+</svg>

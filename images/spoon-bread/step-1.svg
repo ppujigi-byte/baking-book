@@ -1,0 +1,29 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 260">
+  <rect width="640" height="260" rx="18" fill="#FAF6F0"/>
+  <!-- 왼쪽: 미온수 온도 체크 -->
+  <rect x="20" y="20" width="292" height="220" rx="14" fill="#FFFFFF" stroke="#E6DDD0" stroke-width="1.5"/>
+  <text x="166" y="48" text-anchor="middle" font-family="Pretendard, -apple-system, sans-serif" font-size="14.5" font-weight="700" fill="#3B2618">1. 미온수 온도 맞추기 (35~40℃)</text>
+  <path d="M96 98h140l-14 66c-2 8-9 14-18 14h-76c-9 0-16-6-18-14z" fill="#EBF5FB" stroke="#7FB3D5" stroke-width="2"/>
+  <path d="M104 120c20-6 40 6 62 0s42-6 58 0l-10 44c-2 6-7 10-14 10h-68c-7 0-12-4-14-10z" fill="#BDE0FE" opacity="0.75"/>
+  <text x="166" y="150" text-anchor="middle" font-family="Pretendard, -apple-system, sans-serif" font-size="13.5" font-weight="800" fill="#1E5A8A">35~40℃ 따뜻한 물</text>
+  <text x="166" y="198" text-anchor="middle" font-family="Pretendard, -apple-system, sans-serif" font-size="12" font-weight="700" fill="#1E5A8A">손가락 넣었을 때 따뜻하고 안 뜨거운 정도</text>
+  <text x="166" y="218" text-anchor="middle" font-family="Pretendard, -apple-system, sans-serif" font-size="11.5" font-weight="700" fill="#C9302C">뜨거운 물 사용 시 이스트 사멸 주의!</text>
+
+  <!-- 화살표 -->
+  <path d="M320 130h20" fill="none" stroke="#B85D19" stroke-width="3" stroke-linecap="round"/>
+  <path d="M334 123l8 7-8 7" fill="none" stroke="#B85D19" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
+
+  <!-- 오른쪽: 물 + 이스트 먼저 용해 -->
+  <rect x="348" y="20" width="272" height="220" rx="14" fill="#FFFFFF" stroke="#E6DDD0" stroke-width="1.5"/>
+  <text x="484" y="48" text-anchor="middle" font-family="Pretendard, -apple-system, sans-serif" font-size="14.5" font-weight="700" fill="#B85D19">2. 물 + 이스트 먼저 완전히 풀기</text>
+  <path d="M412 104h144l-14 64c-2 8-9 14-18 14h-80c-9 0-16-6-18-14z" fill="#FBF3E4" stroke="#D4AC6E" stroke-width="2"/>
+  <ellipse cx="484" cy="142" rx="54" ry="20" fill="#EFE0BD"/>
+  <!-- 숟가락 표현 -->
+  <line x1="504" y1="140" x2="544" y2="76" stroke="#8C6239" stroke-width="4.5" stroke-linecap="round"/>
+  <ellipse cx="498" cy="146" rx="11" ry="7" transform="rotate(-30 498 146)" fill="#C69C6D" stroke="#8C6239" stroke-width="1.5"/>
+  <circle cx="462" cy="138" r="2.5" fill="#B85D19"/>
+  <circle cx="476" cy="148" r="2.5" fill="#B85D19"/>
+  <circle cx="454" cy="149" r="2" fill="#B85D19"/>
+  <text x="484" y="198" text-anchor="middle" font-family="Pretendard, -apple-system, sans-serif" font-size="12" font-weight="700" fill="#5C3A21">따뜻한 물 330~340g + 이스트 4g</text>
+  <text x="484" y="218" text-anchor="middle" font-family="Pretendard, -apple-system, sans-serif" font-size="11.5" fill="#8E8377">알갱이가 남지 않게 숟가락으로 먼저 용해</text>
+</svg>
