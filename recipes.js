@@ -6,6 +6,151 @@
  */
 window.RECIPES_DATA = [
   {
+    id: "tablediary-cookie-choux-af",
+    title: "바삭 크림 쿠키슈 (스팀쿡 플러스 15L)",
+    category: "슈·구움디저트",
+    subtitle: "소보로처럼 바삭한 크랙 쿠키 껍질 속에 바닐라 디플로마트 크림이 입안 가득 터지는 실패 없는 쿠키슈",
+    yieldText: "지름 5cm 기준 약 10~12개 분량 (스팀쿡 15L 기준 5~6개씩 2판 분할 굽기 · 총 중력분 105g)",
+    addedAt: "2026-11-30",
+    youtubeId: "3xtSr5iIuTo",
+    source: {
+      type: "youtube",
+      label: "식탁일기 table diary 원본 영상 (스팀쿡 플러스 15L 맞춤 보정)"
+    },
+    specItems: [
+      { label: "모드 · 트레이 위치", value: "수동 [에어프라이] (스팀 OFF) · 제일 아랫단", highlight: false },
+      { label: "사전 예열 · 판 구성", value: "190℃ 10분 예열 · 한 판 5~6개씩 2회", highlight: false },
+      { label: "1차 팽창 굽기", value: "180℃ · 12~13분 (절대 문 열기 금지)", highlight: true },
+      { label: "2차 바삭 건조", value: "문 닫은 채 160℃ · 12~13분", highlight: true },
+      { label: "주저앉음 방지 식힘", value: "문 살짝 열고 잔열 5~10분 대기", highlight: true },
+      { label: "크림 충전 타이밍", value: "먹기 직전 충전 또는 냉장 1~3시간 숙성", highlight: false }
+    ],
+    ingredientGroups: [
+      {
+        groupName: "크랙 쿠키 토핑 (크라클랭 · 지름 5cm)",
+        items: [
+          { name: "중력분", amount: 40, unit: "g", isFlour: true },
+          { name: "실온 무염버터", amount: 33, unit: "g", isFlour: false, note: "말랑말랑한 실온 상태" },
+          { name: "설탕", amount: 40, unit: "g", isFlour: false }
+        ]
+      },
+      {
+        groupName: "슈 반죽 (파트 아 슈)",
+        items: [
+          { name: "중력분", amount: 65, unit: "g", isFlour: true },
+          { name: "우유", amount: 65, unit: "g", isFlour: false },
+          { name: "물", amount: 65, unit: "g", isFlour: false },
+          { name: "무염버터", amount: 60, unit: "g", isFlour: false },
+          { name: "소금", amount: 2, unit: "g", isFlour: false },
+          { name: "실온 계란 (전란)", amount: 150, unit: "g", isFlour: false, note: "약 3개 분량 · 찬기 빼서 풀고 주걱 V자 농도 보며 가감" }
+        ]
+      },
+      {
+        groupName: "커스터드 크림 베이스",
+        items: [
+          { name: "계란 노른자", amount: 36, unit: "g", isFlour: false, excludeFromTotal: true, note: "노른자 2개 분량" },
+          { name: "설탕 (커스터드용)", amount: 35, unit: "g", isFlour: false, excludeFromTotal: true },
+          { name: "옥수수 전분", amount: 10, unit: "g", isFlour: false, excludeFromTotal: true },
+          { name: "우유 (커스터드용)", amount: 200, unit: "g", isFlour: false, excludeFromTotal: true },
+          { name: "바닐라 익스트랙", amount: 5, unit: "g", isFlour: false, excludeFromTotal: true, note: "1작은술 · 없으면 생략 가능" }
+        ]
+      },
+      {
+        groupName: "생크림 휘핑 (디플로마트 크림 합치기용)",
+        items: [
+          { name: "동물성 생크림", amount: 170, unit: "g", isFlour: false, excludeFromTotal: true, note: "차가운 상태 유지" },
+          { name: "설탕 (생크림용)", amount: 17, unit: "g", isFlour: false, excludeFromTotal: true }
+        ]
+      }
+    ],
+    steps: [
+      {
+        stage: "크랙 쿠키 반죽 · 두께 2~3mm 밀기 · 냉동 후 5cm 찍기",
+        detail: "볼에 말랑한 {{실온 무염버터|33|g}}와 {{설탕|40|g}}을 대충 섞은 뒤 쿠키용 {{중력분|40|g}}을 넣고 한 덩어리로 뭉칩니다. 양옆을 자른 비닐봉지 사이에 반죽을 넣고 두께 2~3mm로 평평하게 밀어 냉동실에서 15분간 단단히 굳힙니다. 지름 5cm 쿠키 커터(또는 컵)로 버터가 녹기 전에 빠르게 찍어내어 랩 위에 띄워 올리고, 슈 위에 올리기 직전까지 다시 냉동실에 넣어 얼려둡니다(남은 자투리는 다시 뭉쳐 밀어 사용 가능).",
+        image: "./images/cookie-choux/step-1.svg",
+        imageCaption: "두께 2~3mm로 밀어 냉동 15분 → 지름 5cm 원형 찍어 사용 전까지 재냉동",
+        videoClip: {
+          videoId: "3xtSr5iIuTo",
+          startSec: 21,
+          label: "00:21 크랙 쿠키 반죽 및 냉동 커팅"
+        }
+      },
+      {
+        stage: "스텐 냄비 버터 끓이기 및 중력분 1분 호화 볶기",
+        detail: "슈 반죽에 넣을 {{실온 계란|150|g}}(약 {{|3|개}})은 미리 풀어서 실온에 두어 찬기를 빼둡니다. 스테인리스 냄비(코팅 냄비보다 바닥 막 확인이 잘 되어 성공률이 높음)에 슈용 {{무염버터|60|g}}, {{우유|65|g}}, {{물|65|g}}, {{소금|2|g}}을 넣고 끓입니다. 버터가 완전히 녹은 뒤 10초간 더 바글바글 끓이고 불을 끕니다. 슈용 {{중력분|65|g}}을 한 번에 넣고 빠르게 한 덩어리로 뭉친 뒤, 다시 불을 켜고(약불~중약불) 냄비 바닥에 얇은 막이 생기도록 1분간 끊임없이 저어가며 볶아 호화시킵니다. 볼에 넓게 펴서 1분간 한김 식혀줍니다.",
+        image: "./images/cookie-choux/step-2.svg",
+        imageCaption: "버터 녹인 뒤 10초 더 팔팔 끓이기 → 불 끄고 가루 혼합 → 다시 불 켜고 스텐 냄비 1분 호화",
+        videoClip: {
+          videoId: "3xtSr5iIuTo",
+          startSec: 134,
+          label: "02:14 버터 끓이기 및 1분 호화 볶기"
+        }
+      },
+      {
+        stage: "실온 계란 나누어 섞기 및 주걱 'V자' 농도 맞추기 (최대 핵심)",
+        detail: "한김 식힌 호화 반죽에 풀어둔 {{실온 계란|150|g}}(약 {{|3|개}} 분량)을 한 번에 다 넣지 말고 3~4번에 나누어 넣으며 매번 매끈하게 섞어줍니다. 계란 양은 반드시 반죽 농도를 보며 멈춰야 합니다. 주걱으로 반죽을 들어 올렸을 때 뚝 끊기지 않고 매끄럽게 떨어지며 주걱 끝에 역삼각형(V자) 모양이 맺히면 더 이상 계란을 넣지 않고 멈춘 뒤 짤주머니(지름 1cm 원형 깍지 또는 끝 절단)에 담습니다.",
+        image: "./images/cookie-choux/step-3.svg",
+        imageCaption: "실온 계란을 3~4번 나누어 섞되 주걱 끝에 매끄러운 역삼각형(V자)이 맺히면 정지",
+        videoClip: {
+          videoId: "3xtSr5iIuTo",
+          startSec: 197,
+          label: "03:17 계란 분할 투입 및 V자 농도 확인"
+        }
+      },
+      {
+        stage: "종이호일 바닥 고정 · 지름 5cm 패닝 · 냉동 쿠키 얹기",
+        detail: "풀무원 스팀쿡 플러스 15L 제일 아랫단에 그릴망만 넣은 채 수동 [에어프라이] 모드(스팀 OFF) 190℃로 10분간 예열합니다. 차가운 오븐팬 네 귀퉁이에 슈 반죽을 조금씩 짜서 종이호일이 1800W 열풍에 날리지 않게 바닥에 고정하고 남는 테두리는 접어 재단합니다. 지름 5cm 컵 테두리에 밀가루를 묻혀 간격을 넉넉히 띄워 원 위치를 찍어준 뒤(15L 트레이 기준 한 판에 5~6개씩 2회로 나누어 굽기 권장), 일정한 힘으로 슈 반죽을 짜고 얼려둔 크랙 쿠키를 정중앙에 하나씩 올립니다(남은 반죽은 마르지 않게 짤주머니째 밀봉해 두었다가 2판째 직전에 짜서 굽습니다).",
+        image: "./images/cookie-choux/step-4.svg",
+        imageCaption: "네 귀퉁이 반죽으로 종이호일 날림 고정 · 한 판 5~6개 간격 패닝 후 냉동 쿠키 중앙 안착",
+        videoClip: {
+          videoId: "3xtSr5iIuTo",
+          startSec: 243,
+          label: "04:03 팬 고정, 패닝 및 쿠키 올리기"
+        }
+      },
+      {
+        stage: "스팀쿡 플러스 15L 2단계 굽기 및 문 살짝 열어 잔열 식힘",
+        detail: "예열된 제일 아랫단에 팬을 넣고 수동 [에어프라이](스팀 OFF) 180℃에서 12~13분간 1차로 구워 반죽을 크게 부풀립니다. 이후 절대 도어를 열지 않은 상태로 온도만 160℃로 낮추어 12~13분간 2차로 구워 크랙 사이 골짜기까지 노릇하고 바삭하게 굳힙니다(굽는 도중 문을 열면 슈가 주저앉습니다). 종료 후 바로 꺼내지 말고 도어를 살짝만 열어둔 채 조리실 잔열에서 5~10분간 식힌 뒤 꺼내 완전히 식힙니다.",
+        image: "./images/cookie-choux/step-5.svg",
+        imageCaption: "제일 아랫단 180℃ 12~13분 → 문 닫은 채 160℃ 12~13분 → 문 살짝 열고 5~10분 잔열 건조",
+        videoClip: {
+          videoId: "3xtSr5iIuTo",
+          startSec: 275,
+          label: "04:35 2단계 온도 굽기 및 잔열 식힘"
+        }
+      },
+      {
+        stage: "바닐라 커스터드 크림 끓이기 및 랩 밀착 급속 냉각",
+        detail: "볼에 {{계란 노른자|36|g}}({{|2|개}})와 커스터드용 {{설탕|35|g}}을 연노란색이 될 때까지 섞고, {{옥수수 전분|10|g}}을 넣어 뭉침 없이 섞습니다. 커스터드용 {{우유|200|g}}와 {{바닐라 익스트랙|5|g}}({{|1|작은술}} · 생략 가능)을 넣고 잘 섞은 뒤 냄비에 옮겨 중약불에서 바닥을 계속 저으며 끓입니다. 농도가 되직해지고 여기저기 큰 기포가 퍽퍽 터지면 불을 끄고, 평평한 그릇에 넓게 펴서 표면에 랩을 빈틈없이 밀착시킨 뒤 냉동실에서 15분간 차갑게 식힙니다.",
+        image: "./images/cookie-choux/step-6.svg",
+        imageCaption: "큰 기포가 터질 때까지 저어 끓인 뒤 윗면 밀착 랩핑 후 냉동실 15분 급냉",
+        videoClip: {
+          videoId: "3xtSr5iIuTo",
+          startSec: 310,
+          label: "05:10 커스터드 크림 끓이기 및 냉각"
+        }
+      },
+      {
+        stage: "생크림 휘핑 · 디플로마트 크림 합치기 및 슈 충전",
+        detail: "차가운 {{동물성 생크림|170|g}}에 생크림용 {{설탕|17|g}}을 넣고 단단한 크림 상태가 되도록 빠르게 휘핑합니다. 차갑게 식은 커스터드 크림을 부드럽게 풀어 휘핑한 생크림과 고르게 섞어 쫀쫀한 디플로마트 크림을 만든 뒤 짤주머니에 담습니다. 완전히 식은 슈 바닥에 젓가락으로 구멍을 내고 크림을 가득 채워 완성합니다.",
+        image: "./images/cookie-choux/step-7.svg",
+        imageCaption: "단단히 휘핑한 생크림과 차가운 커스터드를 섞어 바닥 구멍으로 가득 충전",
+        videoClip: {
+          videoId: "3xtSr5iIuTo",
+          startSec: 376,
+          label: "06:16 크림 완성 및 슈 충전 장면"
+        }
+      }
+    ],
+    tipsTitle: "스팀쿡 플러스 15L 맞춤 주의사항 & 바삭함 유지 팁",
+    tips: [
+      "**굽는 도중 도어 개방 절대 금지**: 슈가 수증기 힘으로 부풀고 껍질 구조가 굳기 전에 문을 열면 온도가 급강하해 순식간에 납작하게 주저앉습니다. 1차(180℃)에서 2차(160℃)로 넘어갈 때도 문을 열지 말고 터치 패널로 온도만 내려주세요.",
+      "**스팀쿡 플러스 15L 온도 보정 및 2판 나누기**: 상단 1800W 열풍이 강하므로 원본 오븐 온도(190℃→170℃ 각 15분)보다 10℃씩 낮춘 **제일 아랫단 180℃ 12~13분 → 160℃ 12~13분**이 가장 이상적입니다. 슈가 옆으로 크게 부푸니 한 판에 5~6개씩 여유 있게 2번에 나누어 구워주세요.",
+      "**슈 실패 없는 3대 조건**: ① 버터·우유·물이 완전히 녹고 **10초 더 바글바글 끓이기**, ② **스테인리스 냄비**에서 다시 불을 켜고 **1분간 볶아 호화**하기, ③ 계란을 나누어 넣으며 **주걱 끝 역삼각형(V자) 농도** 맞추기만 지키면 백발백중 부풀어 오릅니다.",
+      "**바삭함을 가장 오래 유지하는 법**: 크림을 채운 순간부터 슈 껍질이 크림 수분을 흡수해 서서히 부드러워집니다. 바삭한 식감을 원하시면 빈 슈 껍질과 짤주머니에 담은 크림을 따로 보관했다가 **먹기 직전에 그때그때 채워 드시고**, 차갑고 촉촉한 카페 스타일을 원하시면 충전 후 밀봉해 **냉장고에서 1~3시간 숙성**해 드세요."
+    ]
+  },
+  {
     id: "flavia-yeast-sourdough-campagne",
     title: "드라이 이스트 저온발효 사워도우 깜빠뉴",
     category: "하드·바게트",

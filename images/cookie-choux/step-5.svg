@@ -1,0 +1,32 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 260">
+  <rect width="640" height="260" rx="18" fill="#FAF6F0"/>
+  <!-- 1칸: 1차 팽창 굽기 -->
+  <rect x="18" y="20" width="192" height="220" rx="14" fill="#FFFFFF" stroke="#E6DDD0" stroke-width="1.5"/>
+  <text x="114" y="46" text-anchor="middle" font-family="Pretendard, -apple-system, sans-serif" font-size="13.5" font-weight="700" fill="#B85D19">1차: 180℃ · 12~13분</text>
+  <rect x="44" y="72" width="140" height="96" rx="8" fill="#2A2624" stroke="#655B50" stroke-width="2"/>
+  <rect x="56" y="148" width="116" height="6" rx="3" fill="#B0B5BA"/>
+  <path d="M78 148c4-28 16-38 36-38s32 10 36 38z" fill="#E8BF72"/>
+  <text x="114" y="196" text-anchor="middle" font-family="Pretendard, -apple-system, sans-serif" font-size="11.5" font-weight="700" fill="#5C3A21">수동 [에어프라이] 제일 아랫단</text>
+  <text x="114" y="216" text-anchor="middle" font-family="Pretendard, -apple-system, sans-serif" font-size="11.5" font-weight="800" fill="#C9302C">절대 도어 열기 금지!</text>
+
+  <!-- 2칸: 2차 바삭 건조 -->
+  <rect x="224" y="20" width="192" height="220" rx="14" fill="#FFFFFF" stroke="#E6DDD0" stroke-width="1.5"/>
+  <text x="320" y="46" text-anchor="middle" font-family="Pretendard, -apple-system, sans-serif" font-size="13.5" font-weight="700" fill="#3B2618">2차: 160℃ · 12~13분</text>
+  <rect x="250" y="72" width="140" height="96" rx="8" fill="#2A2624" stroke="#655B50" stroke-width="2"/>
+  <rect x="262" y="148" width="116" height="6" rx="3" fill="#B0B5BA"/>
+  <path d="M282 148c4-32 18-44 38-44s34 12 38 44z" fill="#C98A3E"/>
+  <path d="M298 118l10 8 12-10 10 9 10-7" fill="none" stroke="#FFEAD2" stroke-width="1.8"/>
+  <text x="320" y="196" text-anchor="middle" font-family="Pretendard, -apple-system, sans-serif" font-size="11.5" font-weight="700" fill="#5C3A21">문 닫은 채 온도만 160℃로 변경</text>
+  <text x="320" y="216" text-anchor="middle" font-family="Pretendard, -apple-system, sans-serif" font-size="11" fill="#8E8377">갈라진 틈새까지 노릇하게 고정</text>
+
+  <!-- 3칸: 문 살짝 열고 5~10분 잔열 식힘 -->
+  <rect x="430" y="20" width="192" height="220" rx="14" fill="#FFFFFF" stroke="#E6DDD0" stroke-width="1.5"/>
+  <text x="526" y="46" text-anchor="middle" font-family="Pretendard, -apple-system, sans-serif" font-size="13.5" font-weight="700" fill="#1E7A46">3. 문 살짝 열고 5~10분</text>
+  <rect x="456" y="72" width="126" height="96" rx="8" fill="#3A3532" stroke="#655B50" stroke-width="2"/>
+  <!-- 살짝 열린 문 표현 -->
+  <line x1="586" y1="72" x2="600" y2="168" stroke="#9EA4AA" stroke-width="4" stroke-linecap="round"/>
+  <path d="M590 102c8-4 12-10 14-16M592 126c8-4 12-10 14-16" fill="none" stroke="#63B3ED" stroke-width="2" stroke-linecap="round"/>
+  <path d="M484 148c4-32 18-44 38-44s34 12 38 44z" fill="#C98A3E"/>
+  <text x="526" y="196" text-anchor="middle" font-family="Pretendard, -apple-system, sans-serif" font-size="11.5" font-weight="700" fill="#1E7A46">급격한 온도차 주저앉음 방지</text>
+  <text x="526" y="216" text-anchor="middle" font-family="Pretendard, -apple-system, sans-serif" font-size="11" fill="#8E8377">잔열에서 습기 날린 뒤 꺼내기</text>
+</svg>

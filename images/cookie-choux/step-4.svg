@@ -1,0 +1,37 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 260">
+  <rect width="640" height="260" rx="18" fill="#FAF6F0"/>
+  <!-- 왼쪽: 종이호일 네 귀퉁이 반죽 고정 & 5~6개 간격 패닝 -->
+  <rect x="20" y="20" width="300" height="220" rx="14" fill="#FFFFFF" stroke="#E6DDD0" stroke-width="1.5"/>
+  <text x="170" y="48" text-anchor="middle" font-family="Pretendard, -apple-system, sans-serif" font-size="14" font-weight="700" fill="#3B2618">1. 종이호일 반죽 고정 &amp; 5cm 패닝</text>
+  <rect x="66" y="72" width="208" height="104" rx="8" fill="#FFFDF8" stroke="#BBA995" stroke-width="2"/>
+  <!-- 네 귀퉁이 반죽 풀 고정점 -->
+  <circle cx="78" cy="84" r="4.5" fill="#EFC96A"/>
+  <circle cx="262" cy="84" r="4.5" fill="#EFC96A"/>
+  <circle cx="78" cy="164" r="4.5" fill="#EFC96A"/>
+  <circle cx="262" cy="164" r="4.5" fill="#EFC96A"/>
+  <!-- 5개 간격 배치 -->
+  <circle cx="114" cy="106" r="16" fill="#F4D784" stroke="#C99B3B" stroke-width="1.5"/>
+  <circle cx="226" cy="106" r="16" fill="#F4D784" stroke="#C99B3B" stroke-width="1.5"/>
+  <circle cx="170" cy="124" r="16" fill="#F4D784" stroke="#C99B3B" stroke-width="1.5"/>
+  <circle cx="114" cy="144" r="16" fill="#F4D784" stroke="#C99B3B" stroke-width="1.5"/>
+  <circle cx="226" cy="144" r="16" fill="#F4D784" stroke="#C99B3B" stroke-width="1.5"/>
+  <text x="170" y="198" text-anchor="middle" font-family="Pretendard, -apple-system, sans-serif" font-size="12" font-weight="700" fill="#B85D19">스팀쿡 15L: 한 판에 5~6개씩 2판 분할 권장</text>
+  <text x="170" y="218" text-anchor="middle" font-family="Pretendard, -apple-system, sans-serif" font-size="11.5" fill="#8E8377">네 귀퉁이 바닥에 반죽을 찍어 종이호일 날림 방지</text>
+
+  <!-- 화살표 -->
+  <path d="M328 130h18" fill="none" stroke="#B85D19" stroke-width="3" stroke-linecap="round"/>
+  <path d="M340 123l8 7-8 7" fill="none" stroke="#B85D19" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
+
+  <!-- 오른쪽: 냉동 크랙쿠키 얹기 -->
+  <rect x="354" y="20" width="266" height="220" rx="14" fill="#FFFFFF" stroke="#E6DDD0" stroke-width="1.5"/>
+  <text x="487" y="48" text-anchor="middle" font-family="Pretendard, -apple-system, sans-serif" font-size="14" font-weight="700" fill="#3B2618">2. 냉동 쿠키 시트 정중앙에 올리기</text>
+  <line x1="406" y1="164" x2="568" y2="164" stroke="#BBA995" stroke-width="3" stroke-linecap="round"/>
+  <!-- 봉긋한 슈 반죽 -->
+  <path d="M436 164c6-30 24-42 51-42s45 12 51 42z" fill="#F4D784"/>
+  <!-- 위 언발란스 없는 평평한 냉동 쿠키 -->
+  <rect x="428" y="114" width="118" height="10" rx="4" fill="#D9B277" stroke="#9C7340" stroke-width="1.5"/>
+  <path d="M487 82v24" fill="none" stroke="#1E5A8A" stroke-width="2.5" stroke-linecap="round"/>
+  <path d="M481 100l6 7 6-7" fill="none" stroke="#1E5A8A" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"/>
+  <text x="487" y="198" text-anchor="middle" font-family="Pretendard, -apple-system, sans-serif" font-size="12" font-weight="700" fill="#1E5A8A">얼어 있는 쿠키를 얹고 지체 없이 바로 투입</text>
+  <text x="487" y="218" text-anchor="middle" font-family="Pretendard, -apple-system, sans-serif" font-size="11.5" fill="#8E8377">(남은 반죽은 짤주머니째 밀봉 후 2판째에 짜기)</text>
+</svg>

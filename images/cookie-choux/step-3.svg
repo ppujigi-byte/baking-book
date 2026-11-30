@@ -1,0 +1,26 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 260">
+  <rect width="640" height="260" rx="18" fill="#FAF6F0"/>
+  <!-- 왼쪽: 실온 계란 3~4회 분할 투입 -->
+  <rect x="20" y="20" width="286" height="220" rx="14" fill="#FFFFFF" stroke="#E6DDD0" stroke-width="1.5"/>
+  <text x="163" y="48" text-anchor="middle" font-family="Pretendard, -apple-system, sans-serif" font-size="14.5" font-weight="700" fill="#3B2618">1. 실온 계란 3~4번 나누어 섞기</text>
+  <path d="M96 114h134c0 42-26 68-67 68s-67-26-67-68z" fill="#F5EFE8" stroke="#BBA995" stroke-width="2"/>
+  <path d="M106 132h114c-5 24-22 38-57 38s-52-14-57-38z" fill="#EFC96A"/>
+  <rect x="108" y="74" width="110" height="28" rx="14" fill="#FDF3E7"/>
+  <text x="163" y="93" text-anchor="middle" font-family="Pretendard, -apple-system, sans-serif" font-size="12.5" font-weight="800" fill="#B85D19">찬기 뺀 계란 약 3개</text>
+  <text x="163" y="202" text-anchor="middle" font-family="Pretendard, -apple-system, sans-serif" font-size="12" font-weight="600" fill="#5C3A21">한 번에 다 붓지 말고 되기를 보며 추가</text>
+  <text x="163" y="220" text-anchor="middle" font-family="Pretendard, -apple-system, sans-serif" font-size="11.5" fill="#8E8377">(너무 묽어지면 구울 때 퍼지고 안 부풂)</text>
+
+  <!-- 화살표 -->
+  <path d="M314 130h20" fill="none" stroke="#B85D19" stroke-width="3" stroke-linecap="round"/>
+  <path d="M328 123l8 7-8 7" fill="none" stroke="#B85D19" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
+
+  <!-- 오른쪽: 주걱 역삼각형(V자) 체크 -->
+  <rect x="342" y="20" width="278" height="220" rx="14" fill="#FFFFFF" stroke="#E6DDD0" stroke-width="1.5"/>
+  <text x="481" y="48" text-anchor="middle" font-family="Pretendard, -apple-system, sans-serif" font-size="14.5" font-weight="700" fill="#1E7A46">2. 들어 올렸을 때 'V자' 맺히면 정지!</text>
+  <!-- 주걱 + 아래로 늘어진 V자 반죽 -->
+  <rect x="446" y="76" width="70" height="14" rx="5" fill="#8C7A6B"/>
+  <polygon points="452,90 510,90 481,158" fill="#EFC96A" stroke="#C99B3B" stroke-width="1.5"/>
+  <path d="M446 102l35 64 35-64" fill="none" stroke="#1E7A46" stroke-width="2.5" stroke-dasharray="4 3"/>
+  <text x="481" y="198" text-anchor="middle" font-family="Pretendard, -apple-system, sans-serif" font-size="12.5" font-weight="800" fill="#1E7A46">매끄러운 역삼각형(V자) 꼬리 확인 ○</text>
+  <text x="481" y="218" text-anchor="middle" font-family="Pretendard, -apple-system, sans-serif" font-size="11.5" fill="#8E8377">완성 즉시 짤주머니(지름 1cm)에 담기</text>
+</svg>

@@ -1,0 +1,29 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 260">
+  <rect width="640" height="260" rx="18" fill="#FAF6F0"/>
+  <!-- 왼쪽: 큰 기포 터질 때까지 끓이기 -->
+  <rect x="20" y="20" width="292" height="220" rx="14" fill="#FFFFFF" stroke="#E6DDD0" stroke-width="1.5"/>
+  <text x="166" y="48" text-anchor="middle" font-family="Pretendard, -apple-system, sans-serif" font-size="14.5" font-weight="700" fill="#3B2618">1. 큰 기포가 터질 때까지 저어 끓이기</text>
+  <rect x="88" y="102" width="156" height="64" rx="8" fill="#D8DEE4" stroke="#767D84" stroke-width="2"/>
+  <rect x="94" y="122" width="144" height="38" rx="4" fill="#F8DE7E"/>
+  <circle cx="134" cy="126" r="7" fill="#FFFDF4" stroke="#D4AA37" stroke-width="2"/>
+  <circle cx="172" cy="124" r="8" fill="#FFFDF4" stroke="#D4AA37" stroke-width="2"/>
+  <circle cx="204" cy="128" r="6" fill="#FFFDF4" stroke="#D4AA37" stroke-width="2"/>
+  <text x="166" y="198" text-anchor="middle" font-family="Pretendard, -apple-system, sans-serif" font-size="12" font-weight="700" fill="#5C3A21">노른자 2개 + 설탕 35g + 전분 10g + 우유 200g</text>
+  <text x="166" y="218" text-anchor="middle" font-family="Pretendard, -apple-system, sans-serif" font-size="11.5" fill="#B85D19">바닥이 눌어붙지 않게 계속 저으며 호화</text>
+
+  <!-- 화살표 -->
+  <path d="M320 130h20" fill="none" stroke="#B85D19" stroke-width="3" stroke-linecap="round"/>
+  <path d="M334 123l8 7-8 7" fill="none" stroke="#B85D19" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
+
+  <!-- 오른쪽: 윗면 밀착 랩핑 & 냉동실 15분 -->
+  <rect x="348" y="20" width="272" height="220" rx="14" fill="#FFFFFF" stroke="#E6DDD0" stroke-width="1.5"/>
+  <text x="484" y="48" text-anchor="middle" font-family="Pretendard, -apple-system, sans-serif" font-size="14.5" font-weight="700" fill="#1E5A8A">2. 랩 밀착 후 냉동실 15분 급속 냉각</text>
+  <rect x="394" y="116" width="180" height="36" rx="8" fill="#EDF5FC" stroke="#6AA4D9" stroke-width="2"/>
+  <rect x="404" y="126" width="160" height="18" rx="4" fill="#F8DE7E"/>
+  <!-- 윗면 밀착 랩 선 -->
+  <path d="M398 125q42 4 86 0t86 0" fill="none" stroke="#3186FF" stroke-width="2.5"/>
+  <rect x="432" y="76" width="104" height="28" rx="14" fill="#E3F1FD"/>
+  <text x="484" y="95" text-anchor="middle" font-family="Pretendard, -apple-system, sans-serif" font-size="12.5" font-weight="800" fill="#1E5A8A">냉동실 15분</text>
+  <text x="484" y="198" text-anchor="middle" font-family="Pretendard, -apple-system, sans-serif" font-size="12" font-weight="600" fill="#5C3A21">크림 표면에 랩을 딱 붙여 마른 막 방지</text>
+  <text x="484" y="218" text-anchor="middle" font-family="Pretendard, -apple-system, sans-serif" font-size="11.5" fill="#8E8377">완전히 차가워져야 생크림이 녹지 않음</text>
+</svg>
