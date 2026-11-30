@@ -44,7 +44,7 @@
   function openLightbox(src, altText) {
     if (!els.photoLightbox || !els.lightboxImg) return;
     els.lightboxImg.src = src;
-    els.lightboxImg.alt = altText || '베이킹 실습 사진 확대';
+    els.lightboxImg.alt = altText || '실습 사진 확대';
     els.photoLightbox.style.display = 'flex';
   }
 
@@ -97,7 +97,7 @@
       state.wakeLockSentinel = await navigator.wakeLock.request('screen');
       state.wakeLockWanted = true;
       updateWakeLockUI(true);
-      if (!silent) showToast('베이킹 중 화면이 꺼지지 않도록 유지합니다.');
+      if (!silent) showToast('조리 중 화면이 꺼지지 않도록 유지합니다.');
 
       state.wakeLockSentinel.addEventListener('release', () => {
         if (!state.wakeLockWanted) {
@@ -242,16 +242,17 @@
   function renderBakingLogsHtml(recipe) {
     const logs = Array.isArray(recipe.bakingLogs) ? recipe.bakingLogs : [];
     const totalCount = logs.length;
+    const logsHeading = recipe.logsTitle || '베이킹 실습 노트';
 
     if (totalCount === 0) {
       return `
         <section class="panel-card logs-section">
           <div class="panel-title-row">
-            <h2 class="panel-title">베이킹 실습 노트</h2>
+            <h2 class="panel-title">${escapeHtml(logsHeading)}</h2>
             <span class="total-weight-badge">아직 기록 없음</span>
           </div>
           <div class="log-empty-box">
-            <p>직접 구운 뒤 구글 드라이브 <strong>제빵사진</strong> 폴더에 사진을 올리고 제미나이에게 후기를 남기면 회차별 사진과 개선 노트가 이곳에 쌓입니다.</p>
+            <p>직접 만든 뒤 구글 드라이브 <strong>제빵사진</strong> 폴더에 사진을 올리고 제미나이에게 후기를 남기면 회차별 사진과 개선 노트가 이곳에 쌓입니다.</p>
           </div>
         </section>
       `;
@@ -260,7 +261,7 @@
     return `
       <section class="panel-card logs-section">
         <div class="panel-title-row">
-          <h2 class="panel-title">베이킹 실습 노트</h2>
+          <h2 class="panel-title">${escapeHtml(logsHeading)}</h2>
           <span class="total-weight-badge">총 ${totalCount}회 기록</span>
         </div>
 
@@ -380,7 +381,7 @@
             type="search"
             id="searchInput"
             class="search-input"
-            placeholder="빵 이름이나 재료(예: 깜빠뉴, 버터바, 오트밀)로 검색..."
+            placeholder="레시피 이름이나 재료(예: 풀드치킨, 깜빠뉴, 버터바, 오트밀)로 검색..."
             value="${escapeHtml(state.searchQuery)}"
           />
           ${state.searchQuery ? '<button type="button" id="clearSearchBtn" class="search-clear" aria-label="검색어 지우기">×</button>' : ''}
@@ -406,6 +407,7 @@
         <section class="recipe-grid">
           ${filtered.map((r) => {
             const baseFlour = getBaseFlourWeight(r);
+            const baseLabel = r.baseBadgeLabel || '기준';
             const specs = getRecipeSpecs(r);
             const bakeSpec = specs.find((s) => s.highlight) || specs[specs.length - 1];
             const cover = getRecipeCover(r);
@@ -420,14 +422,14 @@
                 <div class="card-body">
                   <div>
                     <div class="card-top-meta">
-                      <span class="badge-cat">${escapeHtml(r.category || '제빵')}</span>
+                      <span class="badge-cat">${escapeHtml(r.category || '레시피')}</span>
                       ${r.addedAt ? `<span class="detail-yield">${escapeHtml(r.addedAt)}</span>` : ''}
                     </div>
                     <h2 class="card-title">${escapeHtml(r.title)}</h2>
                     <p class="card-subtitle">${escapeHtml(r.subtitle || '')}</p>
                   </div>
                   <div class="card-spec-strip">
-                    ${baseFlour > 0 ? `<span class="spec-pill">기준 ${baseFlour}g</span>` : ''}
+                    ${baseFlour > 0 ? `<span class="spec-pill">${escapeHtml(baseLabel)} ${baseFlour}g</span>` : ''}
                     ${bakeSpec ? `<span class="spec-pill">${escapeHtml(bakeSpec.value)}</span>` : ''}
                     ${logCount > 0 ? `<span class="spec-pill log-pill">실습 ${logCount}회</span>` : ''}
                   </div>
@@ -485,6 +487,7 @@
     const specItems = getRecipeSpecs(recipe);
     const hasAnyStepImage = (recipe.steps || []).some((s) => Boolean(s.image));
     const flourLabel = recipe.flourInputLabel || '총 가루량 기준 환산';
+    const processHeading = recipe.processTitle || '단계별 제조 공정';
     const cover = getRecipeCover(recipe);
     const sourceUrl = getRecipeSourceUrl(recipe);
 
@@ -502,7 +505,7 @@
         <div class="detail-hero-grid ${cover ? 'has-cover' : ''}">
           <div>
             <div class="card-top-meta">
-              <span class="badge-cat">${escapeHtml(recipe.category || '제빵')}</span>
+              <span class="badge-cat">${escapeHtml(recipe.category || '레시피')}</span>
               ${recipe.addedAt ? `<span class="detail-yield">등록일 ${escapeHtml(recipe.addedAt)}</span>` : ''}
             </div>
             <h1 class="detail-title">${escapeHtml(recipe.title)}</h1>
@@ -574,7 +577,7 @@
           <section id="processSection" class="panel-card ${state.showStepVisuals ? '' : 'hide-step-visuals'}">
             <div class="panel-title-row">
               <div>
-                <h2 class="panel-title">단계별 제조 공정</h2>
+                <h2 class="panel-title">${escapeHtml(processHeading)}</h2>
                 <span class="total-weight-badge">본문 괄호 안 수치도 배합 환산에 맞춰 자동 변경됩니다</span>
               </div>
               ${hasAnyStepImage ? `
@@ -626,7 +629,7 @@
 
           ${recipe.tips && recipe.tips.length > 0 ? `
             <section class="tips-card">
-              <h2 class="tips-title">${escapeHtml(recipe.tipsTitle || '베이킹 핵심 팁 & 메모')}</h2>
+              <h2 class="tips-title">${escapeHtml(recipe.tipsTitle || '핵심 팁 & 메모')}</h2>
               <ul class="tips-list">
                 ${recipe.tips.map((tip) => `<li>${formatTipHtml(tip)}</li>`).join('')}
               </ul>
@@ -746,7 +749,8 @@
 
     if (totalBadge) {
       const totalG = getTotalWeight(recipe, factor);
-      totalBadge.textContent = totalG > 0 ? `반죽 총량 약 ${totalG}g` : '';
+      const weightLabel = recipe.totalWeightLabel || '반죽 총량';
+      totalBadge.textContent = totalG > 0 ? `${weightLabel} 약 ${totalG}g` : '';
     }
 
     els.appMain.querySelectorAll('.mult-btn').forEach((btn) => {

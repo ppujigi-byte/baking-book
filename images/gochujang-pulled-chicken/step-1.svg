@@ -1,0 +1,30 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 260">
+  <rect width="640" height="260" rx="18" fill="#FAF6F0"/>
+  <!-- 왼쪽: 전자저울 + 내솥 영점 -->
+  <rect x="20" y="20" width="276" height="220" rx="14" fill="#FFFFFF" stroke="#E6DDD0" stroke-width="1.5"/>
+  <text x="158" y="48" text-anchor="middle" font-family="Pretendard, -apple-system, sans-serif" font-size="14.5" font-weight="700" fill="#3B2618">1. 스피드팟 내솥 올리고 영점(0g)</text>
+  <rect x="92" y="82" width="132" height="68" rx="10" fill="#3C3836" stroke="#6E655F" stroke-width="2"/>
+  <rect x="82" y="92" width="10" height="18" rx="4" fill="#6E655F"/>
+  <rect x="224" y="92" width="10" height="18" rx="4" fill="#6E655F"/>
+  <rect x="78" y="152" width="160" height="26" rx="6" fill="#E8ECEF" stroke="#B0BAC2" stroke-width="1.5"/>
+  <rect x="128" y="157" width="60" height="16" rx="3" fill="#D4F2DB"/>
+  <text x="158" y="169" text-anchor="middle" font-family="Pretendard, -apple-system, sans-serif" font-size="11" font-weight="800" fill="#1B6B36">0.0 g</text>
+  <text x="158" y="202" text-anchor="middle" font-family="Pretendard, -apple-system, sans-serif" font-size="12" font-weight="700" fill="#1E5A8A">계량컵·스푼 없이 내솥에 바로 계량</text>
+  <text x="158" y="220" text-anchor="middle" font-family="Pretendard, -apple-system, sans-serif" font-size="11.5" fill="#8E8377">재료 넣을 때마다 영점(Tare) 버튼 클릭</text>
+
+  <!-- 화살표 -->
+  <path d="M304 130h20" fill="none" stroke="#B83319" stroke-width="3" stroke-linecap="round"/>
+  <path d="M318 123l8 7-8 7" fill="none" stroke="#B83319" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
+
+  <!-- 오른쪽: 묽은 액체 -> 점성 장류 투입 순서 -->
+  <rect x="332" y="20" width="288" height="220" rx="14" fill="#FFFFFF" stroke="#E6DDD0" stroke-width="1.5"/>
+  <text x="476" y="48" text-anchor="middle" font-family="Pretendard, -apple-system, sans-serif" font-size="14.5" font-weight="700" fill="#B83319">2. 묽은 액체 → 진한 장류 순 투입</text>
+  <rect x="352" y="66" width="248" height="26" rx="6" fill="#EEF6FC"/>
+  <text x="476" y="83" text-anchor="middle" font-family="Pretendard, -apple-system, sans-serif" font-size="12" font-weight="700" fill="#1E5A8A">① 물 35g → ② 맛술 60g → ③ 진간장 70g</text>
+  <rect x="352" y="100" width="248" height="26" rx="6" fill="#FDF3E7"/>
+  <text x="476" y="117" text-anchor="middle" font-family="Pretendard, -apple-system, sans-serif" font-size="12" font-weight="700" fill="#9C4C11">④ 알룰로스 95g → ⑤ 저당 굴소스 35g</text>
+  <rect x="352" y="134" width="248" height="28" rx="6" fill="#FCECE8" stroke="#E6B0A4" stroke-width="1"/>
+  <text x="476" y="152" text-anchor="middle" font-family="Pretendard, -apple-system, sans-serif" font-size="12.5" font-weight="800" fill="#B83319">⑥ 고추장 80g (바닥 눌어붙음 방지!)</text>
+  <text x="476" y="196" text-anchor="middle" font-family="Pretendard, -apple-system, sans-serif" font-size="11.5" font-weight="700" fill="#5C3A21">수분이 바닥을 먼저 코팅해 양념이 쉽게 풀림</text>
+  <text x="476" y="216" text-anchor="middle" font-family="Pretendard, -apple-system, sans-serif" font-size="11" fill="#8E8377">저당 고추장 사용 시 알룰로스 10~15g 추가</text>
+</svg>

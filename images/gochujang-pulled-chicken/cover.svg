@@ -1,0 +1,46 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 360">
+  <defs>
+    <linearGradient id="bgGrad" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#FFF5EE"/>
+      <stop offset="100%" stop-color="#F7E4D4"/>
+    </linearGradient>
+  </defs>
+  <rect width="640" height="360" fill="url(#bgGrad)"/>
+  <circle cx="530" cy="70" r="110" fill="#F2C6AC" opacity="0.35"/>
+  <circle cx="100" cy="300" r="95" fill="#F5D3B8" opacity="0.4"/>
+
+  <!-- 상단 카테고리 태그 -->
+  <rect x="44" y="34" width="214" height="32" rx="16" fill="#B83319"/>
+  <text x="151" y="55" text-anchor="middle" font-family="Pretendard, -apple-system, sans-serif" font-size="13.5" font-weight="800" fill="#FFFFFF">쿠쿠 스피드팟 · 대용량 식단</text>
+
+  <!-- 왼쪽 타이틀 텍스트 -->
+  <text x="44" y="114" font-family="Pretendard, -apple-system, sans-serif" font-size="31" font-weight="800" fill="#2E1A12">제육풍 매콤 고추장</text>
+  <text x="44" y="154" font-family="Pretendard, -apple-system, sans-serif" font-size="31" font-weight="800" fill="#B83319">풀드치킨 2kg</text>
+  <text x="44" y="192" font-family="Pretendard, -apple-system, sans-serif" font-size="15" font-weight="600" fill="#6E4F3E">내솥 영점(Tare) 원볼 계량 · 슬로우쿡 4~4.5시간</text>
+
+  <!-- 스펙 배지들 -->
+  <rect x="44" y="220" width="128" height="36" rx="10" fill="#FFFFFF" stroke="#E5C8B5" stroke-width="1.5"/>
+  <text x="108" y="243" text-anchor="middle" font-family="Pretendard, -apple-system, sans-serif" font-size="13" font-weight="700" fill="#8C2D19">닭가슴살 2,000g</text>
+
+  <rect x="182" y="220" width="136" height="36" rx="10" fill="#FFFFFF" stroke="#E5C8B5" stroke-width="1.5"/>
+  <text x="250" y="243" text-anchor="middle" font-family="Pretendard, -apple-system, sans-serif" font-size="13" font-weight="700" fill="#5C3A21">알룰로스 저당 배합</text>
+
+  <text x="44" y="294" font-family="Pretendard, -apple-system, sans-serif" font-size="13" fill="#8A6E5D">결대로 부드럽게 찢어 밥·피타브레드·샌드위치로 활용</text>
+
+  <!-- 오른쪽 일러스트: 풀드치킨 볼 -->
+  <ellipse cx="484" cy="248" rx="116" ry="30" fill="#D9BDA8" opacity="0.55"/>
+  <path d="M372 192h224l-20 62c-5 16-20 26-38 26H430c-18 0-33-10-38-26z" fill="#2F2926" stroke="#4D433E" stroke-width="3"/>
+  <!-- 매콤 찢은 닭가슴살 결 표현 -->
+  <ellipse cx="484" cy="190" rx="102" ry="34" fill="#C93B1E"/>
+  <path d="M412 188c18-24 44-34 74-32 30 2 54 14 70 34" fill="#D94E28"/>
+  <path d="M424 186c16-14 36-18 58-10M446 198c22-12 46-12 68-2M432 174c20-16 48-18 74-6M462 164c18-8 38-6 54 6" fill="none" stroke="#F7A072" stroke-width="5" stroke-linecap="round"/>
+  <path d="M438 192c18-8 38-8 56 2M470 178c18-8 36-6 52 4" fill="none" stroke="#FFE3CC" stroke-width="3" stroke-linecap="round"/>
+  <!-- 청양고추 / 통깨 포인트 -->
+  <circle cx="464" cy="172" r="7" fill="#2E7D32"/>
+  <circle cx="464" cy="172" r="3" fill="#A5D6A7"/>
+  <circle cx="508" cy="182" r="7" fill="#2E7D32"/>
+  <circle cx="508" cy="182" r="3" fill="#A5D6A7"/>
+  <circle cx="482" cy="166" r="2" fill="#FFF8E7"/>
+  <circle cx="494" cy="190" r="2" fill="#FFF8E7"/>
+  <circle cx="452" cy="188" r="2" fill="#FFF8E7"/>
+</svg>

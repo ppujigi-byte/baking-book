@@ -6,6 +6,101 @@
  */
 window.RECIPES_DATA = [
   {
+    id: "gochujang-pulled-chicken-speedpot",
+    title: "제육풍 고추장 풀드치킨 (쿠쿠 스피드팟)",
+    category: "식단·요리",
+    subtitle: "내솥 영점(Tare) 원볼 계량으로 설거지를 없애고 쿠쿠 스피드팟 슬로우쿡으로 닭가슴살 2kg을 결결이 촉촉하게 찢어 먹는 제육 양념 풀드치킨(닭가슴살 풀드포크)",
+    yieldText: "통닭가슴살 2,000g 대용량 밀프렙 기준 (약 10~13인분 · 1kg 조리 시 0.5배 선택)",
+    addedAt: "2026-11-30",
+    flourInputLabel: "닭가슴살 무게 기준 환산",
+    baseBadgeLabel: "닭가슴살",
+    totalWeightLabel: "총 재료 중량",
+    processTitle: "단계별 조리 공정",
+    logsTitle: "조리 실습 노트",
+    coverImage: "./images/gochujang-pulled-chicken/cover.svg",
+    source: {
+      type: "custom",
+      label: "내솥 영점(Tare) 비중 환산 전용 레시피"
+    },
+    specItems: [
+      { label: "조리 기기 · 방식", value: "쿠쿠 스피드팟 + 전자저울 내솥 영점 계량", highlight: false },
+      { label: "기준 주재료", value: "통닭가슴살 2,000g (1kg은 0.5배 선택)", highlight: false },
+      { label: "바닥 코팅 수분", value: "물 35g (30~45g) 먼저 깔기", highlight: false },
+      { label: "슬로우쿡 시간", value: "슬로우쿡 4시간 ~ 4시간 30분", highlight: true },
+      { label: "참기름 투입 시점", value: "조리 완료 후 고기 다 찢고 마지막 투입", highlight: true },
+      { label: "보관 · 페어링", value: "식힌 뒤 소분 냉장/냉동 · 덮밥·피타·샌드위치", highlight: false }
+    ],
+    ingredientGroups: [
+      {
+        groupName: "주재료 (기준 무게 입력 시 전체 양념 자동 환산)",
+        items: [
+          { name: "닭가슴살 (통덩어리)", amount: 2000, unit: "g", isFlour: true, note: "자르지 않은 통덩어리 상태 (1kg 조리 시 상단 0.5배 클릭)" }
+        ]
+      },
+      {
+        groupName: "매콤 양념 ① — 액체·장류 (내솥 영점 계량 투입 순서대로)",
+        items: [
+          { name: "물", amount: 35, unit: "g", isFlour: false, note: "30~45g 조절 · 내솥 바닥 코팅 및 고추장 눌어붙음 방지용 최소 수분" },
+          { name: "맛술 (또는 청주)", amount: 60, unit: "g", isFlour: false },
+          { name: "진간장", amount: 70, unit: "g", isFlour: false },
+          { name: "알룰로스 (액상)", amount: 95, unit: "g", isFlour: false, note: "실제 비중 반영 · 저당 고추장 사용 시 10~15g 추가" },
+          { name: "저당 굴소스", amount: 35, unit: "g", isFlour: false, note: "실제 비중 반영" },
+          { name: "고추장", amount: 80, unit: "g", isFlour: false, note: "실제 비중 반영 · 저당 고추장 사용 시 알룰로스 보강" }
+        ]
+      },
+      {
+        groupName: "매콤 양념 ② — 다진 향신채·분말 (참기름 제외 일괄 투입)",
+        items: [
+          { name: "다진 마늘", amount: 80, unit: "g", isFlour: false },
+          { name: "다진 생강", amount: 10, unit: "g", isFlour: false },
+          { name: "고춧가루", amount: 40, unit: "g", isFlour: false, note: "굵은 고춧가루 20g + 고운 고춧가루 20g 반반 추천" },
+          { name: "치킨스톡 분말", amount: 10, unit: "g", isFlour: false },
+          { name: "후춧가루", amount: 3, unit: "g", isFlour: false, note: "2~3g 기호에 맞게 조절" },
+          { name: "청양고추 (선택)", amount: 35, unit: "g", isFlour: false, excludeFromTotal: true, note: "30~40g (약 3~4개 송송 썰기) · 생략 가능" }
+        ]
+      },
+      {
+        groupName: "마무리 풍미 코팅 (슬로우쿡 및 찢기 완료 후 투입)",
+        items: [
+          { name: "참기름", amount: 25, unit: "g", isFlour: false, note: "가열 전 투입 금지 · 다 찢어 버무릴 때 마지막에 투입" }
+        ]
+      }
+    ],
+    steps: [
+      {
+        stage: "스피드팟 내솥 영점(Tare) 세팅 및 액체·장류 순서대로 붓기",
+        detail: "설거지 거리를 최소화하기 위해 쿠쿠 스피드팟 내솥을 전자저울 위에 바로 올리고 영점(0g)을 맞춥니다. 묽은 액체가 바닥을 먼저 코팅해야 점도 높은 장류가 눌어붙지 않고 쉽게 풀리므로, 저울 눈금을 보며 {{물|35|g}}(바닥 코팅용 {{|30|g}}~{{|45|g}}) → {{맛술|60|g}}(또는 청주) → {{진간장|70|g}} → {{알룰로스|95|g}}(저당 고추장 사용 시 {{|10|g}}~{{|15|g}} 추가) → {{저당 굴소스|35|g}} → {{고추장|80|g}} 순서대로 차례차례 부어 계량합니다.",
+        image: "./images/gochujang-pulled-chicken/step-1.svg",
+        imageCaption: "내솥을 저울에 올리고 물 → 맛술 → 진간장 → 알룰로스 → 굴소스 → 고추장 순 투입"
+      },
+      {
+        stage: "향신채·분말 일괄 혼합 후 통닭가슴살 2kg 버무리기",
+        detail: "이어서 내솥에 {{다진 마늘|80|g}}, {{다진 생강|10|g}}, {{고춧가루|40|g}}(굵은 고춧가루 {{|20|g}} + 고운 고춧가루 {{|20|g}} 추천), {{치킨스톡 분말|10|g}}, {{후춧가루|3|g}}({{|2|g}}~{{|3|g}})과 매콤함을 더할 송송 썬 {{청양고추|35|g}}({{|3|개}}~{{|4|개}} · 선택)을 넣고 주걱으로 양념장을 먼저 고르게 풀어줍니다(참기름은 지금 넣지 않습니다). 통덩어리 상태의 {{닭가슴살|2000|g}}을 내솥에 넣고 겉면에 양념이 골고루 묻도록 버무립니다.",
+        image: "./images/gochujang-pulled-chicken/step-2.svg",
+        imageCaption: "마늘·생강·고춧가루(굵은+고운 반반)·치킨스톡·후추 개어준 뒤 통닭가슴살 버무리기"
+      },
+      {
+        stage: "쿠쿠 스피드팟 슬로우쿡 조리 (4시간 ~ 4시간 30분)",
+        detail: "내솥을 쿠쿠 스피드팟에 넣고 뚜껑을 닫은 뒤 슬로우쿡 모드로 4시간~4시간 30분간 조리합니다(닭가슴살 {{|1000|g}} 0.5배 조리 시에는 약 3시간 30분~4시간). 초반에는 바닥 코팅용 최소 수분만 들어가 자작해 보이지만, 슬로우쿡 동안 닭가슴살 자체 육즙이 충분히 배어 나와 타지 않고 제육풍 양념 속에서 결결이 부드럽게 익습니다.",
+        image: "./images/gochujang-pulled-chicken/step-3.svg",
+        imageCaption: "쿠쿠 스피드팟 슬로우쿡 4시간~4시간 30분 · 자체 육즙으로 촉촉하게 익히기"
+      },
+      {
+        stage: "결대로 찢어 양념 국물 흡착 및 참기름 마무리 코팅",
+        detail: "조리가 완료되면 고기가 뜨거울 때 내솥 안에서 포크 두 개로 통닭가슴살을 결대로 잘게 찢어 풀드포크 식감을 냅니다. 내솥 바닥의 진한 매콤 양념 국물이 찢어진 살코기 결 사이사이에 촉촉하게 스며들도록 골고루 뒤적여 섞은 뒤, 마지막에 {{참기름|25|g}}을 둘러 버무려 고소한 향과 윤기를 입혀 완성합니다.",
+        image: "./images/gochujang-pulled-chicken/step-4.svg",
+        imageCaption: "포크 2개로 결대로 찢어 양념 국물을 듬뿍 머금게 한 뒤 참기름 25g 마지막 투입"
+      }
+    ],
+    tipsTitle: "원볼 계량 · 식감 극대화 & 식단 활용 팁",
+    tips: [
+      "**점도 비중을 반영한 원볼 영점(Tare) 계량**: 고추장, 굴소스, 알룰로스는 부피(mL)보다 무게(g)가 무거워 실제 비중으로 환산되어 있습니다. 내솥을 저울에 올리고 **물 → 맛술 → 간장 → 알룰로스 → 굴소스 → 고추장** 순서를 지키면 계량스푼 설거지가 전혀 나오지 않고 바닥에 장류가 뭉치지 않습니다.",
+      "**닭가슴살 구매량에 맞춘 실시간 환산**: 닭가슴살이 1kg(1,000g)이나 1.5kg(1,500g)일 때는 좌측 배합표의 **0.5배** 버튼을 누르거나 **닭가슴살 무게 기준 환산** 칸에 보유 그램수를 입력하면 모든 양념과 공정 속 괄호 수치가 즉시 자동 계산됩니다.",
+      "**고춧가루 반반 조합과 참기름 후투입**: 굵은 고춧가루는 먹음직스러운 제육 색감을, 고운 고춧가루는 찢은 살코기 결에 양념이 착 감기게 해줍니다. 참기름은 4시간 가열하면 향이 날아가므로 반드시 조리와 찢기가 끝난 뒤 마지막에 넣어주세요.",
+      "**빵·덮밥 페어링 및 밀프렙 보관**: 따뜻한 현미밥 위에 계란프라이와 얹어 제육 덮밥처럼 먹거나, 레시피 북의 **오트밀 피타브레드** · **덴마크 숟가락빵** 속에 양배추·슬라이스 치즈와 함께 채우면 든든한 고단백 매콤 샌드위치가 됩니다. 한김 식힌 뒤 양념 국물까지 함께 소분해 냉장(4~5일) 또는 냉동 보관하세요."
+    ]
+  },
+  {
     id: "gandanhae-danish-spoon-bread-af",
     title: "덴마크 숟가락빵 (무반죽 · 스팀쿡 플러스 15L)",
     category: "무반죽·식사빵",

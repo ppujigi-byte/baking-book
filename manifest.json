@@ -1,7 +1,7 @@
 {
-  "name": "제빵 레시피 북",
-  "short_name": "제빵노트",
-  "description": "아이패드·갤럭시 기기용 읽기 전용 제빵 레시피 북",
+  "name": "레시피 북",
+  "short_name": "레시피북",
+  "description": "아이패드·갤럭시 기기용 읽기 전용 베이킹 & 키친 레시피 북",
   "start_url": "./index.html",
   "display": "standalone",
   "background_color": "#FAF7F2",

@@ -1,0 +1,26 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 260">
+  <rect width="640" height="260" rx="18" fill="#FAF6F0"/>
+  <!-- 왼쪽: 향신채·분말 양념 개기 -->
+  <rect x="20" y="20" width="290" height="220" rx="14" fill="#FFFFFF" stroke="#E6DDD0" stroke-width="1.5"/>
+  <text x="165" y="48" text-anchor="middle" font-family="Pretendard, -apple-system, sans-serif" font-size="14.5" font-weight="700" fill="#3B2618">1. 향신채 · 분말 넣고 양념 개기</text>
+  <rect x="44" y="68" width="242" height="62" rx="10" fill="#FFF5EE" stroke="#E8C6B0" stroke-width="1.4"/>
+  <text x="165" y="92" text-anchor="middle" font-family="Pretendard, -apple-system, sans-serif" font-size="12" font-weight="700" fill="#B83319">다진마늘 80g · 생강 10g · 고춧가루 40g</text>
+  <text x="165" y="114" text-anchor="middle" font-family="Pretendard, -apple-system, sans-serif" font-size="12" font-weight="700" fill="#5C3A21">치킨스톡 10g · 후추 3g (+청양고추 선택)</text>
+  <text x="165" y="160" text-anchor="middle" font-family="Pretendard, -apple-system, sans-serif" font-size="12" font-weight="800" fill="#9C4C11">굵은 20g + 고운 20g 반반 조합 추천</text>
+  <text x="165" y="198" text-anchor="middle" font-family="Pretendard, -apple-system, sans-serif" font-size="12" font-weight="700" fill="#C9302C">참기름(25g)은 지금 넣지 마세요!</text>
+  <text x="165" y="218" text-anchor="middle" font-family="Pretendard, -apple-system, sans-serif" font-size="11" fill="#8E8377">고기 넣기 전 내솥에서 양념장을 먼저 섞기</text>
+
+  <!-- 화살표 -->
+  <path d="M318 130h20" fill="none" stroke="#B83319" stroke-width="3" stroke-linecap="round"/>
+  <path d="M332 123l8 7-8 7" fill="none" stroke="#B83319" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
+
+  <!-- 오른쪽: 통닭가슴살 2kg 버무리기 -->
+  <rect x="346" y="20" width="274" height="220" rx="14" fill="#FFFFFF" stroke="#E6DDD0" stroke-width="1.5"/>
+  <text x="483" y="48" text-anchor="middle" font-family="Pretendard, -apple-system, sans-serif" font-size="14.5" font-weight="700" fill="#B83319">2. 통닭가슴살 2,000g 버무리기</text>
+  <rect x="406" y="80" width="154" height="86" rx="12" fill="#3A3532" stroke="#6E655F" stroke-width="2"/>
+  <ellipse cx="456" cy="120" rx="30" ry="16" fill="#E36546"/>
+  <ellipse cx="510" cy="124" rx="30" ry="16" fill="#D94E28"/>
+  <ellipse cx="482" cy="142" rx="34" ry="15" fill="#C93B1E"/>
+  <text x="483" y="198" text-anchor="middle" font-family="Pretendard, -apple-system, sans-serif" font-size="12" font-weight="700" fill="#5C3A21">자르지 않은 통덩어리 상태로 투입</text>
+  <text x="483" y="218" text-anchor="middle" font-family="Pretendard, -apple-system, sans-serif" font-size="11.5" fill="#8E8377">겉면에 매콤 양념이 골고루 묻도록 뒤적이기</text>
+</svg>
