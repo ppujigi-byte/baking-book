@@ -1,0 +1,30 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 260">
+  <rect width="640" height="260" rx="18" fill="#FAF6F0"/>
+  <!-- 왼쪽: 계란+가루형 알룰로스+소금+바닐라 -->
+  <rect x="20" y="20" width="292" height="220" rx="14" fill="#FFFFFF" stroke="#E6DDD0" stroke-width="1.5"/>
+  <text x="166" y="48" text-anchor="middle" font-family="Pretendard, -apple-system, sans-serif" font-size="14.5" font-weight="700" fill="#3B2618">1. 계란 · 가루형 알룰로스 녹이기</text>
+  <path d="M92 102h148l-16 66c-2 8-9 14-18 14h-80c-9 0-16-6-18-14z" fill="#FBF4E8" stroke="#D5BC96" stroke-width="2"/>
+  <ellipse cx="166" cy="144" rx="56" ry="20" fill="#F4D37C"/>
+  <!-- 거품기 바닥 밀착 표현 -->
+  <line x1="184" y1="142" x2="220" y2="76" stroke="#7A726B" stroke-width="4" stroke-linecap="round"/>
+  <ellipse cx="178" cy="148" rx="12" ry="8" transform="rotate(-25 178 148)" fill="none" stroke="#7A726B" stroke-width="2"/>
+  <text x="166" y="198" text-anchor="middle" font-family="Pretendard, -apple-system, sans-serif" font-size="12" font-weight="700" fill="#9C4C11">계란 50g + 가루형 알룰로스 45g + 소금 1g</text>
+  <text x="166" y="218" text-anchor="middle" font-family="Pretendard, -apple-system, sans-serif" font-size="11.5" fill="#1E5A8A">거품 올리지 말고 바닥에 붙여 잔잔히 용해</text>
+
+  <!-- 화살표 -->
+  <path d="M320 130h20" fill="none" stroke="#B85D19" stroke-width="3" stroke-linecap="round"/>
+  <path d="M334 123l8 7-8 7" fill="none" stroke="#B85D19" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
+
+  <!-- 오른쪽: 가루류 체 쳐서 혼합 -->
+  <rect x="348" y="20" width="272" height="220" rx="14" fill="#FFFFFF" stroke="#E6DDD0" stroke-width="1.5"/>
+  <text x="484" y="48" text-anchor="middle" font-family="Pretendard, -apple-system, sans-serif" font-size="14.5" font-weight="700" fill="#B85D19">2. 박력분·아몬드가루·BP 체 치기</text>
+  <!-- 고운 체 표현 -->
+  <rect x="424" y="74" width="120" height="24" rx="8" fill="#EDE5D8" stroke="#A89B8C" stroke-width="1.8"/>
+  <circle cx="454" cy="110" r="2" fill="#D5BC96"/>
+  <circle cx="484" cy="114" r="2" fill="#D5BC96"/>
+  <circle cx="514" cy="110" r="2" fill="#D5BC96"/>
+  <path d="M412 124h144l-14 48c-2 7-8 12-16 12h-84c-8 0-14-5-16-12z" fill="#FBF4E8" stroke="#D5BC96" stroke-width="2"/>
+  <ellipse cx="484" cy="158" rx="54" ry="16" fill="#EED08A"/>
+  <text x="484" y="200" text-anchor="middle" font-family="Pretendard, -apple-system, sans-serif" font-size="12" font-weight="700" fill="#5C3A21">박력분 40g + 아몬드가루 10g + BP 2g</text>
+  <text x="484" y="219" text-anchor="middle" font-family="Pretendard, -apple-system, sans-serif" font-size="11.5" fill="#8E8377">날가루가 안 보일 때까지만 천천히 섞기</text>
+</svg>
