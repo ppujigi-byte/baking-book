@@ -1,0 +1,27 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 260">
+  <rect width="640" height="260" rx="18" fill="#FAF6F0"/>
+  <!-- 왼쪽: 박력분 + BP 체 치기 -->
+  <rect x="20" y="20" width="292" height="220" rx="14" fill="#FFFFFF" stroke="#E6DDD0" stroke-width="1.5"/>
+  <text x="166" y="48" text-anchor="middle" font-family="Pretendard, -apple-system, sans-serif" font-size="14.5" font-weight="700" fill="#3B2618">1. 박력분 50g + BP 2g 체 치기</text>
+  <rect x="106" y="72" width="120" height="24" rx="8" fill="#EDE5D8" stroke="#A89B8C" stroke-width="1.8"/>
+  <circle cx="136" cy="108" r="2" fill="#D5BC96"/>
+  <circle cx="166" cy="112" r="2" fill="#D5BC96"/>
+  <circle cx="196" cy="108" r="2" fill="#D5BC96"/>
+  <path d="M94 122h144l-14 48c-2 7-8 12-16 12h-84c-8 0-14-5-16-12z" fill="#FBF4E8" stroke="#D5BC96" stroke-width="2"/>
+  <ellipse cx="166" cy="156" rx="54" ry="16" fill="#EED08A"/>
+  <text x="166" y="200" text-anchor="middle" font-family="Pretendard, -apple-system, sans-serif" font-size="12" font-weight="700" fill="#5C3A21">박력분 반 컵(50g) + 베이킹파우더 반 티스푼(2g)</text>
+  <text x="166" y="219" text-anchor="middle" font-family="Pretendard, -apple-system, sans-serif" font-size="11.5" fill="#8E8377">날가루가 보이지 않을 때까지만 가볍게 혼합</text>
+
+  <!-- 화살표 -->
+  <path d="M320 130h20" fill="none" stroke="#B85D19" stroke-width="3" stroke-linecap="round"/>
+  <path d="M334 123l8 7-8 7" fill="none" stroke="#B85D19" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
+
+  <!-- 오른쪽: 녹인 버터 완벽 유화 -->
+  <rect x="348" y="20" width="272" height="220" rx="14" fill="#FFFFFF" stroke="#E6DDD0" stroke-width="1.5"/>
+  <text x="484" y="48" text-anchor="middle" font-family="Pretendard, -apple-system, sans-serif" font-size="14.5" font-weight="700" fill="#B85D19">2. 녹인 버터 50g 완벽히 섞기</text>
+  <path d="M410 104h148l-16 64c-2 8-9 14-18 14h-80c-9 0-16-6-18-14z" fill="#FBF4E8" stroke="#D5BC96" stroke-width="2"/>
+  <path d="M426 142c20-8 42-6 58 0s38 8 58 0l-8 26c-2 6-7 10-14 10h-72c-7 0-12-4-14-10z" fill="#ECC365"/>
+  <path d="M484 70v56" stroke="#F5B82E" stroke-width="5" stroke-linecap="round"/>
+  <text x="484" y="198" text-anchor="middle" font-family="Pretendard, -apple-system, sans-serif" font-size="12" font-weight="700" fill="#C9302C">덜 섞이면 마들렌이 떡지고 기름져요!</text>
+  <text x="484" y="218" text-anchor="middle" font-family="Pretendard, -apple-system, sans-serif" font-size="11.5" fill="#8E8377">2~3번 나누어 넣고 윤기 나는 한 몸으로 유화</text>
+</svg>
