@@ -1,0 +1,32 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 260">
+  <rect width="640" height="260" rx="18" fill="#FAF6F0"/>
+  <!-- 왼쪽: 통계란 올리기 -->
+  <rect x="20" y="20" width="292" height="220" rx="14" fill="#FFFFFF" stroke="#E6DDD0" stroke-width="1.5"/>
+  <text x="166" y="48" text-anchor="middle" font-family="Pretendard, -apple-system, sans-serif" font-size="14.5" font-weight="700" fill="#3B2618">1. 반죽 위에 통계란 1개씩 넣기</text>
+  <path d="M114 96h104l-14 70h-76z" fill="#F3EFEA" stroke="#7A726B" stroke-width="2"/>
+  <path d="M124 144h84l-4 20h-76z" fill="#F2D388"/>
+  <ellipse cx="166" cy="134" rx="34" ry="12" fill="#FFFDF9" stroke="#E6DDD0" stroke-width="1"/>
+  <circle cx="166" cy="131" r="13" fill="#F59E0B"/>
+  <circle cx="162" cy="127" r="3.5" fill="#FDE68A"/>
+  <text x="166" y="198" text-anchor="middle" font-family="Pretendard, -apple-system, sans-serif" font-size="12" font-weight="700" fill="#5C3A21">6구 각각 통계란 1개씩(총 6개) 톡 까 넣기</text>
+  <text x="166" y="218" text-anchor="middle" font-family="Pretendard, -apple-system, sans-serif" font-size="11.5" fill="#8E8377">소·중란 또는 대란 사용 시 넘침 없이 깔끔</text>
+
+  <!-- 화살표 -->
+  <path d="M320 130h20" fill="none" stroke="#B85D19" stroke-width="3" stroke-linecap="round"/>
+  <path d="M334 123l8 7-8 7" fill="none" stroke="#B85D19" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
+
+  <!-- 오른쪽: 포크로 노른자 찌르기 -->
+  <rect x="348" y="20" width="272" height="220" rx="14" fill="#FFFFFF" stroke="#E6DDD0" stroke-width="1.5"/>
+  <text x="484" y="48" text-anchor="middle" font-family="Pretendard, -apple-system, sans-serif" font-size="14.5" font-weight="700" fill="#C9302C">2. 노른자 포크로 콕콕 찌르기 (필수)</text>
+  <path d="M432 96h104l-14 70h-76z" fill="#F3EFEA" stroke="#7A726B" stroke-width="2"/>
+  <path d="M442 144h84l-4 20h-76z" fill="#F2D388"/>
+  <ellipse cx="484" cy="134" rx="34" ry="12" fill="#FFFDF9" stroke="#E6DDD0" stroke-width="1"/>
+  <circle cx="484" cy="131" r="13" fill="#F59E0B"/>
+  <!-- 포크 찌르기 표현 -->
+  <line x1="484" y1="68" x2="484" y2="114" stroke="#6E7781" stroke-width="3.5" stroke-linecap="round"/>
+  <path d="M477 110v14M484 110v16M491 110v14" fill="none" stroke="#6E7781" stroke-width="2.2" stroke-linecap="round"/>
+  <circle cx="480" cy="131" r="1.8" fill="#9C4C11"/>
+  <circle cx="488" cy="132" r="1.8" fill="#9C4C11"/>
+  <text x="484" y="198" text-anchor="middle" font-family="Pretendard, -apple-system, sans-serif" font-size="12" font-weight="800" fill="#C9302C">구울 때 &amp; 전자레인지 데울 때 폭발 방지!</text>
+  <text x="484" y="218" text-anchor="middle" font-family="Pretendard, -apple-system, sans-serif" font-size="11.5" fill="#8E8377">노른자 막을 포크로 2~3번 꼭 찔러주기</text>
+</svg>

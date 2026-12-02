@@ -1,0 +1,27 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 260">
+  <rect width="640" height="260" rx="18" fill="#FAF6F0"/>
+  <!-- 왼쪽: 노밀가루 아몬드가루 반죽 -->
+  <rect x="20" y="20" width="292" height="220" rx="14" fill="#FFFFFF" stroke="#E6DDD0" stroke-width="1.5"/>
+  <text x="166" y="48" text-anchor="middle" font-family="Pretendard, -apple-system, sans-serif" font-size="14.5" font-weight="700" fill="#3B2618">1. 아몬드가루 베이스 반죽 섞기</text>
+  <path d="M90 100h152l-16 68c-2 8-9 14-18 14h-84c-9 0-16-6-18-14z" fill="#FBF4E8" stroke="#D5BC96" stroke-width="2"/>
+  <ellipse cx="166" cy="144" rx="58" ry="20" fill="#F2D388"/>
+  <line x1="186" y1="140" x2="226" y2="76" stroke="#8C6239" stroke-width="4.5" stroke-linecap="round"/>
+  <text x="166" y="198" text-anchor="middle" font-family="Pretendard, -apple-system, sans-serif" font-size="12" font-weight="700" fill="#9C4C11">아몬드가루 100g + 우유 100g + 계란 2개</text>
+  <text x="166" y="218" text-anchor="middle" font-family="Pretendard, -apple-system, sans-serif" font-size="11.5" fill="#8E8377">+ 알룰로스 1큰술(20g) + 소금 1.5g 균일 혼합</text>
+
+  <!-- 화살표 -->
+  <path d="M320 130h20" fill="none" stroke="#B85D19" stroke-width="3" stroke-linecap="round"/>
+  <path d="M334 123l8 7-8 7" fill="none" stroke="#B85D19" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
+
+  <!-- 오른쪽: 머핀틀 오일 코팅 & 1/3 채우기 -->
+  <rect x="348" y="20" width="272" height="220" rx="14" fill="#FFFFFF" stroke="#E6DDD0" stroke-width="1.5"/>
+  <text x="484" y="48" text-anchor="middle" font-family="Pretendard, -apple-system, sans-serif" font-size="14.5" font-weight="700" fill="#B85D19">2. 오일 코팅 후 1/3만 채우기</text>
+  <!-- 6구 머핀틀 단면 2개 대표 표현 -->
+  <path d="M396 98h72l-10 66h-52z" fill="#F3EFEA" stroke="#7A726B" stroke-width="2"/>
+  <path d="M403 142h58l-3 20h-52z" fill="#F2D388"/>
+  <path d="M500 98h72l-10 66h-52z" fill="#F3EFEA" stroke="#7A726B" stroke-width="2"/>
+  <path d="M507 142h58l-3 20h-52z" fill="#F2D388"/>
+  <line x1="388" y1="142" x2="580" y2="142" stroke="#1E5A8A" stroke-width="1.5" stroke-dasharray="4 3"/>
+  <text x="484" y="198" text-anchor="middle" font-family="Pretendard, -apple-system, sans-serif" font-size="12" font-weight="700" fill="#1E5A8A">6구 머핀틀 벽면까지 오일 꼼꼼히 코팅</text>
+  <text x="484" y="218" text-anchor="middle" font-family="Pretendard, -apple-system, sans-serif" font-size="11.5" fill="#8E8377">계란·치즈가 넘치지 않게 틀의 1/3만 붓기</text>
+</svg>
