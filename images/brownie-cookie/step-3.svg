@@ -1,0 +1,26 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 260">
+  <rect width="640" height="260" rx="18" fill="#FAF6F0"/>
+  <!-- 왼쪽: 냉장 10분 짧은 휴지 -->
+  <rect x="20" y="20" width="292" height="220" rx="14" fill="#FFFFFF" stroke="#E6DDD0" stroke-width="1.5"/>
+  <text x="166" y="48" text-anchor="middle" font-family="Pretendard, -apple-system, sans-serif" font-size="14.5" font-weight="700" fill="#1E5A8A">1. 랩 덮어 냉장고 10분 휴지</text>
+  <rect x="94" y="76" width="144" height="94" rx="12" fill="#EBF5FB" stroke="#7FB3D5" stroke-width="2"/>
+  <path d="M118 118h96l-10 38h-76z" fill="#5C3A21"/>
+  <text x="166" y="142" text-anchor="middle" font-family="Pretendard, -apple-system, sans-serif" font-size="12.5" font-weight="800" fill="#FFFFFF">냉장 약 10분</text>
+  <text x="166" y="198" text-anchor="middle" font-family="Pretendard, -apple-system, sans-serif" font-size="12" font-weight="700" fill="#1E5A8A">스쿱으로 뜰 수 있게 반죽 되직함 맞추기</text>
+  <text x="166" y="218" text-anchor="middle" font-family="Pretendard, -apple-system, sans-serif" font-size="11.5" fill="#C9302C">장시간 과냉장 시 돌처럼 굳어 크랙 안 생김!</text>
+
+  <!-- 화살표 -->
+  <path d="M320 130h20" fill="none" stroke="#B85D19" stroke-width="3" stroke-linecap="round"/>
+  <path d="M334 123l8 7-8 7" fill="none" stroke="#B85D19" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
+
+  <!-- 오른쪽: 부드럽게 풀어 5cm 스쿱 6개 패닝 -->
+  <rect x="348" y="20" width="272" height="220" rx="14" fill="#FFFFFF" stroke="#E6DDD0" stroke-width="1.5"/>
+  <text x="484" y="48" text-anchor="middle" font-family="Pretendard, -apple-system, sans-serif" font-size="14.5" font-weight="700" fill="#3B2618">2. 부드럽게 풀어 5cm 스쿱 패닝</text>
+  <rect x="392" y="80" width="184" height="88" rx="8" fill="#F2ECE1" stroke="#B8AA96" stroke-width="1.8"/>
+  <circle cx="444" cy="124" r="22" fill="#4A2511"/>
+  <circle cx="524" cy="124" r="22" fill="#4A2511"/>
+  <path d="M468 124h32" stroke="#C9302C" stroke-width="1.8" stroke-dasharray="3 3"/>
+  <text x="484" y="116" text-anchor="middle" font-family="Pretendard, -apple-system, sans-serif" font-size="10" font-weight="700" fill="#C9302C">간격 넉넉히</text>
+  <text x="484" y="198" text-anchor="middle" font-family="Pretendard, -apple-system, sans-serif" font-size="12" font-weight="700" fill="#5C3A21">5cm 스쿱 총 6개 (15L는 3개씩 2판 권장)</text>
+  <text x="484" y="218" text-anchor="middle" font-family="Pretendard, -apple-system, sans-serif" font-size="11.5" fill="#8E8377">옆으로 넓게 퍼지므로 간격을 충분히 띄우기</text>
+</svg>
