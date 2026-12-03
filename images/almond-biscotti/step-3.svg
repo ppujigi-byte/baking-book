@@ -1,0 +1,27 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 260">
+  <rect width="640" height="260" rx="18" fill="#FAF6F0"/>
+  <!-- 왼쪽: 10분 한김 식힘 (부스러짐 방지) -->
+  <rect x="20" y="20" width="292" height="220" rx="14" fill="#FFFFFF" stroke="#E6DDD0" stroke-width="1.5"/>
+  <text x="166" y="48" text-anchor="middle" font-family="Pretendard, -apple-system, sans-serif" font-size="14.5" font-weight="700" fill="#3B2618">1. 꺼낸 뒤 10분 한김 식히기</text>
+  <rect x="86" y="112" width="160" height="36" rx="8" fill="#D99B4E" stroke="#A66E28" stroke-width="1.8"/>
+  <path d="M126 98c0-6 5-8 5-14M166 98c0-6 5-8 5-14M206 98c0-6 5-8 5-14" fill="none" stroke="#90C2E7" stroke-width="2" stroke-linecap="round"/>
+  <text x="166" y="196" text-anchor="middle" font-family="Pretendard, -apple-system, sans-serif" font-size="12" font-weight="700" fill="#C9302C">뜨거울 때 바로 자르면 다 부스러짐!</text>
+  <text x="166" y="216" text-anchor="middle" font-family="Pretendard, -apple-system, sans-serif" font-size="11.5" fill="#8E8377">10분 식히는 동안 에프 150℃ 예열 유지</text>
+
+  <!-- 화살표 -->
+  <path d="M320 130h20" fill="none" stroke="#B85D19" stroke-width="3" stroke-linecap="round"/>
+  <path d="M334 123l8 7-8 7" fill="none" stroke="#B85D19" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
+
+  <!-- 오른쪽: 양끝 잡고 칼집 후 1cm 커팅 -->
+  <rect x="348" y="20" width="272" height="220" rx="14" fill="#FFFFFF" stroke="#E6DDD0" stroke-width="1.5"/>
+  <text x="484" y="48" text-anchor="middle" font-family="Pretendard, -apple-system, sans-serif" font-size="14.5" font-weight="700" fill="#B85D19">2. 양끝 잡고 두께 1cm 얇게 커팅</text>
+  <rect x="396" y="108" width="176" height="40" rx="6" fill="#D99B4E" stroke="#A66E28" stroke-width="1.8"/>
+  <!-- 1cm 슬라이스 점선 -->
+  <line x1="426" y1="104" x2="426" y2="152" stroke="#FFFDF9" stroke-width="2" stroke-dasharray="4 2"/>
+  <line x1="454" y1="104" x2="454" y2="152" stroke="#FFFDF9" stroke-width="2" stroke-dasharray="4 2"/>
+  <line x1="482" y1="104" x2="482" y2="152" stroke="#FFFDF9" stroke-width="2" stroke-dasharray="4 2"/>
+  <line x1="510" y1="104" x2="510" y2="152" stroke="#FFFDF9" stroke-width="2" stroke-dasharray="4 2"/>
+  <line x1="538" y1="104" x2="538" y2="152" stroke="#FFFDF9" stroke-width="2" stroke-dasharray="4 2"/>
+  <text x="484" y="196" text-anchor="middle" font-family="Pretendard, -apple-system, sans-serif" font-size="12" font-weight="700" fill="#5C3A21">양끝을 손으로 잡아 고정 + 윗면 칼집 먼저!</text>
+  <text x="484" y="216" text-anchor="middle" font-family="Pretendard, -apple-system, sans-serif" font-size="11.5" fill="#8E8377">1cm 두께로 얇게 잘라야 속까지 바삭해짐</text>
+</svg>
