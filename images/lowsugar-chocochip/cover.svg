@@ -1,0 +1,48 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 360">
+  <defs>
+    <linearGradient id="ccBg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#FFF9F2"/>
+      <stop offset="100%" stop-color="#F2DFC7"/>
+    </linearGradient>
+    <radialGradient id="cookieDough" cx="45%" cy="40%" r="60%">
+      <stop offset="0%" stop-color="#E8B97A"/>
+      <stop offset="100%" stop-color="#BE7E3A"/>
+    </radialGradient>
+  </defs>
+  <rect width="640" height="360" fill="url(#ccBg)"/>
+  <circle cx="535" cy="70" r="110" fill="#E8CCA8" opacity="0.4"/>
+  <circle cx="95" cy="305" r="90" fill="#EED7BA" opacity="0.45"/>
+
+  <!-- 상단 태그 -->
+  <rect x="44" y="34" width="236" height="32" rx="16" fill="#6E3B1E"/>
+  <text x="162" y="55" text-anchor="middle" font-family="Pretendard, -apple-system, sans-serif" font-size="13.5" font-weight="800" fill="#FFFFFF">설탕 대체 · 아몬드가루 블렌딩</text>
+
+  <!-- 타이틀 -->
+  <text x="44" y="114" font-family="Pretendard, -apple-system, sans-serif" font-size="31" font-weight="800" fill="#321D11">저당 초코칩 쿠키</text>
+  <text x="44" y="154" font-family="Pretendard, -apple-system, sans-serif" font-size="25" font-weight="800" fill="#8C4A1C">스팀쿡 플러스 15L 맞춤</text>
+  <text x="44" y="192" font-family="Pretendard, -apple-system, sans-serif" font-size="15" font-weight="600" fill="#6E523D">중력분 150g + 아몬드가루 30g · 가루형 알룰로스 35g</text>
+
+  <!-- 스펙 배지 -->
+  <rect x="44" y="220" width="136" height="36" rx="10" fill="#FFFFFF" stroke="#DFC7AC" stroke-width="1.5"/>
+  <text x="112" y="243" text-anchor="middle" font-family="Pretendard, -apple-system, sans-serif" font-size="13" font-weight="700" fill="#6E3B1E">냉장 휴지 30~60분</text>
+
+  <rect x="190" y="220" width="154" height="36" rx="10" fill="#FFFFFF" stroke="#DFC7AC" stroke-width="1.5"/>
+  <text x="267" y="243" text-anchor="middle" font-family="Pretendard, -apple-system, sans-serif" font-size="13" font-weight="700" fill="#5C3A21">155~160℃ · 9~12분</text>
+
+  <text x="44" y="294" font-family="Pretendard, -apple-system, sans-serif" font-size="13" fill="#8A6E58">바삭한 쿠키 vs 촉촉·두툼 쿠키 성형별 굽기 가이드 수록</text>
+
+  <!-- 오른쪽 일러스트: 청크 초코칩 쿠키 -->
+  <ellipse cx="486" cy="264" rx="108" ry="24" fill="#C9AF90" opacity="0.5"/>
+  <circle cx="516" cy="166" r="56" fill="#C98943" stroke="#9E6224" stroke-width="2"/>
+  <polygon points="502,142 518,136 522,152 506,156" fill="#3B1E0E"/>
+  <polygon points="536,162 550,158 548,174 534,172" fill="#3B1E0E"/>
+
+  <circle cx="464" cy="204" r="68" fill="url(#cookieDough)" stroke="#9A5E21" stroke-width="2.5"/>
+  <!-- 쿠키 크랙 및 초코 청크 -->
+  <path d="M426 186c16-8 32-4 46 6M432 222c18 8 40 6 58-6" fill="none" stroke="#9A5E21" stroke-width="2" stroke-linecap="round" opacity="0.65"/>
+  <polygon points="434,168 452,162 456,180 438,184" fill="#361A0C"/>
+  <polygon points="476,174 496,170 492,190 474,188" fill="#361A0C"/>
+  <polygon points="452,202 470,198 472,216 450,216" fill="#2A1308"/>
+  <polygon points="418,204 434,200 436,216 420,218" fill="#361A0C"/>
+  <polygon points="484,216 502,212 500,230 482,228" fill="#361A0C"/>
+</svg>
