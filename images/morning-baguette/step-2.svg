@@ -1,0 +1,28 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 260">
+  <rect width="640" height="260" rx="18" fill="#FAF6F0"/>
+  <!-- 왼쪽: ⑤ 냉장고 8~10시간 저온 휴지 -->
+  <rect x="20" y="20" width="292" height="220" rx="14" fill="#FFFFFF" stroke="#E6DDD0" stroke-width="1.5"/>
+  <text x="166" y="48" text-anchor="middle" font-family="Pretendard, -apple-system, sans-serif" font-size="14.5" font-weight="700" fill="#1E5A8A">⑤ 냉장고 8~10시간 저온 휴지</text>
+  <rect x="88" y="74" width="156" height="94" rx="12" fill="#EBF5FB" stroke="#7FB3D5" stroke-width="2"/>
+  <path d="M108 134c18-22 40-26 58-26s40 4 58 26l-8 24h-100z" fill="#EED7AC"/>
+  <circle cx="146" cy="136" r="4.5" fill="#FFFDF9" opacity="0.85"/>
+  <circle cx="168" cy="128" r="5.5" fill="#FFFDF9" opacity="0.85"/>
+  <circle cx="190" cy="138" r="4.5" fill="#FFFDF9" opacity="0.85"/>
+  <text x="166" y="198" text-anchor="middle" font-family="Pretendard, -apple-system, sans-serif" font-size="12" font-weight="700" fill="#1E5A8A">밀폐하여 밤새 냉장고에서 8~10시간 발효</text>
+  <text x="166" y="218" text-anchor="middle" font-family="Pretendard, -apple-system, sans-serif" font-size="11.5" fill="#8E8377">전날 밤 반죽해 아침에 바로 성형하기 최적</text>
+
+  <!-- 화살표 -->
+  <path d="M320 130h20" fill="none" stroke="#B85D19" stroke-width="3" stroke-linecap="round"/>
+  <path d="M334 123l8 7-8 7" fill="none" stroke="#B85D19" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
+
+  <!-- 오른쪽: ⑥ 펼쳐서 3번 접기·꼬집기 -> 6등분 -->
+  <rect x="348" y="20" width="272" height="220" rx="14" fill="#FFFFFF" stroke="#E6DDD0" stroke-width="1.5"/>
+  <text x="484" y="48" text-anchor="middle" font-family="Pretendard, -apple-system, sans-serif" font-size="14" font-weight="700" fill="#3B2618">⑥ 펼쳐 3번 접기·꼬집기 → 6등분</text>
+  <rect x="396" y="82" width="176" height="76" rx="12" fill="#EBD3A7" stroke="#C5A063" stroke-width="1.8"/>
+  <!-- 6등분 절취선 -->
+  <line x1="455" y1="82" x2="455" y2="158" stroke="#9C4C11" stroke-width="1.8" stroke-dasharray="4 3"/>
+  <line x1="513" y1="82" x2="513" y2="158" stroke="#9C4C11" stroke-width="1.8" stroke-dasharray="4 3"/>
+  <line x1="396" y1="120" x2="572" y2="120" stroke="#9C4C11" stroke-width="1.8" stroke-dasharray="4 3"/>
+  <text x="484" y="198" text-anchor="middle" font-family="Pretendard, -apple-system, sans-serif" font-size="12" font-weight="700" fill="#9C4C11">넓게 펼쳐 3절 접기 + 이음매 꼬집어 봉합</text>
+  <text x="484" y="218" text-anchor="middle" font-family="Pretendard, -apple-system, sans-serif" font-size="11.5" fill="#8E8377">스크래퍼로 균일하게 6등분 (개당 약 120g)</text>
+</svg>

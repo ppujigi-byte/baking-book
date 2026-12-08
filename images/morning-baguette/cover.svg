@@ -1,0 +1,49 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 360">
+  <defs>
+    <linearGradient id="mbBg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#FFF9F1"/>
+      <stop offset="100%" stop-color="#F3E3CC"/>
+    </linearGradient>
+    <linearGradient id="crustGrad" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#E2A456"/>
+      <stop offset="100%" stop-color="#B56E24"/>
+    </linearGradient>
+  </defs>
+  <rect width="640" height="360" fill="url(#mbBg)"/>
+  <circle cx="535" cy="70" r="110" fill="#EAD0AE" opacity="0.4"/>
+  <circle cx="95" cy="305" r="90" fill="#F0DAB9" opacity="0.45"/>
+
+  <!-- 상단 태그 -->
+  <rect x="44" y="34" width="232" height="32" rx="16" fill="#9C5418"/>
+  <text x="160" y="55" text-anchor="middle" font-family="Pretendard, -apple-system, sans-serif" font-size="13.5" font-weight="800" fill="#FFFFFF">내 시그니처 · 아침 식사용 빵</text>
+
+  <!-- 타이틀 -->
+  <text x="44" y="114" font-family="Pretendard, -apple-system, sans-serif" font-size="30" font-weight="800" fill="#321D11">저온숙성 모닝 미니 바게트</text>
+  <text x="44" y="154" font-family="Pretendard, -apple-system, sans-serif" font-size="23" font-weight="800" fill="#9C5418">무설탕 · 무버터 4가지 재료 담백 식사빵</text>
+  <text x="44" y="192" font-family="Pretendard, -apple-system, sans-serif" font-size="15" font-weight="600" fill="#6E523D">강력분 400g · 물 310ml · 이스트 6g · 소금 6g</text>
+
+  <!-- 스펙 배지 -->
+  <rect x="44" y="220" width="144" height="36" rx="10" fill="#FFFFFF" stroke="#DFC7AC" stroke-width="1.5"/>
+  <text x="116" y="243" text-anchor="middle" font-family="Pretendard, -apple-system, sans-serif" font-size="13" font-weight="700" fill="#8C4814">냉장 8~10시간 숙성</text>
+
+  <rect x="198" y="220" width="148" height="36" rx="10" fill="#FFFFFF" stroke="#DFC7AC" stroke-width="1.5"/>
+  <text x="272" y="243" text-anchor="middle" font-family="Pretendard, -apple-system, sans-serif" font-size="13" font-weight="700" fill="#5C3A21">6등분 · 210℃ 25~30분</text>
+
+  <text x="44" y="294" font-family="Pretendard, -apple-system, sans-serif" font-size="13" fill="#8A6E58">전날 밤 폴딩 후 냉장 숙성 → 아침에 삼각접기 성형해 갓 구워 먹는 빵</text>
+
+  <!-- 오른쪽 일러스트: 미니 바게트 2개 -->
+  <ellipse cx="488" cy="262" rx="112" ry="24" fill="#D4BC9C" opacity="0.5"/>
+  <g transform="rotate(-14 480 176)">
+    <rect x="394" y="150" width="178" height="50" rx="25" fill="#C98338" stroke="#995B1A" stroke-width="2"/>
+    <path d="M430 164l24 20M472 164l24 20M514 164l24 20" stroke="#FCE5BF" stroke-width="4.5" stroke-linecap="round"/>
+  </g>
+  <g transform="rotate(-5 486 226)">
+    <rect x="386" y="198" width="196" height="56" rx="28" fill="url(#crustGrad)" stroke="#945516" stroke-width="2.5"/>
+    <!-- 덧가루 & 면도칼 쿠프 -->
+    <path d="M424 212l28 24M472 212l28 24M520 212l28 24" stroke="#FFF2D9" stroke-width="6" stroke-linecap="round"/>
+    <circle cx="416" cy="218" r="1.8" fill="#FFFFFF" opacity="0.85"/>
+    <circle cx="460" cy="210" r="1.8" fill="#FFFFFF" opacity="0.85"/>
+    <circle cx="506" cy="214" r="1.8" fill="#FFFFFF" opacity="0.85"/>
+    <circle cx="548" cy="222" r="1.8" fill="#FFFFFF" opacity="0.85"/>
+  </g>
+</svg>

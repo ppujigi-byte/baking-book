@@ -1,0 +1,30 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 260">
+  <rect width="640" height="260" rx="18" fill="#FAF6F0"/>
+  <!-- 왼쪽: ⑦~⑧ 둥글리기 & 15분 휴지 -->
+  <rect x="20" y="20" width="292" height="220" rx="14" fill="#FFFFFF" stroke="#E6DDD0" stroke-width="1.5"/>
+  <text x="166" y="48" text-anchor="middle" font-family="Pretendard, -apple-system, sans-serif" font-size="14" font-weight="700" fill="#3B2618">⑦~⑧ 둥글리기 후 15분 휴지</text>
+  <circle cx="106" cy="108" r="21" fill="#EBD3A7" stroke="#C5A063" stroke-width="1.6"/>
+  <circle cx="166" cy="108" r="21" fill="#EBD3A7" stroke="#C5A063" stroke-width="1.6"/>
+  <circle cx="226" cy="108" r="21" fill="#EBD3A7" stroke="#C5A063" stroke-width="1.6"/>
+  <circle cx="106" cy="154" r="21" fill="#EBD3A7" stroke="#C5A063" stroke-width="1.6"/>
+  <circle cx="166" cy="154" r="21" fill="#EBD3A7" stroke="#C5A063" stroke-width="1.6"/>
+  <circle cx="226" cy="154" r="21" fill="#EBD3A7" stroke="#C5A063" stroke-width="1.6"/>
+  <text x="166" y="200" text-anchor="middle" font-family="Pretendard, -apple-system, sans-serif" font-size="12" font-weight="700" fill="#5C3A21">가볍게 펼치고 말아 동그랗게 둥글리기</text>
+  <text x="166" y="219" text-anchor="middle" font-family="Pretendard, -apple-system, sans-serif" font-size="11.5" fill="#8E8377">마르지 않게 덮어 15분간 벤치타임 휴지</text>
+
+  <!-- 화살표 -->
+  <path d="M320 130h20" fill="none" stroke="#B85D19" stroke-width="3" stroke-linecap="round"/>
+  <path d="M334 123l8 7-8 7" fill="none" stroke="#B85D19" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
+
+  <!-- 오른쪽: ⑨~⑩ 뒤집어 3각 접고 말아 길게 굴리기 -->
+  <rect x="348" y="20" width="272" height="220" rx="14" fill="#FFFFFF" stroke="#E6DDD0" stroke-width="1.5"/>
+  <text x="484" y="48" text-anchor="middle" font-family="Pretendard, -apple-system, sans-serif" font-size="14" font-weight="700" fill="#B85D19">⑨~⑩ 3각 접어 말기 &amp; 길게 굴리기</text>
+  <!-- 삼각 접기 도해 + 미니 바게트 롤 -->
+  <polygon points="432,76 472,108 392,108" fill="#EBD3A7" stroke="#B8873D" stroke-width="1.5"/>
+  <rect x="392" y="108" width="80" height="22" rx="4" fill="#F2DEC0" stroke="#B8873D" stroke-width="1.5"/>
+  <path d="M482 104h16" stroke="#B85D19" stroke-width="2" stroke-linecap="round"/>
+  <rect x="506" y="92" width="86" height="32" rx="16" fill="#E5C48B" stroke="#B8873D" stroke-width="1.8"/>
+  <rect x="414" y="146" width="140" height="26" rx="13" fill="#E5C48B" stroke="#A6762E" stroke-width="1.8"/>
+  <text x="484" y="198" text-anchor="middle" font-family="Pretendard, -apple-system, sans-serif" font-size="12" font-weight="700" fill="#9C4C11">반죽 뒤집어 펴고 양쪽 3각 접어 돌돌 말기</text>
+  <text x="484" y="218" text-anchor="middle" font-family="Pretendard, -apple-system, sans-serif" font-size="11.5" fill="#8E8377">이음매 꼬집은 뒤 양손으로 굴려 길쭉하게 성형</text>
+</svg>

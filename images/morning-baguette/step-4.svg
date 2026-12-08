@@ -1,0 +1,32 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 260">
+  <rect width="640" height="260" rx="18" fill="#FAF6F0"/>
+  <!-- 1칸: ⑪ 30분 2차 휴지 -->
+  <rect x="18" y="20" width="192" height="220" rx="14" fill="#FFFFFF" stroke="#E6DDD0" stroke-width="1.5"/>
+  <text x="114" y="46" text-anchor="middle" font-family="Pretendard, -apple-system, sans-serif" font-size="13.5" font-weight="700" fill="#3B2618">⑪ 30분 2차 발효 휴지</text>
+  <rect x="40" y="78" width="148" height="84" rx="8" fill="#F2ECE1" stroke="#B8AA96" stroke-width="1.8"/>
+  <rect x="54" y="92" width="120" height="20" rx="10" fill="#EBD3A7" stroke="#C5A063" stroke-width="1.4"/>
+  <rect x="54" y="126" width="120" height="20" rx="10" fill="#EBD3A7" stroke="#C5A063" stroke-width="1.4"/>
+  <text x="114" y="192" text-anchor="middle" font-family="Pretendard, -apple-system, sans-serif" font-size="11.5" font-weight="700" fill="#5C3A21">마르지 않게 덮어 30분 발효</text>
+  <text x="114" y="212" text-anchor="middle" font-family="Pretendard, -apple-system, sans-serif" font-size="11" fill="#8E8377">종료 15분 전 210~220℃ 예열</text>
+
+  <!-- 2칸: ⑫ 밀가루 뿌리기 & 면도칼집 -->
+  <rect x="224" y="20" width="192" height="220" rx="14" fill="#FFFFFF" stroke="#E6DDD0" stroke-width="1.5"/>
+  <text x="320" y="46" text-anchor="middle" font-family="Pretendard, -apple-system, sans-serif" font-size="13.5" font-weight="700" fill="#9C4C11">⑫ 밀가루 + 면도칼집</text>
+  <rect x="252" y="96" width="136" height="44" rx="22" fill="#EBD3A7" stroke="#C5A063" stroke-width="1.8"/>
+  <path d="M278 108l20 18M312 108l20 18M346 108l20 18" stroke="#9C4C11" stroke-width="2.5" stroke-linecap="round"/>
+  <circle cx="272" cy="106" r="1.8" fill="#FFFFFF"/>
+  <circle cx="304" cy="102" r="1.8" fill="#FFFFFF"/>
+  <circle cx="338" cy="104" r="1.8" fill="#FFFFFF"/>
+  <text x="320" y="192" text-anchor="middle" font-family="Pretendard, -apple-system, sans-serif" font-size="11.5" font-weight="700" fill="#9C4C11">윗면에 밀가루 솔솔 뿌린 뒤</text>
+  <text x="320" y="212" text-anchor="middle" font-family="Pretendard, -apple-system, sans-serif" font-size="11" fill="#8E8377">면도날로 비스듬히 칼집(쿠프)</text>
+
+  <!-- 3칸: ⑬ 210도에서 25~30분 굽기 -->
+  <rect x="430" y="20" width="192" height="220" rx="14" fill="#FFFFFF" stroke="#E6DDD0" stroke-width="1.5"/>
+  <text x="526" y="46" text-anchor="middle" font-family="Pretendard, -apple-system, sans-serif" font-size="13.5" font-weight="700" fill="#B85D19">⑬ 210℃ · 25~30분</text>
+  <rect x="456" y="76" width="140" height="88" rx="8" fill="#2A2624" stroke="#655B50" stroke-width="2"/>
+  <rect x="468" y="146" width="116" height="5" rx="2.5" fill="#B0B5BA"/>
+  <rect x="476" y="124" width="100" height="22" rx="11" fill="#C98338"/>
+  <path d="M494 128l14 10M522 128l14 10M550 128l12 10" stroke="#FFF2D9" stroke-width="2.5" stroke-linecap="round"/>
+  <text x="526" y="192" text-anchor="middle" font-family="Pretendard, -apple-system, sans-serif" font-size="11.5" font-weight="700" fill="#1E7A46">기본 210℃ 25~30분 노릇하게</text>
+  <text x="526" y="212" text-anchor="middle" font-family="Pretendard, -apple-system, sans-serif" font-size="11" fill="#8E8377">(스팀쿡: 복합 10분+에프 13~15분)</text>
+</svg>
