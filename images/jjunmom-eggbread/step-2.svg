@@ -1,0 +1,41 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 260">
+  <rect width="640" height="260" rx="18" fill="#FAF6F0"/>
+  <!-- 왼쪽: 틀 코팅 & 반죽 1/3 -->
+  <rect x="20" y="20" width="292" height="220" rx="14" fill="#FFFFFF" stroke="#E6DDD0" stroke-width="1.5"/>
+  <text x="166" y="48" text-anchor="middle" font-family="Pretendard, -apple-system, sans-serif" font-size="14" font-weight="700" fill="#3B2618">1. 틀 코팅 &amp; 반죽 1/3만 채우기</text>
+  <!-- 3칸 단면 틀 -->
+  <polygon points="62,102 126,102 118,162 70,162" fill="#E5E7EB" stroke="#9CA3AF" stroke-width="1.8"/>
+  <polygon points="73,142 115,142 118,162 70,162" fill="#F9D976"/>
+  <polygon points="134,102 198,102 190,162 142,162" fill="#E5E7EB" stroke="#9CA3AF" stroke-width="1.8"/>
+  <polygon points="145,142 187,142 190,162 142,162" fill="#F9D976"/>
+  <polygon points="206,102 270,102 262,162 214,162" fill="#E5E7EB" stroke="#9CA3AF" stroke-width="1.8"/>
+  <polygon points="217,142 259,142 262,162 214,162" fill="#F9D976"/>
+  <text x="166" y="88" text-anchor="middle" font-family="Pretendard, -apple-system, sans-serif" font-size="11.5" font-weight="700" fill="#B85D19">녹인 버터 또는 오일 얇게 바르기</text>
+  <text x="166" y="198" text-anchor="middle" font-family="Pretendard, -apple-system, sans-serif" font-size="12" font-weight="700" fill="#C9302C">반죽은 각 칸 1/3 높이만 엄수!</text>
+  <text x="166" y="218" text-anchor="middle" font-family="Pretendard, -apple-system, sans-serif" font-size="11.5" fill="#8E8377">반죽이 많으면 굽는 동안 넘칠 수 있음</text>
+
+  <!-- 화살표 -->
+  <path d="M320 130h20" fill="none" stroke="#B85D19" stroke-width="3" stroke-linecap="round"/>
+  <path d="M334 123l8 7-8 7" fill="none" stroke="#B85D19" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
+
+  <!-- 오른쪽: 칸마다 통계란 1개씩 투입 -->
+  <rect x="348" y="20" width="272" height="220" rx="14" fill="#FFFFFF" stroke="#E6DDD0" stroke-width="1.5"/>
+  <text x="484" y="48" text-anchor="middle" font-family="Pretendard, -apple-system, sans-serif" font-size="14" font-weight="700" fill="#B85D19">2. 칸마다 통계란 1개씩 투입</text>
+  <polygon points="388,104 448,104 440,162 396,162" fill="#E5E7EB" stroke="#9CA3AF" stroke-width="1.8"/>
+  <polygon points="398,142 438,142 440,162 396,162" fill="#F9D976"/>
+  <ellipse cx="418" cy="134" rx="16" ry="8" fill="#FFFDF9"/>
+  <circle cx="418" cy="133" r="7" fill="#F59E0B"/>
+
+  <polygon points="454,104 514,104 506,162 462,162" fill="#E5E7EB" stroke="#9CA3AF" stroke-width="1.8"/>
+  <polygon points="464,142 504,142 506,162 462,162" fill="#F9D976"/>
+  <ellipse cx="484" cy="134" rx="16" ry="8" fill="#FFFDF9"/>
+  <circle cx="484" cy="133" r="7" fill="#F59E0B"/>
+
+  <polygon points="520,104 580,104 572,162 528,162" fill="#E5E7EB" stroke="#9CA3AF" stroke-width="1.8"/>
+  <polygon points="530,142 570,142 572,162 528,162" fill="#F9D976"/>
+  <ellipse cx="550" cy="134" rx="16" ry="8" fill="#FFFDF9"/>
+  <circle cx="550" cy="133" r="7" fill="#F59E0B"/>
+
+  <text x="484" y="198" text-anchor="middle" font-family="Pretendard, -apple-system, sans-serif" font-size="11.5" font-weight="700" fill="#5C3A21">계란빵틀·6구 머핀틀에 통계란 총 6개 올리기</text>
+  <text x="484" y="218" text-anchor="middle" font-family="Pretendard, -apple-system, sans-serif" font-size="11" fill="#8E8377">반죽 위에 조심스럽게 1개씩 깨뜨려 배치</text>
+</svg>

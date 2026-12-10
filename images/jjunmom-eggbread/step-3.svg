@@ -1,0 +1,37 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 260">
+  <rect width="640" height="260" rx="18" fill="#FAF6F0"/>
+  <!-- 왼쪽: 노른자 포크로 콕! & 소금 간 -->
+  <rect x="20" y="20" width="292" height="220" rx="14" fill="#FFFFFF" stroke="#E6DDD0" stroke-width="1.5"/>
+  <text x="166" y="48" text-anchor="middle" font-family="Pretendard, -apple-system, sans-serif" font-size="14" font-weight="700" fill="#C9302C">1. 노른자 포크로 콕! &amp; 소금 간</text>
+  <ellipse cx="166" cy="136" rx="58" ry="28" fill="#FFFDF8" stroke="#E6DDD0" stroke-width="1.8"/>
+  <circle cx="166" cy="134" r="18" fill="#F59E0B"/>
+  <!-- 포크 모양 -->
+  <line x1="166" y1="64" x2="166" y2="106" stroke="#6B7280" stroke-width="3.5" stroke-linecap="round"/>
+  <path d="M156 106h20M158 106v18M166 106v20M174 106v18" stroke="#6B7280" stroke-width="2.2" stroke-linecap="round"/>
+  <!-- 소금 점 -->
+  <circle cx="144" cy="126" r="2" fill="#9CA3AF"/>
+  <circle cx="188" cy="128" r="2" fill="#9CA3AF"/>
+  <text x="166" y="198" text-anchor="middle" font-family="Pretendard, -apple-system, sans-serif" font-size="12" font-weight="700" fill="#C9302C">포크로 노른자 막 찌르기 (터짐 방지)</text>
+  <text x="166" y="218" text-anchor="middle" font-family="Pretendard, -apple-system, sans-serif" font-size="11.5" fill="#8E8377">계란마다 소금 한 꼬집씩 솔솔 간하기</text>
+
+  <!-- 화살표 -->
+  <path d="M320 130h20" fill="none" stroke="#B85D19" stroke-width="3" stroke-linecap="round"/>
+  <path d="M334 123l8 7-8 7" fill="none" stroke="#B85D19" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
+
+  <!-- 오른쪽: 베이컨 · 피자치즈 · 파슬리 토핑 -->
+  <rect x="348" y="20" width="272" height="220" rx="14" fill="#FFFFFF" stroke="#E6DDD0" stroke-width="1.5"/>
+  <text x="484" y="48" text-anchor="middle" font-family="Pretendard, -apple-system, sans-serif" font-size="14" font-weight="700" fill="#B85D19">2. 베이컨 · 피자치즈 · 파슬리 토핑</text>
+  <polygon points="416,104 552,104 540,164 428,164" fill="#E5E7EB" stroke="#9CA3AF" stroke-width="2"/>
+  <polygon points="424,132 544,132 540,164 428,164" fill="#F9D976"/>
+  <circle cx="484" cy="128" r="14" fill="#F59E0B"/>
+  <!-- 베이컨 조각 -->
+  <rect x="444" y="114" width="16" height="8" rx="2" fill="#DC2626"/>
+  <rect x="506" y="114" width="16" height="8" rx="2" fill="#DC2626"/>
+  <!-- 치즈 & 파슬리 -->
+  <path d="M446 106l12-4 14 6 14-5 16 5 18-4" fill="none" stroke="#FDE047" stroke-width="4.5" stroke-linecap="round"/>
+  <circle cx="468" cy="100" r="2.2" fill="#16A34A"/>
+  <circle cx="496" cy="102" r="2.2" fill="#16A34A"/>
+  <circle cx="482" cy="98" r="2.2" fill="#16A34A"/>
+  <text x="484" y="198" text-anchor="middle" font-family="Pretendard, -apple-system, sans-serif" font-size="11.5" font-weight="700" fill="#5C3A21">자른 베이컨 2줄(40g) + 피자치즈 90g</text>
+  <text x="484" y="218" text-anchor="middle" font-family="Pretendard, -apple-system, sans-serif" font-size="11" fill="#8E8377">파슬리가루 솔솔 뿌려 굽기 준비 완료</text>
+</svg>

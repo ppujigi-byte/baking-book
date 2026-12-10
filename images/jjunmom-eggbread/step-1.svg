@@ -1,0 +1,28 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 260">
+  <rect width="640" height="260" rx="18" fill="#FAF6F0"/>
+  <!-- 왼쪽: 스팀쿡 예열 -->
+  <rect x="20" y="20" width="292" height="220" rx="14" fill="#FFFFFF" stroke="#E6DDD0" stroke-width="1.5"/>
+  <text x="166" y="48" text-anchor="middle" font-family="Pretendard, -apple-system, sans-serif" font-size="14" font-weight="700" fill="#3B2618">1. 스팀쿡 170~175℃ 8~10분 예열</text>
+  <rect x="86" y="76" width="160" height="92" rx="10" fill="#2A2624" stroke="#655B50" stroke-width="2"/>
+  <path d="M102 88h128" stroke="#EF4444" stroke-width="3" stroke-linecap="round" stroke-dasharray="7 4"/>
+  <rect x="98" y="150" width="136" height="6" rx="3" fill="#B0B5BA"/>
+  <text x="166" y="124" text-anchor="middle" font-family="Pretendard, -apple-system, sans-serif" font-size="13" font-weight="700" fill="#FDE68A">수동 [에어프라이] (스팀 OFF)</text>
+  <text x="166" y="198" text-anchor="middle" font-family="Pretendard, -apple-system, sans-serif" font-size="12" font-weight="700" fill="#B85D19">제일 아랫단 그릴망 장착 후 예열</text>
+  <text x="166" y="218" text-anchor="middle" font-family="Pretendard, -apple-system, sans-serif" font-size="11.5" fill="#8E8377">일반 오븐은 170℃ 예열</text>
+
+  <!-- 화살표 -->
+  <path d="M320 130h20" fill="none" stroke="#B85D19" stroke-width="3" stroke-linecap="round"/>
+  <path d="M334 123l8 7-8 7" fill="none" stroke="#B85D19" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
+
+  <!-- 오른쪽: 요거트 농도 반죽 -->
+  <rect x="348" y="20" width="272" height="220" rx="14" fill="#FFFFFF" stroke="#E6DDD0" stroke-width="1.5"/>
+  <text x="484" y="48" text-anchor="middle" font-family="Pretendard, -apple-system, sans-serif" font-size="14" font-weight="700" fill="#B85D19">2. 요거트 농도 핫케이크 반죽</text>
+  <path d="M408 106h152l-16 62c-2 8-9 14-18 14h-84c-9 0-16-6-18-14z" fill="#FBF4E8" stroke="#D5BC96" stroke-width="2"/>
+  <ellipse cx="484" cy="146" rx="56" ry="18" fill="#FCE79C"/>
+  <!-- 계란·우유 아이콘 -->
+  <ellipse cx="452" cy="84" rx="10" ry="13" fill="#FDE68A" stroke="#D97706" stroke-width="1.5"/>
+  <rect x="498" y="72" width="28" height="24" rx="4" fill="#EFF6FF" stroke="#60A5FA" stroke-width="1.5"/>
+  <text x="512" y="88" text-anchor="middle" font-family="Pretendard, -apple-system, sans-serif" font-size="9.5" font-weight="700" fill="#1D4ED8">우유</text>
+  <text x="484" y="198" text-anchor="middle" font-family="Pretendard, -apple-system, sans-serif" font-size="11.5" font-weight="700" fill="#5C3A21">핫케이크가루 200g + 우유 100ml + 계란 1개</text>
+  <text x="484" y="218" text-anchor="middle" font-family="Pretendard, -apple-system, sans-serif" font-size="11" fill="#8E8377">가루가 뭉치지 않게 부드러운 요거트 질감으로!</text>
+</svg>
