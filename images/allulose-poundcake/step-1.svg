@@ -1,0 +1,31 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 260">
+  <rect width="640" height="260" rx="18" fill="#FAF6F0"/>
+  <!-- 왼쪽: 예열 & 215mm 틀 유산지 -->
+  <rect x="20" y="20" width="292" height="220" rx="14" fill="#FFFFFF" stroke="#E6DDD0" stroke-width="1.5"/>
+  <text x="166" y="48" text-anchor="middle" font-family="Pretendard, -apple-system, sans-serif" font-size="14" font-weight="700" fill="#3B2618">1. 예열 &amp; 215mm 틀 버터·유산지</text>
+  <!-- 파운드틀 & 유산지 -->
+  <polygon points="88,104 244,104 228,166 104,166" fill="#E5E7EB" stroke="#9CA3AF" stroke-width="2"/>
+  <polygon points="96,94 236,94 224,160 108,160" fill="#FFFBF2" stroke="#D9B98C" stroke-width="2" stroke-dasharray="5 3"/>
+  <text x="166" y="135" text-anchor="middle" font-family="Pretendard, -apple-system, sans-serif" font-size="12" font-weight="700" fill="#8C4A1C">215mm 식빵틀 + 유산지</text>
+  <text x="166" y="196" text-anchor="middle" font-family="Pretendard, -apple-system, sans-serif" font-size="12" font-weight="700" fill="#B85D19">스팀쿡 170~175℃ 8~10분 예열</text>
+  <text x="166" y="216" text-anchor="middle" font-family="Pretendard, -apple-system, sans-serif" font-size="11.5" fill="#8E8377">제일 아랫단 · 일반 오븐 170℃ 예열</text>
+
+  <!-- 화살표 -->
+  <path d="M320 130h20" fill="none" stroke="#B85D19" stroke-width="3" stroke-linecap="round"/>
+  <path d="M334 123l8 7-8 7" fill="none" stroke="#B85D19" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
+
+  <!-- 오른쪽: 가루류 체 치기 & 토핑 덧가루 -->
+  <rect x="348" y="20" width="272" height="220" rx="14" fill="#FFFFFF" stroke="#E6DDD0" stroke-width="1.5"/>
+  <text x="484" y="48" text-anchor="middle" font-family="Pretendard, -apple-system, sans-serif" font-size="14" font-weight="700" fill="#B85D19">2. 가루류 체 치기 &amp; 토핑 코팅</text>
+  <!-- 체 & 볼 -->
+  <rect x="406" y="88" width="94" height="26" rx="6" fill="#F3F4F6" stroke="#9CA3AF" stroke-width="1.8"/>
+  <line x1="414" y1="114" x2="492" y2="114" stroke="#6B7280" stroke-width="2" stroke-dasharray="3 3"/>
+  <path d="M402 128h102l-12 42c-2 6-8 10-15 10h-48c-7 0-13-4-15-10z" fill="#FBF4E8" stroke="#D5BC96" stroke-width="2"/>
+  <!-- 토핑 코팅 작은 볼 -->
+  <circle cx="554" cy="144" r="28" fill="#FFFDF8" stroke="#D5BC96" stroke-width="1.8"/>
+  <circle cx="546" cy="140" r="4.5" fill="#9E2A3B"/>
+  <circle cx="562" cy="140" r="4.5" fill="#3B1E0E"/>
+  <circle cx="554" cy="152" r="4.5" fill="#9E2A3B"/>
+  <text x="484" y="198" text-anchor="middle" font-family="Pretendard, -apple-system, sans-serif" font-size="11.5" font-weight="700" fill="#5C3A21">박력분 160g + BP 4g + 소금 2g 체 치기</text>
+  <text x="484" y="218" text-anchor="middle" font-family="Pretendard, -apple-system, sans-serif" font-size="11" fill="#8E8377">토핑 50g은 박력분 1작은술 묻혀 가라앉음 방지</text>
+</svg>

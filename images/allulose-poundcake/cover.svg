@@ -1,0 +1,60 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 360">
+  <defs>
+    <linearGradient id="pcBg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#FFF9F0"/>
+      <stop offset="100%" stop-color="#F4DFC1"/>
+    </linearGradient>
+    <linearGradient id="pcCrust" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#D98A3C"/>
+      <stop offset="100%" stop-color="#A85C1C"/>
+    </linearGradient>
+    <linearGradient id="pcCrumb" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#FCE4A6"/>
+      <stop offset="100%" stop-color="#F1C66B"/>
+    </linearGradient>
+  </defs>
+  <rect width="640" height="360" fill="url(#pcBg)"/>
+  <circle cx="540" cy="68" r="108" fill="#EBD0AC" opacity="0.45"/>
+  <circle cx="96" cy="306" r="88" fill="#F0D9B9" opacity="0.45"/>
+
+  <!-- 상단 태그 -->
+  <rect x="44" y="34" width="228" height="32" rx="16" fill="#6E3B1E"/>
+  <text x="158" y="55" text-anchor="middle" font-family="Pretendard, -apple-system, sans-serif" font-size="13.5" font-weight="800" fill="#FFFFFF">설탕 대체 · 가루형 알룰로스</text>
+
+  <!-- 타이틀 -->
+  <text x="44" y="114" font-family="Pretendard, -apple-system, sans-serif" font-size="30" font-weight="800" fill="#321D11">가루형 알룰로스 파운드케이크</text>
+  <text x="44" y="152" font-family="Pretendard, -apple-system, sans-serif" font-size="24" font-weight="800" fill="#8C4A1C">스팀쿡 플러스 15L 맞춤</text>
+  <text x="44" y="190" font-family="Pretendard, -apple-system, sans-serif" font-size="14.5" font-weight="600" fill="#6E523D">박력분 160g · 버터 150g · 가루형 알룰로스 170g</text>
+
+  <!-- 스펙 배지 -->
+  <rect x="44" y="218" width="142" height="36" rx="10" fill="#FFFFFF" stroke="#DFC7AC" stroke-width="1.5"/>
+  <text x="115" y="241" text-anchor="middle" font-family="Pretendard, -apple-system, sans-serif" font-size="13" font-weight="700" fill="#6E3B1E">215mm 식빵틀 1개</text>
+
+  <rect x="196" y="218" width="154" height="36" rx="10" fill="#FFFFFF" stroke="#DFC7AC" stroke-width="1.5"/>
+  <text x="273" y="241" text-anchor="middle" font-family="Pretendard, -apple-system, sans-serif" font-size="13" font-weight="700" fill="#5C3A21">155~160℃ · 45~55분</text>
+
+  <text x="44" y="294" font-family="Pretendard, -apple-system, sans-serif" font-size="13" fill="#8A6E58">크랜베리·초코칩 토핑 &amp; 꼬치 익힘 가이드 수록</text>
+
+  <!-- 오른쪽 일러스트: 파운드케이크 본체 + 단면 슬라이스 -->
+  <ellipse cx="492" cy="272" rx="112" ry="22" fill="#C9AF90" opacity="0.5"/>
+
+  <!-- 파운드케이크 덩어리 -->
+  <path d="M432 162c6-26 32-40 66-40s60 14 66 40l10 82c2 10-6 18-16 18H438c-10 0-18-8-16-18z" fill="url(#pcCrust)" stroke="#8B4814" stroke-width="2"/>
+  <!-- 윗면 가운데 터짐 크랙 -->
+  <path d="M468 124c16-6 36-6 52 0l-6 22c-12 6-28 6-40 0z" fill="#F6D588" stroke="#9C571B" stroke-width="1.5"/>
+  <path d="M474 132c14-4 28-4 40 0" fill="none" stroke="#8B4814" stroke-width="1.5" stroke-linecap="round"/>
+
+  <!-- 앞쪽 단면 슬라이스 -->
+  <path d="M402 184c6-22 24-32 48-32s42 10 48 32l8 68c1 8-5 14-13 14H407c-8 0-14-6-13-14z" fill="url(#pcCrumb)" stroke="#B56D28" stroke-width="2.2"/>
+  <!-- 슬라이스 윗면 크러스트 테두리 -->
+  <path d="M402 184c6-22 24-32 48-32s42 10 48 32" fill="none" stroke="#A65A1A" stroke-width="4.5" stroke-linecap="round"/>
+  <!-- 슬라이스 가운데 크랙 -->
+  <path d="M440 153c6 6 14 6 20 0" fill="none" stroke="#B56D28" stroke-width="2" stroke-linecap="round"/>
+  <!-- 크랜베리 & 초코칩 포인트 -->
+  <circle cx="426" cy="202" r="5" fill="#9E2A3B"/>
+  <circle cx="468" cy="196" r="5.5" fill="#3B1E0E"/>
+  <circle cx="446" cy="222" r="5" fill="#3B1E0E"/>
+  <circle cx="476" cy="236" r="4.8" fill="#9E2A3B"/>
+  <circle cx="422" cy="240" r="5" fill="#3B1E0E"/>
+  <circle cx="454" cy="248" r="4.5" fill="#9E2A3B"/>
+</svg>
