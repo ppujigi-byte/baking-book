@@ -1,0 +1,29 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 260">
+  <rect width="640" height="260" rx="18" fill="#FAF6F0"/>
+  <!-- 왼쪽: 카스테라 재단·시럽 적시기 -->
+  <rect x="20" y="20" width="292" height="220" rx="14" fill="#FFFFFF" stroke="#E6DDD0" stroke-width="1.5"/>
+  <text x="166" y="48" text-anchor="middle" font-family="Pretendard, -apple-system, sans-serif" font-size="13.5" font-weight="700" fill="#3B2618">1. 카스테라 재단 &amp; 시럽 적시기</text>
+  <!-- 컵 용기 -->
+  <polygon points="104,88 228,88 214,172 118,172" fill="#F8FAFC" stroke="#94A3B8" stroke-width="2"/>
+  <!-- 바닥 카스테라 시트 -->
+  <rect x="120" y="140" width="92" height="28" rx="4" fill="#F6D588" stroke="#D97706" stroke-width="1.5"/>
+  <!-- 시럽 브러시 방울 -->
+  <path d="M144 120c3 5 5 8 5 11a5 5 0 0 1-10 0c0-3 2-6 5-11z" fill="#60A5FA"/>
+  <path d="M188 120c3 5 5 8 5 11a5 5 0 0 1-10 0c0-3 2-6 5-11z" fill="#60A5FA"/>
+  <text x="166" y="198" text-anchor="middle" font-family="Pretendard, -apple-system, sans-serif" font-size="11.5" font-weight="700" fill="#B85D19">용기 바닥 맞춰 자르고 시럽 골고루 도포</text>
+  <text x="166" y="218" text-anchor="middle" font-family="Pretendard, -apple-system, sans-serif" font-size="11" fill="#8E8377">자투리는 토핑 가루용 보관 · 높으면 2층 구성</text>
+
+  <!-- 화살표 -->
+  <path d="M320 130h20" fill="none" stroke="#B85D19" stroke-width="3" stroke-linecap="round"/>
+  <path d="M334 123l8 7-8 7" fill="none" stroke="#B85D19" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
+
+  <!-- 오른쪽: 고구마 무스 → 생크림 층층이 쌓기 -->
+  <rect x="348" y="20" width="272" height="220" rx="14" fill="#FFFFFF" stroke="#E6DDD0" stroke-width="1.5"/>
+  <text x="484" y="48" text-anchor="middle" font-family="Pretendard, -apple-system, sans-serif" font-size="13.5" font-weight="700" fill="#B85D19">2. 고구마 무스 → 생크림 채우기</text>
+  <polygon points="422,88 546,88 532,172 436,172" fill="#F8FAFC" stroke="#94A3B8" stroke-width="2"/>
+  <rect x="438" y="144" width="92" height="24" rx="3" fill="#F6D588"/>
+  <rect x="434" y="114" width="100" height="30" rx="3" fill="#FACC15"/>
+  <rect x="430" y="96" width="108" height="18" rx="3" fill="#FFFFFF" stroke="#E5E7EB" stroke-width="1"/>
+  <text x="484" y="198" text-anchor="middle" font-family="Pretendard, -apple-system, sans-serif" font-size="11.5" font-weight="700" fill="#5C3A21">무스 듬뿍 채우고 휘핑크림으로 윗면 정리</text>
+  <text x="484" y="218" text-anchor="middle" font-family="Pretendard, -apple-system, sans-serif" font-size="11" fill="#8E8377">스패출라·숟가락으로 평평하게 다듬기</text>
+</svg>
