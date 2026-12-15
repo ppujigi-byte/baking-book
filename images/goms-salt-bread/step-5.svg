@@ -1,0 +1,27 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 260">
+  <rect width="640" height="260" rx="18" fill="#FAF6F0"/>
+  <!-- 왼쪽: 길게 밀고 충전 버터 6g 감싸 돌돌 말기 -->
+  <rect x="20" y="20" width="292" height="220" rx="14" fill="#FFFFFF" stroke="#E6DDD0" stroke-width="1.5"/>
+  <text x="166" y="48" text-anchor="middle" font-family="Pretendard, -apple-system, sans-serif" font-size="13.5" font-weight="700" fill="#3B2618">1. 길게 밀고 충전 버터 6g 말기</text>
+  <polygon points="88,88 244,88 182,164 150,164" fill="#FEF08A" stroke="#CA8A04" stroke-width="1.8"/>
+  <rect x="134" y="96" width="64" height="18" rx="4" fill="#FBBF24" stroke="#B45309" stroke-width="1.5"/>
+  <text x="166" y="109" text-anchor="middle" font-family="Pretendard, -apple-system, sans-serif" font-size="10.5" font-weight="800" fill="#78350F">충전 버터 6g</text>
+  <text x="166" y="198" text-anchor="middle" font-family="Pretendard, -apple-system, sans-serif" font-size="11.5" font-weight="700" fill="#B85D19">윗부분 고정 후 아래로 당기며 길게 밀기</text>
+  <text x="166" y="218" text-anchor="middle" font-family="Pretendard, -apple-system, sans-serif" font-size="11" fill="#8E8377">버터 감싸 돌돌 말고 끝부분 당겨 마무리</text>
+
+  <!-- 화살표 -->
+  <path d="M320 130h20" fill="none" stroke="#B85D19" stroke-width="3" stroke-linecap="round"/>
+  <path d="M334 123l8 7-8 7" fill="none" stroke="#B85D19" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
+
+  <!-- 오른쪽: 얇은 바닥 버터 2g 위에 팬닝 & 40분 최종 발효(1.5배) -->
+  <rect x="348" y="20" width="272" height="220" rx="14" fill="#FFFFFF" stroke="#E6DDD0" stroke-width="1.5"/>
+  <text x="484" y="48" text-anchor="middle" font-family="Pretendard, -apple-system, sans-serif" font-size="13.5" font-weight="700" fill="#B85D19">2. 바닥 버터 2g 위 팬닝 &amp; 40분 발효</text>
+  <rect x="384" y="82" width="200" height="84" rx="10" fill="#FFFBF2" stroke="#D9B98C" stroke-width="1.8"/>
+  <!-- 바닥 버터 2g + 반죽 -->
+  <rect x="412" y="146" width="52" height="7" rx="2" fill="#FDE047" stroke="#CA8A04" stroke-width="1"/>
+  <ellipse cx="438" cy="130" rx="28" ry="15" fill="#FEF08A" stroke="#CA8A04" stroke-width="1.5"/>
+  <rect x="504" y="146" width="52" height="7" rx="2" fill="#FDE047" stroke="#CA8A04" stroke-width="1"/>
+  <ellipse cx="530" cy="130" rx="28" ry="15" fill="#FEF08A" stroke="#CA8A04" stroke-width="1.5"/>
+  <text x="484" y="198" text-anchor="middle" font-family="Pretendard, -apple-system, sans-serif" font-size="11.5" font-weight="700" fill="#5C3A21">바닥용 버터 2g 위에 올려 40분 최종 발효</text>
+  <text x="484" y="218" text-anchor="middle" font-family="Pretendard, -apple-system, sans-serif" font-size="11" fill="#8E8377">1.5배 부풀 때까지 (겨울·알룰 시 +5~10분)</text>
+</svg>
