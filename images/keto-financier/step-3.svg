@@ -1,0 +1,30 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 260">
+  <rect width="640" height="260" rx="18" fill="#FAF6F0"/>
+  <!-- 왼쪽: 모짜렐라 치즈 30g 투입 (핵심 비법) -->
+  <rect x="20" y="20" width="292" height="220" rx="14" fill="#FFFFFF" stroke="#E6DDD0" stroke-width="1.5"/>
+  <text x="166" y="48" text-anchor="middle" font-family="Pretendard, -apple-system, sans-serif" font-size="13.5" font-weight="700" fill="#C9302C">1. 모짜렐라 치즈 30g 투입 (핵심 비법)</text>
+  <path d="M90 106h152l-16 62c-2 8-9 14-18 14h-84c-9 0-16-6-18-14z" fill="#FBF4E8" stroke="#D5BC96" stroke-width="2"/>
+  <ellipse cx="166" cy="150" rx="54" ry="18" fill="#D99B4E"/>
+  <!-- 슈레드 치즈 가닥 -->
+  <rect x="132" y="128" width="18" height="5" rx="2" transform="rotate(-15 132 128)" fill="#FEF08A" stroke="#EAB308" stroke-width="0.8"/>
+  <rect x="156" y="124" width="20" height="5" rx="2" transform="rotate(10 156 124)" fill="#FEF08A" stroke="#EAB308" stroke-width="0.8"/>
+  <rect x="180" y="130" width="18" height="5" rx="2" transform="rotate(-8 180 130)" fill="#FEF08A" stroke="#EAB308" stroke-width="0.8"/>
+  <rect x="148" y="138" width="22" height="5" rx="2" transform="rotate(6 148 138)" fill="#FEF08A" stroke="#EAB308" stroke-width="0.8"/>
+  <text x="166" y="198" text-anchor="middle" font-family="Pretendard, -apple-system, sans-serif" font-size="11.5" font-weight="700" fill="#C9302C">슈레드 모짜렐라 30g (살짝 다져도 OK)</text>
+  <text x="166" y="218" text-anchor="middle" font-family="Pretendard, -apple-system, sans-serif" font-size="11" fill="#8E8377">밀가루 없는 반죽에 빠작·쫀득 식감 부여</text>
+
+  <!-- 화살표 -->
+  <path d="M320 130h20" fill="none" stroke="#B85D19" stroke-width="3" stroke-linecap="round"/>
+  <path d="M334 123l8 7-8 7" fill="none" stroke="#B85D19" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
+
+  <!-- 오른쪽: 뭉침 없이 섞어 빠작·쫀득 식감 완성 -->
+  <rect x="348" y="20" width="272" height="220" rx="14" fill="#FFFFFF" stroke="#E6DDD0" stroke-width="1.5"/>
+  <text x="484" y="48" text-anchor="middle" font-family="Pretendard, -apple-system, sans-serif" font-size="13.5" font-weight="700" fill="#B85D19">2. 주걱으로 골고루 섞어 완성</text>
+  <path d="M410 106h148l-16 62c-2 8-9 14-18 14h-80c-9 0-16-6-18-14z" fill="#FBF4E8" stroke="#D5BC96" stroke-width="2"/>
+  <ellipse cx="484" cy="150" rx="54" ry="18" fill="#D49548"/>
+  <line x1="504" y1="142" x2="540" y2="74" stroke="#B85D19" stroke-width="5" stroke-linecap="round"/>
+  <rect x="456" y="144" width="14" height="4" rx="2" fill="#FEF08A"/>
+  <rect x="486" y="148" width="14" height="4" rx="2" fill="#FEF08A"/>
+  <text x="484" y="198" text-anchor="middle" font-family="Pretendard, -apple-system, sans-serif" font-size="11.5" font-weight="700" fill="#5C3A21">치즈가 뭉치지 않게 고루 분산</text>
+  <text x="484" y="218" text-anchor="middle" font-family="Pretendard, -apple-system, sans-serif" font-size="11" fill="#8E8377">짜기 좋은 되직하고 고소한 반죽 완성</text>
+</svg>
