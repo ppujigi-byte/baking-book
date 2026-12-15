@@ -1,0 +1,26 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 260">
+  <rect width="640" height="260" rx="18" fill="#FAF6F0"/>
+  <!-- 왼쪽: 55g씩 분할 & 물방울 둥글리기 -->
+  <rect x="20" y="20" width="292" height="220" rx="14" fill="#FFFFFF" stroke="#E6DDD0" stroke-width="1.5"/>
+  <text x="166" y="48" text-anchor="middle" font-family="Pretendard, -apple-system, sans-serif" font-size="13.5" font-weight="700" fill="#3B2618">1. 55g씩 분할 &amp; 물방울 둥글리기</text>
+  <!-- 물방울 모양 반죽 3개 -->
+  <path d="M98 92c14 0 22 36 16 54-4 12-28 12-32 0-6-18 2-54 16-54z" fill="#FEF08A" stroke="#CA8A04" stroke-width="1.8"/>
+  <path d="M166 92c14 0 22 36 16 54-4 12-28 12-32 0-6-18 2-54 16-54z" fill="#FEF08A" stroke="#CA8A04" stroke-width="1.8"/>
+  <path d="M234 92c14 0 22 36 16 54-4 12-28 12-32 0-6-18 2-54 16-54z" fill="#FEF08A" stroke="#CA8A04" stroke-width="1.8"/>
+  <text x="166" y="198" text-anchor="middle" font-family="Pretendard, -apple-system, sans-serif" font-size="11.5" font-weight="700" fill="#5C3A21">55g 분할 (약 13~14개 · 0.5배 시 7개)</text>
+  <text x="166" y="218" text-anchor="middle" font-family="Pretendard, -apple-system, sans-serif" font-size="11" fill="#8E8377">가볍게 둥글린 뒤 위쪽을 굴려 물방울 성형</text>
+
+  <!-- 화살표 -->
+  <path d="M320 130h20" fill="none" stroke="#B85D19" stroke-width="3" stroke-linecap="round"/>
+  <path d="M334 123l8 7-8 7" fill="none" stroke="#B85D19" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
+
+  <!-- 오른쪽: 중간발효 (냉 먹이기 팁) -->
+  <rect x="348" y="20" width="272" height="220" rx="14" fill="#FFFFFF" stroke="#E6DDD0" stroke-width="1.5"/>
+  <text x="484" y="48" text-anchor="middle" font-family="Pretendard, -apple-system, sans-serif" font-size="13.5" font-weight="700" fill="#1D4ED8">2. 중간발효 (반죽 냉 먹이기)</text>
+  <rect x="408" y="76" width="152" height="88" rx="12" fill="#EFF6FF" stroke="#60A5FA" stroke-width="2"/>
+  <path d="M446 106c8 0 12 22 9 34-2 8-16 8-18 0-3-12 1-34 9-34z" fill="#FEF08A" stroke="#CA8A04" stroke-width="1.5"/>
+  <path d="M484 106c8 0 12 22 9 34-2 8-16 8-18 0-3-12 1-34 9-34z" fill="#FEF08A" stroke="#CA8A04" stroke-width="1.5"/>
+  <path d="M522 106c8 0 12 22 9 34-2 8-16 8-18 0-3-12 1-34 9-34z" fill="#FEF08A" stroke="#CA8A04" stroke-width="1.5"/>
+  <text x="484" y="198" text-anchor="middle" font-family="Pretendard, -apple-system, sans-serif" font-size="11.5" font-weight="700" fill="#1D4ED8">비닐 덮어 냉장고 20~30분 휴지</text>
+  <text x="484" y="218" text-anchor="middle" font-family="Pretendard, -apple-system, sans-serif" font-size="11" fill="#8E8377">반죽에 냉을 먹이면 밀대 성형·버터홀 유지 UP</text>
+</svg>

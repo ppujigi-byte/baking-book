@@ -40,16 +40,18 @@
       items: [
         { name: "강력분", amount: 400, unit: "g", isFlour: true, note: "선택 메모" },
         { name: "물", amount: 310, unit: "g", isFlour: false },
+        { name: "설탕", amount: 24, unit: "g", isFlour: false },
+        { name: "↳ 대체당: 가루형 알룰로스 (설탕 대체 시)", amount: 30, unit: "g", isFlour: false, excludeFromTotal: true, note: "굽기 온도 10~15℃ 하향" },
         { name: "덧가루 (선택)", amount: null, unit: "약간", isFlour: false, excludeFromTotal: true }
       ]
     }
   ],
 
-  // 단계별 공정 (본문 내 재료 수치는 반드시 {{재료명|수치|단위}} 토큰 사용)
+  // 단계별 공정 (본문 내 재료 및 대체당 수치는 반드시 {{재료명|수치|단위}} 토큰 사용)
   steps: [
     {
       stage: "단계 제목",
-      detail: "볼에 {{강력분|400|g}}과 {{물|310|g}}을 넣고 섞어 {{|6|등분}}합니다.",
+      detail: "볼에 {{강력분|400|g}}, {{설탕|24|g}}(대체당 시 {{가루형 알룰로스|30|g}}), {{물|310|g}}을 넣고 섞어 {{|6|등분}}합니다.",
       image: "./images/<slug>/step-1.svg",
       imageCaption: "도해 하단 한 줄 요약 캡션",
       videoClip: {                       // 유튜브 원본이 있을 때만 포함
