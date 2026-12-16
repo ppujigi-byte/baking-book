@@ -1,0 +1,28 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 260">
+  <rect width="640" height="260" rx="18" fill="#FAF6F0"/>
+  <!-- 왼쪽: 우유 150g·버터 25g·바닐라빈 데우기 -->
+  <rect x="20" y="20" width="292" height="220" rx="14" fill="#FFFFFF" stroke="#E6DDD0" stroke-width="1.5"/>
+  <text x="166" y="48" text-anchor="middle" font-family="Pretendard, -apple-system, sans-serif" font-size="13.5" font-weight="700" fill="#3B2618">1. 우유 150g·버터 25g·바닐라 데우기</text>
+  <path d="M106 106h120l-12 52c-2 6-7 10-14 10h-68c-7 0-12-4-14-10z" fill="#FFFBEB" stroke="#D5BC96" stroke-width="2"/>
+  <line x1="226" y1="112" x2="262" y2="98" stroke="#4B5563" stroke-width="5" stroke-linecap="round"/>
+  <ellipse cx="166" cy="142" rx="44" ry="12" fill="#FEF9C3"/>
+  <rect x="148" y="132" width="24" height="10" rx="2" fill="#FBBF24" stroke="#B45309" stroke-width="1"/>
+  <circle cx="136" cy="142" r="1.5" fill="#1F2937"/>
+  <circle cx="192" cy="144" r="1.5" fill="#1F2937"/>
+  <text x="166" y="198" text-anchor="middle" font-family="Pretendard, -apple-system, sans-serif" font-size="11.5" font-weight="700" fill="#B85D19">냄비 또는 전자레인지로 버터 녹을 만큼만</text>
+  <text x="166" y="218" text-anchor="middle" font-family="Pretendard, -apple-system, sans-serif" font-size="11" fill="#8E8377">바닐라빈 1/2개 긁어 넣고 따뜻하게 준비</text>
+
+  <!-- 화살표 -->
+  <path d="M320 130h20" fill="none" stroke="#B85D19" stroke-width="3" stroke-linecap="round"/>
+  <path d="M334 123l8 7-8 7" fill="none" stroke="#B85D19" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
+
+  <!-- 오른쪽: 달걀·설탕(알룰)·박력분 75g 혼합 & 냉장 1시간 휴지 -->
+  <rect x="348" y="20" width="272" height="220" rx="14" fill="#FFFFFF" stroke="#E6DDD0" stroke-width="1.5"/>
+  <text x="484" y="48" text-anchor="middle" font-family="Pretendard, -apple-system, sans-serif" font-size="13.5" font-weight="700" fill="#B85D19">2. 반죽 혼합 &amp; 냉장 1시간 이상 휴지</text>
+  <path d="M408 106h152l-16 62c-2 8-9 14-18 14h-84c-9 0-16-6-18-14z" fill="#FBF4E8" stroke="#D5BC96" stroke-width="2"/>
+  <ellipse cx="484" cy="148" rx="52" ry="18" fill="#FDE68A"/>
+  <rect x="418" y="68" width="132" height="22" rx="11" fill="#EFF6FF" stroke="#93C5FD" stroke-width="1.2"/>
+  <text x="484" y="83" text-anchor="middle" font-family="Pretendard, -apple-system, sans-serif" font-size="11" font-weight="700" fill="#1D4ED8">냉장고 1시간 이상 휴지</text>
+  <text x="484" y="198" text-anchor="middle" font-family="Pretendard, -apple-system, sans-serif" font-size="11.5" font-weight="700" fill="#5C3A21">달걀 150+설탕 45(알룰 58)+박력 75g</text>
+  <text x="484" y="218" text-anchor="middle" font-family="Pretendard, -apple-system, sans-serif" font-size="11" fill="#8E8377">데운 우유 2번 나눠 섞은 뒤 1시간 이상 휴지</text>
+</svg>

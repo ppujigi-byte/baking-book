@@ -1,0 +1,26 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 260">
+  <rect width="640" height="260" rx="18" fill="#FAF6F0"/>
+  <!-- 왼쪽: 크레이프 2장 크림으로 겹쳐 붙이고 크림 200g -->
+  <rect x="20" y="20" width="292" height="220" rx="14" fill="#FFFFFF" stroke="#E6DDD0" stroke-width="1.5"/>
+  <text x="166" y="48" text-anchor="middle" font-family="Pretendard, -apple-system, sans-serif" font-size="13.5" font-weight="700" fill="#3B2618">1. 2장 크림으로 이어 붙이고 200g</text>
+  <ellipse cx="132" cy="126" rx="50" ry="38" fill="#6D4C41" stroke="#3E2723" stroke-width="1.5"/>
+  <ellipse cx="200" cy="126" rx="50" ry="38" fill="#6D4C41" stroke="#3E2723" stroke-width="1.5"/>
+  <!-- 이음매 크림 & 중앙 크림 200g -->
+  <rect x="96" y="114" width="140" height="24" rx="8" fill="#EFEBE9" stroke="#BCAAA4" stroke-width="1.5"/>
+  <text x="166" y="130" text-anchor="middle" font-family="Pretendard, -apple-system, sans-serif" font-size="10.5" font-weight="800" fill="#4E342E">커피 크림 약 200g</text>
+  <text x="166" y="198" text-anchor="middle" font-family="Pretendard, -apple-system, sans-serif" font-size="11.5" font-weight="700" fill="#B85D19">겹치는 부분에 크림 살짝 발라 접착</text>
+  <text x="166" y="218" text-anchor="middle" font-family="Pretendard, -apple-system, sans-serif" font-size="11" fill="#8E8377">총 600g 크림 → 개당 200g씩 총 3개 제작</text>
+
+  <!-- 화살표 -->
+  <path d="M320 130h20" fill="none" stroke="#B85D19" stroke-width="3" stroke-linecap="round"/>
+  <path d="M334 123l8 7-8 7" fill="none" stroke="#B85D19" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
+
+  <!-- 오른쪽: 양옆 접어 감싸 수건 모양 돌돌 말기 -->
+  <rect x="348" y="20" width="272" height="220" rx="14" fill="#FFFFFF" stroke="#E6DDD0" stroke-width="1.5"/>
+  <text x="484" y="48" text-anchor="middle" font-family="Pretendard, -apple-system, sans-serif" font-size="13.5" font-weight="700" fill="#B85D19">2. 양옆 접어 수건 모양 돌돌 말기</text>
+  <rect x="414" y="96" width="140" height="62" rx="18" fill="#5D4037" stroke="#3E2723" stroke-width="2"/>
+  <path d="M430 158c0-20 0-42 0-62" stroke="#8D6E63" stroke-width="1.5" stroke-dasharray="4 3"/>
+  <path d="M538 158c0-20 0-42 0-62" stroke="#8D6E63" stroke-width="1.5" stroke-dasharray="4 3"/>
+  <text x="484" y="198" text-anchor="middle" font-family="Pretendard, -apple-system, sans-serif" font-size="11.5" font-weight="700" fill="#5C3A21">양쪽 끝 안으로 접고 도톰하게 말기</text>
+  <text x="484" y="218" text-anchor="middle" font-family="Pretendard, -apple-system, sans-serif" font-size="11" fill="#8E8377">단단한 마스카포네 크림이라 각이 잘 잡힘</text>
+</svg>

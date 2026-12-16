@@ -1,0 +1,29 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 260">
+  <rect width="640" height="260" rx="18" fill="#FAF6F0"/>
+  <!-- 1칸: 카스테라 갈색 겉면 제거 -->
+  <rect x="18" y="20" width="192" height="220" rx="14" fill="#FFFFFF" stroke="#E6DDD0" stroke-width="1.5"/>
+  <text x="114" y="46" text-anchor="middle" font-family="Pretendard, -apple-system, sans-serif" font-size="13.5" font-weight="700" fill="#B85D19">1. 카스테라 갈색 겉면 제거</text>
+  <rect x="64" y="92" width="100" height="60" rx="6" fill="#FDE047" stroke="#CA8A04" stroke-width="1.5"/>
+  <rect x="64" y="92" width="100" height="10" rx="2" fill="#92400E" opacity="0.6"/>
+  <line x1="56" y1="104" x2="172" y2="104" stroke="#EF4444" stroke-width="2" stroke-dasharray="4 3"/>
+  <text x="114" y="192" text-anchor="middle" font-family="Pretendard, -apple-system, sans-serif" font-size="11.5" font-weight="700" fill="#5C3A21">까만 겉면 잘라 노란 속살만</text>
+  <text x="114" y="212" text-anchor="middle" font-family="Pretendard, -apple-system, sans-serif" font-size="11" fill="#8E8377">보송한 수건 질감 연출 핵심</text>
+
+  <!-- 2칸: 노란 속살 체에 내려 보송 토핑 -->
+  <rect x="224" y="20" width="192" height="220" rx="14" fill="#FFFFFF" stroke="#E6DDD0" stroke-width="1.5"/>
+  <text x="320" y="46" text-anchor="middle" font-family="Pretendard, -apple-system, sans-serif" font-size="13.5" font-weight="700" fill="#3B2618">2. 체에 내려 보송 토핑</text>
+  <rect x="260" y="106" width="120" height="48" rx="14" fill="#FDE047" stroke="#CA8A04" stroke-width="1.8"/>
+  <circle cx="290" cy="96" r="3" fill="#FDE047"/>
+  <circle cx="320" cy="90" r="3" fill="#FDE047"/>
+  <circle cx="350" cy="96" r="3" fill="#FDE047"/>
+  <text x="320" y="192" text-anchor="middle" font-family="Pretendard, -apple-system, sans-serif" font-size="11.5" font-weight="700" fill="#B85D19">수건 케이크 전체에 솔솔</text>
+  <text x="320" y="212" text-anchor="middle" font-family="Pretendard, -apple-system, sans-serif" font-size="11" fill="#8E8377">생딸기 조각 올려 마무리</text>
+
+  <!-- 3칸: 냉장 안정화 & 1~2일 내 섭취 -->
+  <rect x="430" y="20" width="192" height="220" rx="14" fill="#FFFFFF" stroke="#E6DDD0" stroke-width="1.5"/>
+  <text x="526" y="46" text-anchor="middle" font-family="Pretendard, -apple-system, sans-serif" font-size="13.5" font-weight="700" fill="#1E7A46">3. 냉장 안정화 &amp; 1~2일 섭취</text>
+  <rect x="462" y="84" width="128" height="74" rx="12" fill="#EEF6FC" stroke="#90C2E7" stroke-width="1.8"/>
+  <rect x="486" y="106" width="80" height="32" rx="10" fill="#FEF08A" stroke="#CA8A04" stroke-width="1.5"/>
+  <text x="526" y="192" text-anchor="middle" font-family="Pretendard, -apple-system, sans-serif" font-size="11.5" font-weight="700" fill="#1E7A46">밀폐 냉장 보관 1~2일</text>
+  <text x="526" y="212" text-anchor="middle" font-family="Pretendard, -apple-system, sans-serif" font-size="11" fill="#8E8377">차갑게 굳혀 썰면 단면 깔끔</text>
+</svg>

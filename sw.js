@@ -1,4 +1,4 @@
-const CACHE_NAME = 'baking-book-v25';
+const CACHE_NAME = 'baking-book-v26';
 const STATIC_ASSETS = [
   './',
   './index.html',
