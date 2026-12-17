@@ -1,0 +1,27 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 260">
+  <rect width="640" height="260" rx="18" fill="#FAF6F0"/>
+  <!-- 왼쪽: 계란 1개+우유 80g+식힌 버터 35g -->
+  <rect x="20" y="20" width="292" height="220" rx="14" fill="#FFFFFF" stroke="#E6DDD0" stroke-width="1.5"/>
+  <text x="166" y="48" text-anchor="middle" font-family="Pretendard, -apple-system, sans-serif" font-size="13.5" font-weight="700" fill="#3B2618">1. 계란 1개+우유 80g+식힌 버터 35g</text>
+  <path d="M90 104h152l-16 64c-2 8-9 14-18 14h-84c-9 0-16-6-18-14z" fill="#FBF4E8" stroke="#D5BC96" stroke-width="2"/>
+  <ellipse cx="166" cy="148" rx="54" ry="18" fill="#FDE68A"/>
+  <ellipse cx="134" cy="84" rx="10" ry="13" fill="#FDE68A" stroke="#D97706" stroke-width="1.5"/>
+  <rect x="164" y="72" width="28" height="24" rx="4" fill="#EFF6FF" stroke="#60A5FA" stroke-width="1.5"/>
+  <text x="178" y="88" text-anchor="middle" font-family="Pretendard, -apple-system, sans-serif" font-size="9.5" font-weight="700" fill="#1D4ED8">우유</text>
+  <text x="166" y="198" text-anchor="middle" font-family="Pretendard, -apple-system, sans-serif" font-size="11.5" font-weight="700" fill="#C9302C">녹인 버터는 뜨겁지 않게 식혀서 투입!</text>
+  <text x="166" y="218" text-anchor="middle" font-family="Pretendard, -apple-system, sans-serif" font-size="11" fill="#8E8377">계란 익힘·분리 방지를 위해 한김 식히기</text>
+
+  <!-- 화살표 -->
+  <path d="M320 130h20" fill="none" stroke="#B85D19" stroke-width="3" stroke-linecap="round"/>
+  <path d="M334 123l8 7-8 7" fill="none" stroke="#B85D19" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
+
+  <!-- 오른쪽: 액상 25g+가루형 알룰로스 15g 잘 섞기 -->
+  <rect x="348" y="20" width="272" height="220" rx="14" fill="#FFFFFF" stroke="#E6DDD0" stroke-width="1.5"/>
+  <text x="484" y="48" text-anchor="middle" font-family="Pretendard, -apple-system, sans-serif" font-size="13.5" font-weight="700" fill="#B85D19">2. 액상 25g+가루형 알룰 15g 혼합</text>
+  <path d="M410 104h148l-16 64c-2 8-9 14-18 14h-80c-9 0-16-6-18-14z" fill="#FBF4E8" stroke="#D5BC96" stroke-width="2"/>
+  <ellipse cx="484" cy="148" rx="54" ry="18" fill="#FCD34D"/>
+  <path d="M484 72v48" stroke="#6B7280" stroke-width="3" stroke-linecap="round"/>
+  <ellipse cx="484" cy="128" rx="12" ry="9" fill="none" stroke="#6B7280" stroke-width="2"/>
+  <text x="484" y="198" text-anchor="middle" font-family="Pretendard, -apple-system, sans-serif" font-size="11.5" font-weight="700" fill="#5C3A21">액상+가루형 알룰로스(스테비아 극소량 선택)</text>
+  <text x="484" y="218" text-anchor="middle" font-family="Pretendard, -apple-system, sans-serif" font-size="11" fill="#8E8377">거품기로 유분·수분이 고르게 유화되게 섞기</text>
+</svg>

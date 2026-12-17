@@ -1,0 +1,54 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 360">
+  <defs>
+    <linearGradient id="cmBg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#FDF7F2"/>
+      <stop offset="100%" stop-color="#EEDCC8"/>
+    </linearGradient>
+    <radialGradient id="chocoMuffin" cx="45%" cy="35%" r="60%">
+      <stop offset="0%" stop-color="#6D4C41"/>
+      <stop offset="100%" stop-color="#3E2723"/>
+    </radialGradient>
+  </defs>
+  <rect width="640" height="360" fill="url(#cmBg)"/>
+  <circle cx="535" cy="70" r="108" fill="#E3C7AC" opacity="0.45"/>
+  <circle cx="96" cy="306" r="88" fill="#EAD4BE" opacity="0.45"/>
+
+  <!-- 상단 태그 -->
+  <rect x="44" y="34" width="236" height="32" rx="16" fill="#4E342E"/>
+  <text x="162" y="55" text-anchor="middle" font-family="Pretendard, -apple-system, sans-serif" font-size="13.5" font-weight="800" fill="#FFFFFF">설탕 ZERO · 액상+가루형 알룰로스</text>
+
+  <!-- 타이틀 -->
+  <text x="44" y="114" font-family="Pretendard, -apple-system, sans-serif" font-size="30" font-weight="800" fill="#321D11">저당 초콜릿 초코칩 머핀</text>
+  <text x="44" y="152" font-family="Pretendard, -apple-system, sans-serif" font-size="24" font-weight="800" fill="#8C4A1C">스팀쿡 플러스 15L 맞춤</text>
+  <text x="44" y="190" font-family="Pretendard, -apple-system, sans-serif" font-size="14.5" font-weight="600" fill="#6E523D">중력분 100g · 아몬드가루 20g · 코코아 15g</text>
+
+  <!-- 스펙 배지 -->
+  <rect x="44" y="218" width="142" height="36" rx="10" fill="#FFFFFF" stroke="#DFC7AC" stroke-width="1.5"/>
+  <text x="115" y="241" text-anchor="middle" font-family="Pretendard, -apple-system, sans-serif" font-size="13" font-weight="700" fill="#4E342E">50mm 6구 머핀틀</text>
+
+  <rect x="196" y="218" width="154" height="36" rx="10" fill="#FFFFFF" stroke="#DFC7AC" stroke-width="1.5"/>
+  <text x="273" y="241" text-anchor="middle" font-family="Pretendard, -apple-system, sans-serif" font-size="13" font-weight="700" fill="#5C3A21">150~155℃ · 15~20분</text>
+
+  <text x="44" y="294" font-family="Pretendard, -apple-system, sans-serif" font-size="13" fill="#8A6E58">플레인(그냥) 머핀 응용 팁 &amp; 알룰로스 저온 가이드 수록</text>
+
+  <!-- 오른쪽 일러스트: 초콜릿 머핀 2개 -->
+  <ellipse cx="486" cy="272" rx="112" ry="22" fill="#C9AF90" opacity="0.5"/>
+
+  <!-- 뒤쪽 머핀 -->
+  <polygon points="482,166 566,166 554,234 494,234" fill="#F3E8DC" stroke="#C5AA8C" stroke-width="1.8"/>
+  <path d="M474 166c0-32 22-46 50-46s50 14 50 46z" fill="url(#chocoMuffin)" stroke="#2E1B16" stroke-width="1.8"/>
+  <circle cx="508" cy="144" r="5" fill="#1F120D"/>
+  <circle cx="540" cy="150" r="5" fill="#1F120D"/>
+
+  <!-- 앞쪽 머핀 -->
+  <polygon points="410,190 510,190 496,264 424,264" fill="#FFFDF9" stroke="#C5AA8C" stroke-width="2"/>
+  <line x1="438" y1="190" x2="442" y2="264" stroke="#E2D3C1" stroke-width="1.5"/>
+  <line x1="460" y1="190" x2="460" y2="264" stroke="#E2D3C1" stroke-width="1.5"/>
+  <line x1="482" y1="190" x2="478" y2="264" stroke="#E2D3C1" stroke-width="1.5"/>
+  <path d="M402 190c0-36 26-52 58-52s58 16 58 52z" fill="url(#chocoMuffin)" stroke="#2E1B16" stroke-width="2"/>
+  <polygon points="434,158 446,154 448,166 436,168" fill="#1B0E09"/>
+  <polygon points="472,162 486,158 484,170 470,170" fill="#1B0E09"/>
+  <polygon points="452,174 466,172 464,184 450,184" fill="#1B0E09"/>
+  <polygon points="418,176 430,172 432,184 420,186" fill="#1B0E09"/>
+  <polygon points="484,178 498,174 496,186 482,186" fill="#1B0E09"/>
+</svg>

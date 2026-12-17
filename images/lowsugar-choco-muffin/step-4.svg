@@ -1,0 +1,32 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 260">
+  <rect width="640" height="260" rx="18" fill="#FAF6F0"/>
+  <!-- 왼쪽: 스팀쿡 제일 아랫단 160~165℃ 8분 예열 -->
+  <rect x="20" y="20" width="292" height="220" rx="14" fill="#FFFFFF" stroke="#E6DDD0" stroke-width="1.5"/>
+  <text x="166" y="48" text-anchor="middle" font-family="Pretendard, -apple-system, sans-serif" font-size="13.5" font-weight="700" fill="#3B2618">1. 스팀쿡 160~165℃ 8분 예열</text>
+  <rect x="86" y="76" width="160" height="92" rx="10" fill="#2A2624" stroke="#655B50" stroke-width="2"/>
+  <path d="M102 88h128" stroke="#EF4444" stroke-width="3" stroke-linecap="round" stroke-dasharray="7 4"/>
+  <rect x="98" y="150" width="136" height="6" rx="3" fill="#B0B5BA"/>
+  <text x="166" y="124" text-anchor="middle" font-family="Pretendard, -apple-system, sans-serif" font-size="12.5" font-weight="700" fill="#FDE68A">수동 [에어프라이] (스팀 OFF)</text>
+  <text x="166" y="198" text-anchor="middle" font-family="Pretendard, -apple-system, sans-serif" font-size="11.5" font-weight="700" fill="#B85D19">제일 아랫단 그릴망 장착 후 예열</text>
+  <text x="166" y="218" text-anchor="middle" font-family="Pretendard, -apple-system, sans-serif" font-size="11" fill="#8E8377">알룰로스 갈변 방지를 위해 예열 온도 낮춤</text>
+
+  <!-- 화살표 -->
+  <path d="M320 130h20" fill="none" stroke="#B85D19" stroke-width="3" stroke-linecap="round"/>
+  <path d="M334 123l8 7-8 7" fill="none" stroke="#B85D19" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
+
+  <!-- 오른쪽: 50mm 6구 머핀틀 70~80% 팬닝 & 초코칩 토핑 -->
+  <rect x="348" y="20" width="272" height="220" rx="14" fill="#FFFFFF" stroke="#E6DDD0" stroke-width="1.5"/>
+  <text x="484" y="48" text-anchor="middle" font-family="Pretendard, -apple-system, sans-serif" font-size="13.5" font-weight="700" fill="#B85D19">2. 50mm 6구 70~80% 팬닝 &amp; 토핑</text>
+  <rect x="384" y="76" width="200" height="92" rx="10" fill="#4B5563" stroke="#374151" stroke-width="2"/>
+  <circle cx="424" cy="104" r="18" fill="#5D4037" stroke="#E5E7EB" stroke-width="1.5"/>
+  <circle cx="484" cy="104" r="18" fill="#5D4037" stroke="#E5E7EB" stroke-width="1.5"/>
+  <circle cx="544" cy="104" r="18" fill="#5D4037" stroke="#E5E7EB" stroke-width="1.5"/>
+  <circle cx="424" cy="144" r="18" fill="#5D4037" stroke="#E5E7EB" stroke-width="1.5"/>
+  <circle cx="484" cy="144" r="18" fill="#5D4037" stroke="#E5E7EB" stroke-width="1.5"/>
+  <circle cx="544" cy="144" r="18" fill="#5D4037" stroke="#E5E7EB" stroke-width="1.5"/>
+  <circle cx="424" cy="102" r="3" fill="#1F120D"/>
+  <circle cx="486" cy="102" r="3" fill="#1F120D"/>
+  <circle cx="542" cy="146" r="3" fill="#1F120D"/>
+  <text x="484" y="198" text-anchor="middle" font-family="Pretendard, -apple-system, sans-serif" font-size="11.5" font-weight="700" fill="#5C3A21">유산지·머핀컵 깔고 6등분 (70~80%)</text>
+  <text x="484" y="218" text-anchor="middle" font-family="Pretendard, -apple-system, sans-serif" font-size="11" fill="#8E8377">남겨둔 다크초코칩 5~10g 윗면에 올리기</text>
+</svg>
