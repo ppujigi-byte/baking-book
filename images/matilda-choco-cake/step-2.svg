@@ -1,0 +1,27 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 260">
+  <rect width="640" height="260" rx="18" fill="#FAF6F0"/>
+  <!-- 왼쪽: 기름 바른 내열 그릇에 전자레인지 3~4분 -->
+  <rect x="20" y="20" width="292" height="220" rx="14" fill="#FFFFFF" stroke="#E6DDD0" stroke-width="1.5"/>
+  <text x="166" y="48" text-anchor="middle" font-family="Pretendard, -apple-system, sans-serif" font-size="13.5" font-weight="700" fill="#3B2618">1. 기름 바른 그릇 · 전자레인지 3~4분</text>
+  <rect x="86" y="76" width="160" height="90" rx="10" fill="#F1F5F9" stroke="#64748B" stroke-width="2"/>
+  <rect x="100" y="88" width="110" height="66" rx="6" fill="#1E293B"/>
+  <path d="M122 146c6-28 54-28 60 0z" fill="#5D4037"/>
+  <rect x="218" y="96" width="20" height="36" rx="4" fill="#CBD5E1"/>
+  <text x="166" y="198" text-anchor="middle" font-family="Pretendard, -apple-system, sans-serif" font-size="11.5" font-weight="700" fill="#B85D19">내열 유리 그릇에 식용유 얇게 코팅</text>
+  <text x="166" y="218" text-anchor="middle" font-family="Pretendard, -apple-system, sans-serif" font-size="11" fill="#8E8377">반죽 붓고 전자레인지 3~4분(700W 기준)</text>
+
+  <!-- 화살표 -->
+  <path d="M320 130h20" fill="none" stroke="#B85D19" stroke-width="3" stroke-linecap="round"/>
+  <path d="M334 123l8 7-8 7" fill="none" stroke="#B85D19" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
+
+  <!-- 오른쪽: 가장자리(겉부분) 꼬치 테스트 필수! -->
+  <rect x="348" y="20" width="272" height="220" rx="14" fill="#FFFFFF" stroke="#E6DDD0" stroke-width="1.5"/>
+  <text x="484" y="48" text-anchor="middle" font-family="Pretendard, -apple-system, sans-serif" font-size="13.5" font-weight="700" fill="#C9302C">2. 가장자리(겉부분) 꼬치 테스트!</text>
+  <path d="M424 124h120l-12 44h-96z" fill="#E2E8F0" stroke="#94A3B8" stroke-width="2"/>
+  <path d="M430 124c8-26 98-26 108 0z" fill="#5D4037" stroke="#3E2723" stroke-width="1.5"/>
+  <!-- 가장자리에 꽂힌 꼬치 -->
+  <line x1="520" y1="74" x2="520" y2="144" stroke="#D97706" stroke-width="3" stroke-linecap="round"/>
+  <circle cx="520" cy="74" r="4" fill="#1E7A46"/>
+  <text x="484" y="198" text-anchor="middle" font-family="Pretendard, -apple-system, sans-serif" font-size="11.5" font-weight="700" fill="#C9302C">전자레인지는 가운데부터 익음!</text>
+  <text x="484" y="218" text-anchor="middle" font-family="Pretendard, -apple-system, sans-serif" font-size="11" fill="#8E8377">가장자리에 반죽 안 묻으면 OK(20~30초 추가)</text>
+</svg>
