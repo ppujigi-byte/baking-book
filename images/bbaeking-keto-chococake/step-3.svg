@@ -1,0 +1,23 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 260">
+  <rect width="640" height="260" rx="18" fill="#FAF6F0"/>
+  <!-- 왼쪽: 블럭 크림치즈 100g+버터 15g 풀기 -->
+  <rect x="20" y="20" width="292" height="220" rx="14" fill="#FFFFFF" stroke="#E6DDD0" stroke-width="1.5"/>
+  <text x="166" y="48" text-anchor="middle" font-family="Pretendard, -apple-system, sans-serif" font-size="13.5" font-weight="700" fill="#3B2618">1. 블럭 크림치즈 100g + 버터 15g</text>
+  <path d="M90 104h152l-16 64c-2 8-9 14-18 14h-84c-9 0-16-6-18-14z" fill="#FBF4E8" stroke="#D5BC96" stroke-width="2"/>
+  <rect x="130" y="130" width="42" height="26" rx="5" fill="#FFFBEB" stroke="#D97706" stroke-width="1.5"/>
+  <rect x="178" y="136" width="24" height="18" rx="4" fill="#FDE047" stroke="#CA8A04" stroke-width="1.2"/>
+  <text x="166" y="198" text-anchor="middle" font-family="Pretendard, -apple-system, sans-serif" font-size="11.5" font-weight="700" fill="#5C3A21">핸드믹서로 가볍게 1번만 풀기</text>
+  <text x="166" y="218" text-anchor="middle" font-family="Pretendard, -apple-system, sans-serif" font-size="11" fill="#8E8377">생크림 ZERO · 단단한 블럭 크림치즈 사용</text>
+
+  <!-- 화살표 -->
+  <path d="M320 130h20" fill="none" stroke="#B85D19" stroke-width="3" stroke-linecap="round"/>
+  <path d="M334 123l8 7-8 7" fill="none" stroke="#B85D19" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
+
+  <!-- 오른쪽: 시럽 40g+코코아 20g 짧게 혼합 -->
+  <rect x="348" y="20" width="272" height="220" rx="14" fill="#FFFFFF" stroke="#E6DDD0" stroke-width="1.5"/>
+  <text x="484" y="48" text-anchor="middle" font-family="Pretendard, -apple-system, sans-serif" font-size="13.5" font-weight="700" fill="#C9302C">2. 오버믹싱 금지! 짧게 혼합</text>
+  <path d="M410 108h148l-16 60c-2 8-9 14-18 14h-80c-9 0-16-6-18-14z" fill="#FBF4E8" stroke="#D5BC96" stroke-width="2"/>
+  <path d="M432 146c16-24 36-30 52-18 16-14 34-10 52 18z" fill="#4E342E" stroke="#2E1B16" stroke-width="1.5"/>
+  <text x="484" y="198" text-anchor="middle" font-family="Pretendard, -apple-system, sans-serif" font-size="11.5" font-weight="700" fill="#C9302C">시럽 40g + 코코아 20g + 바닐라 1g</text>
+  <text x="484" y="218" text-anchor="middle" font-family="Pretendard, -apple-system, sans-serif" font-size="11" fill="#8E8377">과믹싱 시 크림화돼 색이 옅어지므로 주의</text>
+</svg>

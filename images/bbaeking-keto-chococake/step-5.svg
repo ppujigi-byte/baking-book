@@ -1,0 +1,27 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 260">
+  <rect width="640" height="260" rx="18" fill="#FAF6F0"/>
+  <!-- 1칸: 냄새 안 배게 완전 밀폐 -->
+  <rect x="18" y="20" width="192" height="220" rx="14" fill="#FFFFFF" stroke="#E6DDD0" stroke-width="1.5"/>
+  <text x="114" y="46" text-anchor="middle" font-family="Pretendard, -apple-system, sans-serif" font-size="13.5" font-weight="700" fill="#B85D19">1. 완전 밀폐 용기 보관</text>
+  <rect x="52" y="92" width="124" height="68" rx="10" fill="#F8FAFC" stroke="#94A3B8" stroke-width="2"/>
+  <rect x="48" y="86" width="132" height="10" rx="4" fill="#60A5FA"/>
+  <rect x="82" y="110" width="64" height="40" rx="6" fill="#4E342E"/>
+  <text x="114" y="192" text-anchor="middle" font-family="Pretendard, -apple-system, sans-serif" font-size="11.5" font-weight="700" fill="#5C3A21">냉장고 냄새 차단 필수!</text>
+  <text x="114" y="212" text-anchor="middle" font-family="Pretendard, -apple-system, sans-serif" font-size="11" fill="#8E8377">밀폐 뚜껑 닫아 수분 보호</text>
+
+  <!-- 2칸: 하루 냉장 숙성 필수! -->
+  <rect x="224" y="20" width="192" height="220" rx="14" fill="#FFFFFF" stroke="#E6DDD0" stroke-width="1.5"/>
+  <text x="320" y="46" text-anchor="middle" font-family="Pretendard, -apple-system, sans-serif" font-size="13.5" font-weight="700" fill="#C9302C">2. 꼭! 하루 냉장 숙성</text>
+  <circle cx="320" cy="122" r="36" fill="#EEF6FC" stroke="#60A5FA" stroke-width="2"/>
+  <text x="320" y="128" text-anchor="middle" font-family="Pretendard, -apple-system, sans-serif" font-size="16" font-weight="800" fill="#1D4ED8">24H</text>
+  <text x="320" y="192" text-anchor="middle" font-family="Pretendard, -apple-system, sans-serif" font-size="11.5" font-weight="700" fill="#C9302C">맛·식감이 완전히 달라짐!</text>
+  <text x="320" y="212" text-anchor="middle" font-family="Pretendard, -apple-system, sans-serif" font-size="11" fill="#8E8377">시루 시트처럼 쫀득·꾸덕 완성</text>
+
+  <!-- 3칸: 냉장 5일 내 섭취 -->
+  <rect x="430" y="20" width="192" height="220" rx="14" fill="#FFFFFF" stroke="#E6DDD0" stroke-width="1.5"/>
+  <text x="526" y="46" text-anchor="middle" font-family="Pretendard, -apple-system, sans-serif" font-size="13.5" font-weight="700" fill="#1E7A46">3. 냉장 5일 내 섭취</text>
+  <rect x="462" y="84" width="128" height="74" rx="12" fill="#EEF6FC" stroke="#90C2E7" stroke-width="1.8"/>
+  <rect x="490" y="102" width="72" height="40" rx="6" fill="#4E342E"/>
+  <text x="526" y="192" text-anchor="middle" font-family="Pretendard, -apple-system, sans-serif" font-size="11.5" font-weight="700" fill="#1E7A46">5일 이내 맛있게 섭취</text>
+  <text x="526" y="212" text-anchor="middle" font-family="Pretendard, -apple-system, sans-serif" font-size="11" fill="#8E8377">남은 크림은 요거트에 섞어 활용</text>
+</svg>
