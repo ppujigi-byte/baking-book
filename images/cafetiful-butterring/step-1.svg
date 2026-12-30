@@ -1,0 +1,45 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 260" font-family="Pretendard, -apple-system, sans-serif">
+  <rect width="640" height="260" rx="18" fill="#FAF6F0"/>
+  <!-- Left Card -->
+  <rect x="20" y="20" width="292" height="220" rx="14" fill="#FFFFFF" stroke="#E6DDD0" stroke-width="1.5"/>
+  <rect x="34" y="34" width="94" height="22" rx="11" fill="#FDEFE4"/>
+  <text x="81" y="49" font-size="11" font-weight="700" fill="#B85D19" text-anchor="middle">STEP 1-A · 크림화</text>
+  <text x="166" y="77" font-size="15" font-weight="700" fill="#3D3127" text-anchor="middle">상온 말랑 버터 75g 크림화</text>
+  <!-- Bowl & Butter illustration -->
+  <ellipse cx="166" cy="156" rx="68" ry="18" fill="#EFE6DA"/>
+  <path d="M98 122 C98 164 128 182 166 182 C204 182 234 164 234 122 Z" fill="#FFFFFF" stroke="#BFA992" stroke-width="2.5"/>
+  <ellipse cx="166" cy="122" rx="68" ry="14" fill="#FFF7E2" stroke="#BFA992" stroke-width="2"/>
+  <!-- Butter cubes & cream swirl -->
+  <rect x="132" y="106" width="28" height="20" rx="4" fill="#F8DC6C" stroke="#D9B438" stroke-width="1.5"/>
+  <rect x="164" y="102" width="28" height="22" rx="4" fill="#FDE68A" stroke="#D9B438" stroke-width="1.5"/>
+  <rect x="148" y="112" width="26" height="16" rx="4" fill="#FCE072" stroke="#D9B438" stroke-width="1.5"/>
+  <!-- Spatula -->
+  <line x1="194" y1="112" x2="226" y2="86" stroke="#B85D19" stroke-width="5" stroke-linecap="round"/>
+  <path d="M180 116 L196 105 L202 115 L186 125 Z" fill="#E07A3C" stroke="#B85D19" stroke-width="1.2"/>
+  <!-- Warning badge -->
+  <rect x="44" y="196" width="244" height="30" rx="8" fill="#FCEAEA" stroke="#E8B4B4" stroke-width="1.2"/>
+  <text x="166" y="215" font-size="11.5" font-weight="700" fill="#C9302C" text-anchor="middle">⚠ 중탕·전자레인지 녹임 금지 (빵 식감 원인)</text>
+
+  <!-- Arrow -->
+  <path d="M320 130h18" stroke="#B85D19" stroke-width="3" stroke-linecap="round"/>
+  <path d="M332 123l8 7-8 7" fill="none" stroke="#B85D19" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
+
+  <!-- Right Card -->
+  <rect x="348" y="20" width="272" height="220" rx="14" fill="#FFFFFF" stroke="#E6DDD0" stroke-width="1.5"/>
+  <rect x="362" y="34" width="96" height="22" rx="11" fill="#EBF4FB"/>
+  <text x="410" y="49" font-size="11" font-weight="700" fill="#1E5A8A" text-anchor="middle">STEP 1-B · 감미료</text>
+  <text x="484" y="77" font-size="15" font-weight="700" fill="#3D3127" text-anchor="middle">에리스리톨 45g + 소금 1g</text>
+  <!-- Granules bowl -->
+  <path d="M424 128 C424 162 450 174 484 174 C518 174 544 162 544 128 Z" fill="#F8F9FA" stroke="#BFA992" stroke-width="2"/>
+  <path d="M430 128 Q484 96 538 128 Z" fill="#FFFDF7" stroke="#E0D5C5" stroke-width="1.5"/>
+  <circle cx="468" cy="118" r="2" fill="#D5C8B8"/>
+  <circle cx="484" cy="112" r="2" fill="#D5C8B8"/>
+  <circle cx="502" cy="119" r="2" fill="#D5C8B8"/>
+  <circle cx="476" cy="123" r="1.8" fill="#B8C4CE"/>
+  <circle cx="494" cy="122" r="1.8" fill="#B8C4CE"/>
+  <text x="484" y="154" font-size="11.5" font-weight="700" fill="#1E5A8A" text-anchor="middle">스테비아·나한과 동량 45g</text>
+  <text x="484" y="168" font-size="10" fill="#756558" text-anchor="middle">(나우푸드 순수는 50~54g 증량)</text>
+  <!-- Caution badge -->
+  <rect x="364" y="196" width="240" height="30" rx="8" fill="#FCEAEA" stroke="#E8B4B4" stroke-width="1.2"/>
+  <text x="484" y="215" font-size="11.5" font-weight="700" fill="#C9302C" text-anchor="middle">✕ 알룰로스 단독 불가 · 퍼짐 주의</text>
+</svg>

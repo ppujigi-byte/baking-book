@@ -1,0 +1,47 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 260" font-family="Pretendard, -apple-system, sans-serif">
+  <rect width="640" height="260" rx="18" fill="#FAF6F0"/>
+  <!-- Card 1 -->
+  <rect x="18" y="20" width="192" height="220" rx="14" fill="#FFFFFF" stroke="#E6DDD0" stroke-width="1.5"/>
+  <rect x="32" y="34" width="84" height="22" rx="11" fill="#FDEFE4"/>
+  <text x="74" y="49" font-size="11" font-weight="700" fill="#B85D19" text-anchor="middle">1. 스팀쿡 굽기</text>
+  <text x="114" y="80" font-size="14" font-weight="700" fill="#3D3127" text-anchor="middle">제일 아랫단 본 굽기</text>
+  <text x="114" y="114" font-size="22" font-weight="800" fill="#B85D19" text-anchor="middle">150℃</text>
+  <text x="114" y="135" font-size="13.5" font-weight="700" fill="#3D3127" text-anchor="middle">10~13분 (스팀 OFF)</text>
+  <rect x="30" y="150" width="168" height="28" rx="7" fill="#FAF6F0" stroke="#E6DDD0" stroke-width="1"/>
+  <text x="114" y="168" font-size="10.5" font-weight="700" fill="#5D4939" text-anchor="middle">6~7분경 팬 앞뒤 돌리기</text>
+  <rect x="30" y="186" width="168" height="40" rx="8" fill="#FCEAEA" stroke="#E8B4B4" stroke-width="1"/>
+  <text x="114" y="203" font-size="10" font-weight="700" fill="#C9302C" text-anchor="middle">알룰 혼용 시 145℃ 하향</text>
+  <text x="114" y="218" font-size="9.5" fill="#756558" text-anchor="middle">과갈변 시 알루미늄 호일 고정</text>
+
+  <!-- Card 2 -->
+  <rect x="224" y="20" width="192" height="220" rx="14" fill="#FFFFFF" stroke="#E6DDD0" stroke-width="1.5"/>
+  <rect x="238" y="34" width="84" height="22" rx="11" fill="#E9F6EE"/>
+  <text x="280" y="49" font-size="11" font-weight="700" fill="#1E7A46" text-anchor="middle">2. 완전 건조</text>
+  <text x="320" y="80" font-size="14" font-weight="700" fill="#3D3127" text-anchor="middle">반나절~하루 실온 건조</text>
+  <!-- Cooling rack & parchment -->
+  <line x1="258" y1="138" x2="382" y2="138" stroke="#8C7B6E" stroke-width="2.5"/>
+  <ellipse cx="294" cy="131" rx="14" ry="6" fill="#C28E55" stroke="#9B6E40" stroke-width="1.2"/>
+  <ellipse cx="320" cy="131" rx="14" ry="6" fill="#C28E55" stroke="#9B6E40" stroke-width="1.2"/>
+  <ellipse cx="346" cy="131" rx="14" ry="6" fill="#C28E55" stroke="#9B6E40" stroke-width="1.2"/>
+  <!-- Light parchment sheet floating -->
+  <path d="M262 114 Q320 104 378 114" fill="none" stroke="#CBBAA6" stroke-width="2.2" stroke-dasharray="4 3"/>
+  <text x="320" y="102" font-size="10" font-weight="700" fill="#756558" text-anchor="middle">얇은 유산지 1장만 덮기</text>
+  <rect x="236" y="150" width="168" height="28" rx="7" fill="#FCEAEA" stroke="#E8B4B4" stroke-width="1"/>
+  <text x="320" y="168" font-size="10.8" font-weight="700" fill="#C9302C" text-anchor="middle">✕ 따뜻한 채 밀봉 보관 금지!</text>
+  <rect x="236" y="186" width="168" height="40" rx="8" fill="#E9F6EE" stroke="#A6D9BA" stroke-width="1"/>
+  <text x="320" y="203" font-size="10" font-weight="700" fill="#1E7A46" text-anchor="middle">수분 증발 · 재결정화 완료</text>
+  <text x="320" y="218" font-size="9.5" fill="#1E7A46" text-anchor="middle">→ 시판 쿠키처럼 바삭!</text>
+
+  <!-- Card 3 -->
+  <rect x="430" y="20" width="192" height="220" rx="14" fill="#FFFFFF" stroke="#E6DDD0" stroke-width="1.5"/>
+  <rect x="444" y="34" width="84" height="22" rx="11" fill="#EBF4FB"/>
+  <text x="486" y="49" font-size="11" font-weight="700" fill="#1E5A8A" text-anchor="middle">3. 냉동 팁</text>
+  <text x="526" y="80" font-size="14" font-weight="700" fill="#3D3127" text-anchor="middle">냉동 보관 바삭 팁</text>
+  <!-- Snowflake + cookie icon -->
+  <circle cx="526" cy="122" r="24" fill="#EBF4FB" stroke="#BDD7EE" stroke-width="1.8"/>
+  <path d="M526 105 V139 M509 122 H543 M514 110 L538 134 M538 110 L514 134" stroke="#1E5A8A" stroke-width="2" stroke-linecap="round"/>
+  <rect x="442" y="156" width="168" height="28" rx="7" fill="#EBF4FB" stroke="#BDD7EE" stroke-width="1"/>
+  <text x="526" y="174" font-size="10.5" font-weight="700" fill="#1E5A8A" text-anchor="middle">완전 식힘 후 밀폐 냉동 보관</text>
+  <rect x="442" y="192" width="168" height="34" rx="8" fill="#FAF6F0" stroke="#E6DDD0" stroke-width="1"/>
+  <text x="526" y="213" font-size="10.2" font-weight="700" fill="#3D3127" text-anchor="middle">차갑게 바로 먹으면 바삭 UP!</text>
+</svg>
